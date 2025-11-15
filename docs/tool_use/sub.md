@@ -1,0 +1,357 @@
+# Keywords Summary: tool_use
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **AND**: Found in memory_cookbook.ipynb
+- **ANTHROPIC_API_KEY**: Found in memory_cookbook.ipynb, .env.example
+- **ANTHROPIC_MODEL**: Found in memory_cookbook.ipynb, .env.example
+- **API**: Found in memory_cookbook.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb, .env.example
+- **API_KEY**: Found in memory_cookbook.ipynb
+- **AWS**: Found in memory_cookbook.ipynb
+- **AiLtMfv**: Found in vision_with_tools.ipynb
+- **AipSte**: Found in vision_with_tools.ipynb
+- **AjPx**: Found in vision_with_tools.ipynb
+- **Any**: Found in memory_tool.py
+- **BEM**: Found in vision_with_tools.ipynb
+- **BTYM**: Found in vision_with_tools.ipynb
+- **BUG**: Found in memory_cookbook.ipynb
+- **BUT**: Found in memory_cookbook.ipynb
+- **BaseModel**: Found in tool_use_with_pydantic.ipynb
+- **BcAxbZi**: Found in vision_with_tools.ipynb
+- **BeautifulSoup**: Found in extracting_structured_json.ipynb
+- **CEO**: Found in extracting_structured_json.ipynb
+- **CFQAHRW**: Found in vision_with_tools.ipynb
+- **CHFJ**: Found in vision_with_tools.ipynb
+- **CHI**: Found in vision_with_tools.ipynb
+- **CONDITION**: Found in memory_cookbook.ipynb
+- **CONTEXT_MANAGEMENT**: Found in memory_cookbook.ipynb
+- **ClientError**: Found in memory_cookbook.ipynb
+- **ClientSession**: Found in memory_cookbook.ipynb
+- **ClientTimeout**: Found in memory_cookbook.ipynb
+- **CmyqKf**: Found in vision_with_tools.ipynb
+- **CodeReviewAssistant**: Found in memory_cookbook.ipynb
+- **ContentBlock**: Found in tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb
+- **ContentBlockToolUse**: Found in tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb
+- **CwvHn**: Found in vision_with_tools.ipynb
+- **DAZIB**: Found in vision_with_tools.ipynb
+- **DDD**: Found in vision_with_tools.ipynb
+- **DFA**: Found in vision_with_tools.ipynb
+- **DMH**: Found in vision_with_tools.ipynb
+- **DiHd**: Found in vision_with_tools.ipynb
+- **DiIdmiEh**: Found in vision_with_tools.ipynb
+- **DsYcWbdl**: Found in vision_with_tools.ipynb
+- **EKQP**: Found in vision_with_tools.ipynb
+- **ESH**: Found in vision_with_tools.ipynb
+- **EVR**: Found in vision_with_tools.ipynb
+- **EmailStr**: Found in tool_use_with_pydantic.ipynb
+- **ErrorResponse**: Found in memory_cookbook.ipynb
+- **EzXm**: Found in vision_with_tools.ipynb
+- **FIRST**: Found in memory_cookbook.ipynb
+- **FIV**: Found in vision_with_tools.ipynb
+- **FIXED**: Found in memory_cookbook.ipynb
+- **FNR**: Found in vision_with_tools.ipynb
+- **FjGtwtxqOz**: Found in vision_with_tools.ipynb
+- **FwYr**: Found in vision_with_tools.ipynb
+- **GHH**: Found in vision_with_tools.ipynb
+- **GIL**: Found in memory_cookbook.ipynb
+- **GZM**: Found in vision_with_tools.ipynb
+- **GitHub**: Found in memory_cookbook.ipynb
+- **HFF**: Found in vision_with_tools.ipynb
+- **HTTP**: Found in memory_cookbook.ipynb
+- **ICGB**: Found in vision_with_tools.ipynb
+- **IGHZOK**: Found in vision_with_tools.ipynb
+- **IRP**: Found in vision_with_tools.ipynb
+- **ITO**: Found in vision_with_tools.ipynb
+- **ITU**: Found in vision_with_tools.ipynb
+- **IUL**: Found in vision_with_tools.ipynb
+- **InBiHe**: Found in vision_with_tools.ipynb
+- **IzNfFpRl**: Found in vision_with_tools.ipynb
+- **JIVYR**: Found in vision_with_tools.ipynb
+- **JSON**: Found in tool_choice.ipynb, memory_cookbook.ipynb, vision_with_tools.ipynb, extracting_structured_json.ipynb
+- **KHJJ**: Found in vision_with_tools.ipynb
+- **KuWaOvVo**: Found in vision_with_tools.ipynb
+- **KxmKoff**: Found in vision_with_tools.ipynb
+- **LFS**: Found in vision_with_tools.ipynb
+- **LJJ**: Found in vision_with_tools.ipynb
+- **LLL**: Found in vision_with_tools.ipynb
+- **LOCATION**: Found in extracting_structured_json.ipynb
+- **LVI**: Found in tool_choice.ipynb
+- **LxRx**: Found in vision_with_tools.ipynb
+- **MEHH**: Found in vision_with_tools.ipynb
+- **MESSAGE**: Found in tool_choice.ipynb
+- **MESSAGES**: Found in parallel_tools.ipynb
+- **MFH**: Found in vision_with_tools.ipynb
+- **MKSAWJ**: Found in vision_with_tools.ipynb
+- **MODEL**: Found in memory_cookbook.ipynb
+- **MODEL_NAME**: Found in tool_choice.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **MUJ**: Found in vision_with_tools.ipynb
+- **MemoryToolHandler**: Found in memory_cookbook.ipynb, memory_tool.py
+- **NEW**: Found in memory_cookbook.ipynb
+- **NKTO**: Found in vision_with_tools.ipynb
+- **NOT**: Found in tool_choice.ipynb, memory_cookbook.ipynb
+- **NVF**: Found in vision_with_tools.ipynb
+- **NameError**: Found in calculator_tool.ipynb
+- **NgcTr**: Found in vision_with_tools.ipynb
+- **NsiJttj**: Found in vision_with_tools.ipynb
+- **NxSo**: Found in vision_with_tools.ipynb
+- **OBS**: Found in vision_with_tools.ipynb
+- **OFC**: Found in vision_with_tools.ipynb
+- **OIX**: Found in vision_with_tools.ipynb
+- **OMM**: Found in vision_with_tools.ipynb
+- **ORGANIZATION**: Found in extracting_structured_json.ipynb
+- **OfHakeEaCb**: Found in vision_with_tools.ipynb
+- **OpVq**: Found in vision_with_tools.ipynb
+- **OverflowError**: Found in calculator_tool.ipynb
+- **PAR**: Found in vision_with_tools.ipynb
+- **PERSON**: Found in extracting_structured_json.ipynb
+- **PII**: Found in memory_cookbook.ipynb
+- **Path**: Found in memory_tool.py
+- **PpjzNp**: Found in vision_with_tools.ipynb
+- **PspQn**: Found in vision_with_tools.ipynb
+- **PtztukTef**: Found in vision_with_tools.ipynb
+- **PvzSp**: Found in vision_with_tools.ipynb
+- **PxHhitZye**: Found in vision_with_tools.ipynb
+- **QhcUmx**: Found in vision_with_tools.ipynb
+- **RACE**: Found in memory_cookbook.ipynb
+- **RHH**: Found in vision_with_tools.ipynb
+- **RequestException**: Found in memory_cookbook.ipynb
+- **ResponseResult**: Found in memory_cookbook.ipynb
+- **RuntimeError**: Found in memory_cookbook.ipynb
+- **SCJ**: Found in vision_with_tools.ipynb
+- **SDK**: Found in tool_choice.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **SENT**: Found in tool_choice.ipynb
+- **SESSION**: Found in memory_cookbook.ipynb
+- **SHOULD**: Found in tool_choice.ipynb
+- **SMS**: Found in tool_choice.ipynb
+- **SQL**: Found in memory_cookbook.ipynb
+- **SVV**: Found in vision_with_tools.ipynb
+- **SaveNoteResponse**: Found in tool_use_with_pydantic.ipynb
+- **SoAn**: Found in vision_with_tools.ipynb
+- **SoFi**: Found in tool_choice.ipynb
+- **SuccessResponse**: Found in memory_cookbook.ipynb
+- **SwymPz**: Found in vision_with_tools.ipynb
+- **SyntaxError**: Found in calculator_tool.ipynb
+- **SzbSpm**: Found in vision_with_tools.ipynb
+- **TEXT**: Found in tool_choice.ipynb
+- **TFL**: Found in vision_with_tools.ipynb
+- **TMBRB**: Found in vision_with_tools.ipynb
+- **TST**: Found in vision_with_tools.ipynb
+- **TUFF**: Found in vision_with_tools.ipynb
+- **TextBlock**: Found in tool_choice.ipynb
+- **ThreadPoolExecutor**: Found in memory_cookbook.ipynb
+- **ToolUseBlock**: Found in tool_choice.ipynb
+- **ToolsBetaMessage**: Found in tool_choice.ipynb
+- **TsBs**: Found in vision_with_tools.ipynb
+- **TspubBk**: Found in vision_with_tools.ipynb
+- **TypeError**: Found in calculator_tool.ipynb
+- **TypedDict**: Found in memory_cookbook.ipynb
+- **UCD**: Found in vision_with_tools.ipynb
+- **UCL**: Found in vision_with_tools.ipynb
+- **UHS**: Found in vision_with_tools.ipynb
+- **URL**: Found in memory_cookbook.ipynb
+- **UTF**: Found in memory_tool.py
+- **UnicodeDecodeError**: Found in memory_tool.py
+- **VDRO**: Found in vision_with_tools.ipynb
+- **ValueError**: Found in memory_cookbook.ipynb, parallel_tools.ipynb, memory_tool.py
+- **WARNING**: Found in memory_tool.py
+- **WebScraper**: Found in memory_cookbook.ipynb
+- **WoRyk**: Found in vision_with_tools.ipynb
+- **XPH**: Found in vision_with_tools.ipynb
+- **XSN**: Found in vision_with_tools.ipynb
+- **XuoBw**: Found in vision_with_tools.ipynb
+- **YCK**: Found in vision_with_tools.ipynb
+- **YEO**: Found in vision_with_tools.ipynb
+- **YjsEdu**: Found in vision_with_tools.ipynb
+- **YtwljQlYhQl**: Found in vision_with_tools.ipynb
+- **YvwRyad**: Found in vision_with_tools.ipynb
+- **YxxKxc**: Found in vision_with_tools.ipynb
+- **ZYI**: Found in vision_with_tools.ipynb
+- **ZeroDivisionError**: Found in calculator_tool.ipynb
+- **__init__**: Found in memory_tool.py
+- **_create**: Found in memory_tool.py
+- **_delete**: Found in memory_tool.py
+- **_insert**: Found in memory_tool.py
+- **_rename**: Found in memory_tool.py
+- **_str_replace**: Found in memory_tool.py
+- **_validate_path**: Found in memory_tool.py
+- **_view**: Found in memory_tool.py
+- **analyze_tweet_sentiment**: Found in tool_choice.ipynb
+- **api_key**: Found in memory_cookbook.ipynb
+- **as_completed**: Found in memory_cookbook.ipynb
+- **base_path**: Found in memory_cookbook.ipynb, memory_tool.py
+- **base_url**: Found in memory_cookbook.ipynb
+- **batch_tool**: Found in parallel_tools.ipynb
+- **binary_data**: Found in vision_with_tools.ipynb
+- **cancel_order**: Found in customer_service_agent.ipynb
+- **cell_type**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **chat_with_claude**: Found in calculator_tool.ipynb
+- **chat_with_web_search**: Found in tool_choice.ipynb
+- **chatbot_interaction**: Found in tool_use_with_pydantic.ipynb, customer_service_agent.ipynb
+- **claude_memory_features**: Found in memory_cookbook.ipynb
+- **clear_all_memory**: Found in memory_cookbook.ipynb, memory_tool.py
+- **clear_at_least**: Found in memory_cookbook.ipynb
+- **code_review_demo**: Found in memory_cookbook.ipynb
+- **code_to_review**: Found in memory_cookbook.ipynb
+- **codemirror_mode**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **concurrency_patterns**: Found in memory_cookbook.ipynb
+- **content_length**: Found in memory_cookbook.ipynb
+- **context_cleared**: Found in memory_cookbook.ipynb
+- **context_management**: Found in memory_cookbook.ipynb
+- **customer_id**: Found in customer_service_agent.ipynb
+- **data_processor_code**: Found in memory_cookbook.ipynb
+- **demo_helpers**: Found in memory_cookbook.ipynb
+- **demo_memory**: Found in memory_cookbook.ipynb
+- **disable_parallel_tool_use**: Found in parallel_tools.ipynb
+- **display_name**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **end_line**: Found in memory_tool.py
+- **end_turn**: Found in tool_choice.ipynb, customer_service_agent.ipynb
+- **error_count**: Found in memory_cookbook.ipynb
+- **error_type**: Found in memory_cookbook.ipynb
+- **exc_tb**: Found in memory_cookbook.ipynb
+- **exc_type**: Found in memory_cookbook.ipynb
+- **exc_val**: Found in memory_cookbook.ipynb
+- **execute**: Found in memory_tool.py
+- **execute_result**: Found in tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb
+- **execution_count**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **exist_ok**: Found in memory_tool.py
+- **extracting_structured_json**: Found in tool_choice.ipynb
+- **eye_color**: Found in extracting_structured_json.ipynb
+- **facial_features**: Found in extracting_structured_json.ipynb
+- **facial_hair**: Found in extracting_structured_json.ipynb
+- **failed_count**: Found in memory_cookbook.ipynb
+- **failed_queue**: Found in memory_cookbook.ipynb
+- **failed_urls**: Found in memory_cookbook.ipynb
+- **fetch_all**: Found in memory_cookbook.ipynb
+- **fetch_endpoint**: Found in memory_cookbook.ipynb
+- **fetch_url**: Found in memory_cookbook.ipynb
+- **file_extension**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **file_path**: Found in memory_cookbook.ipynb
+- **file_text**: Found in memory_cookbook.ipynb, memory_tool.py
+- **final_response**: Found in tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb
+- **find_all**: Found in extracting_structured_json.ipynb
+- **folder_name**: Found in memory_cookbook.ipynb
+- **full_path**: Found in memory_tool.py
+- **generate_response**: Found in tool_use_with_pydantic.ipynb
+- **get_customer_info**: Found in tool_choice.ipynb, customer_service_agent.ipynb
+- **get_order_details**: Found in customer_service_agent.ipynb
+- **get_stats**: Found in memory_cookbook.ipynb
+- **get_time**: Found in parallel_tools.ipynb
+- **get_weather**: Found in parallel_tools.ipynb
+- **how_to_enable_json_mode**: Found in extracting_structured_json.ipynb
+- **image_file**: Found in vision_with_tools.ipynb
+- **image_path**: Found in vision_with_tools.ipynb
+- **input_schema**: Found in tool_choice.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **input_tokens**: Found in tool_choice.ipynb, memory_cookbook.ipynb
+- **insert_line**: Found in memory_cookbook.ipynb, memory_tool.py
+- **insert_text**: Found in memory_cookbook.ipynb, memory_tool.py
+- **is_dir**: Found in memory_tool.py
+- **is_file**: Found in memory_tool.py
+- **is_public**: Found in tool_use_with_pydantic.ipynb
+- **json_classification**: Found in extracting_structured_json.ipynb
+- **json_entities**: Found in extracting_structured_json.ipynb
+- **json_sentiment**: Found in extracting_structured_json.ipynb
+- **json_summary**: Found in extracting_structured_json.ipynb
+- **language_info**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **last_content_block**: Found in tool_choice.ipynb, vision_with_tools.ipynb
+- **last_tool_call**: Found in parallel_tools.ipynb
+- **load_dotenv**: Found in memory_cookbook.ipynb
+- **make_query_and_print_result**: Found in parallel_tools.ipynb
+- **max_tokens**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **max_turns**: Found in memory_cookbook.ipynb
+- **max_workers**: Found in memory_cookbook.ipynb
+- **media_type**: Found in vision_with_tools.ipynb
+- **memory_demo**: Found in memory_cookbook.ipynb
+- **memory_handler**: Found in memory_cookbook.ipynb
+- **memory_root**: Found in memory_tool.py
+- **memory_storage**: Found in memory_cookbook.ipynb, memory_tool.py
+- **memory_storage_path**: Found in memory_cookbook.ipynb
+- **memory_tool**: Found in memory_cookbook.ipynb
+- **message_list**: Found in vision_with_tools.ipynb
+- **model_dump**: Found in tool_use_with_pydantic.ipynb
+- **nbconvert_exporter**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **nbformat_minor**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **negative_score**: Found in tool_choice.ipynb, extracting_structured_json.ipynb
+- **neutral_score**: Found in tool_choice.ipynb, extracting_structured_json.ipynb
+- **new_content**: Found in memory_tool.py
+- **new_full_path**: Found in memory_tool.py
+- **new_path**: Found in memory_cookbook.ipynb, memory_tool.py
+- **new_str**: Found in memory_cookbook.ipynb, memory_tool.py
+- **nis_public**: Found in tool_use_with_pydantic.ipynb
+- **numbered_lines**: Found in memory_tool.py
+- **nutrition_label**: Found in vision_with_tools.ipynb
+- **nutrition_tool**: Found in vision_with_tools.ipynb
+- **old_full_path**: Found in memory_tool.py
+- **old_path**: Found in memory_cookbook.ipynb, memory_tool.py
+- **old_str**: Found in memory_cookbook.ipynb, memory_tool.py
+- **order_id**: Found in customer_service_agent.ipynb
+- **output_tokens**: Found in tool_choice.ipynb
+- **output_type**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **positive_score**: Found in tool_choice.ipynb, extracting_structured_json.ipynb
+- **print_all_characteristics**: Found in extracting_structured_json.ipynb
+- **print_classification**: Found in extracting_structured_json.ipynb
+- **print_context_management_info**: Found in memory_cookbook.ipynb
+- **print_entities**: Found in extracting_structured_json.ipynb
+- **print_nutrition_info**: Found in vision_with_tools.ipynb
+- **print_sentiment_scores**: Found in tool_choice.ipynb, extracting_structured_json.ipynb
+- **print_summary**: Found in extracting_structured_json.ipynb
+- **process_tool_call**: Found in parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb
+- **process_tool_with_maybe_batch**: Found in parallel_tools.ipynb
+- **pygments_lexer**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **raise_for_status**: Found in memory_cookbook.ipynb
+- **read_text**: Found in memory_tool.py
+- **relative_path**: Found in memory_tool.py
+- **relative_to**: Found in memory_tool.py
+- **results_count**: Found in memory_cookbook.ipynb
+- **results_queue**: Found in memory_cookbook.ipynb
+- **return_exceptions**: Found in memory_cookbook.ipynb
+- **review_code**: Found in memory_cookbook.ipynb
+- **review_progress**: Found in memory_cookbook.ipynb
+- **run_conversation_loop**: Found in memory_cookbook.ipynb
+- **run_conversation_turn**: Found in memory_cookbook.ipynb
+- **sample_code**: Found in memory_cookbook.ipynb
+- **save_note**: Found in tool_use_with_pydantic.ipynb
+- **save_note_response**: Found in tool_use_with_pydantic.ipynb
+- **scrape_urls**: Found in memory_cookbook.ipynb
+- **send_text_to_user**: Found in tool_choice.ipynb
+- **shutil**: Found in memory_tool.py
+- **sms_chatbot**: Found in tool_choice.ipynb
+- **sql_code**: Found in memory_cookbook.ipynb
+- **sql_query_builder**: Found in memory_cookbook.ipynb
+- **start_line**: Found in memory_tool.py
+- **start_num**: Found in memory_tool.py
+- **status_code**: Found in memory_cookbook.ipynb
+- **stop_reason**: Found in tool_choice.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb
+- **stop_sequence**: Found in tool_choice.ipynb
+- **str_replace**: Found in memory_cookbook.ipynb, memory_tool.py
+- **sub_indent**: Found in memory_cookbook.ipynb
+- **success_rate**: Found in memory_cookbook.ipynb
+- **system_prompt**: Found in tool_choice.ipynb
+- **thread_safety**: Found in memory_cookbook.ipynb
+- **time_tool**: Found in parallel_tools.ipynb
+- **tool_choice**: Found in tool_choice.ipynb, parallel_tools.ipynb, extracting_structured_json.ipynb
+- **tool_input**: Found in parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb
+- **tool_inputs**: Found in tool_choice.ipynb, vision_with_tools.ipynb
+- **tool_name**: Found in tool_choice.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb
+- **tool_output**: Found in extracting_structured_json.ipynb
+- **tool_result**: Found in parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb
+- **tool_results**: Found in memory_cookbook.ipynb
+- **tool_use**: Found in tool_choice.ipynb, memory_cookbook.ipynb, parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, vision_with_tools.ipynb, calculator_tool.ipynb, extracting_structured_json.ipynb
+- **tool_use_id**: Found in parallel_tools.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb
+- **tool_uses**: Found in memory_cookbook.ipynb
+- **total_carbs**: Found in vision_with_tools.ipynb
+- **total_fat**: Found in vision_with_tools.ipynb
+- **total_responses**: Found in memory_cookbook.ipynb
+- **total_results**: Found in memory_cookbook.ipynb
+- **user_message**: Found in tool_choice.ipynb, tool_use_with_pydantic.ipynb, customer_service_agent.ipynb, calculator_tool.ipynb
+- **user_query**: Found in tool_choice.ipynb
+- **view_range**: Found in memory_tool.py
+- **weather_tool**: Found in parallel_tools.ipynb
+- **web_search**: Found in tool_choice.ipynb
+- **web_search_tool**: Found in tool_choice.ipynb
+- **write_text**: Found in memory_tool.py
+- **your_api_key_here**: Found in .env.example
+
+---
+*Generated by Repo Book Generator v1.0.0*

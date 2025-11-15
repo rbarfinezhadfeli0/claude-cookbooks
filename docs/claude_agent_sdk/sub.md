@@ -1,0 +1,113 @@
+# Keywords Summary: claude_agent_sdk
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **1. Install uv, [node](https://nodejs.org/en/download/), and the Claude Code CLI (if you haven't already)**: Found in README.md
+- **2. Clone and set up the project**: Found in README.md
+- **3. Register venv as Jupyter kernel so that you can use it in the notebooks**: Found in README.md
+- **4. Claude API Key**: Found in README.md
+- **5. GitHub Token for Notebook 02**: Found in README.md
+- **AGENT**: Found in 00_The_one_liner_research_agent.ipynb
+- **ANTHROPIC_API_KEY**: Found in README.md, 00_The_one_liner_research_agent.ipynb, .env.example
+- **API**: Found in README.md, 00_The_one_liner_research_agent.ipynb, .env.example
+- **ARR**: Found in 01_The_chief_of_staff_agent.ipynb
+- **BIOS**: Found in 02_The_observability_agent.ipynb
+- **Background**: Found in README.md
+- **Beyond Coding: The Agent Builder's Toolkit**: Found in README.md
+- **Building Powerful Agents with the Claude Agent SDK**: Found in README.md
+- **CEO**: Found in README.md, 01_The_chief_of_staff_agent.ipynb
+- **CLAUDE**: Found in README.md, .gitignore, 01_The_chief_of_staff_agent.ipynb
+- **CLAUDE_PROJECT_DIR**: Found in 01_The_chief_of_staff_agent.ipynb
+- **CLI**: Found in README.md
+- **CONVERSATION**: Found in 00_The_one_liner_research_agent.ipynb
+- **ClaudeAgentOptions**: Found in README.md, 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **Complete Agent Implementations**: Found in README.md
+- **Contributing**: Found in README.md
+- **DevOps**: Found in README.md, 02_The_observability_agent.ipynb
+- **EXPANDS**: Found in 01_The_chief_of_staff_agent.ipynb
+- **ExitPlanMode**: Found in 01_The_chief_of_staff_agent.ipynb
+- **GITHUB_PERSONAL_ACCESS_TOKEN**: Found in 02_The_observability_agent.ipynb
+- **GITHUB_TOKEN**: Found in README.md, 02_The_observability_agent.ipynb, .env.example
+- **Getting Started**: Found in README.md
+- **GitHub**: Found in README.md, 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, .env.example
+- **IMPORTANT**: Found in 02_The_observability_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **LsSf**: Found in README.md
+- **MCP**: Found in README.md, 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb, .env.example
+- **MERN**: Found in 00_The_one_liner_research_agent.ipynb
+- **MODEL**: Found in 00_The_one_liner_research_agent.ipynb
+- **MultiEdit**: Found in 01_The_chief_of_staff_agent.ipynb
+- **Notebook Structure & Content**: Found in README.md
+- **ONLY**: Found in 02_The_observability_agent.ipynb
+- **PostToolUse**: Found in 01_The_chief_of_staff_agent.ipynb
+- **RAG**: Found in 00_The_one_liner_research_agent.ipynb
+- **README**: Found in pyproject.toml
+- **SDK**: Found in README.md, 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb, .env.example
+- **SOTA**: Found in README.md
+- **SmartDev**: Found in 01_The_chief_of_staff_agent.ipynb
+- **TIMELINE**: Found in 00_The_one_liner_research_agent.ipynb
+- **TechStart**: Found in 01_The_chief_of_staff_agent.ipynb
+- **The Evolution of Claude Agent SDK**: Found in README.md
+- **TodoWrite**: Found in 02_The_observability_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **Tutorial Series Overview**: Found in README.md
+- **WebFetch**: Found in 02_The_observability_agent.ipynb
+- **WebSearch**: Found in README.md, 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **What You'll Learn**: Found in README.md
+- **[Notebook 00: The One-Liner Research Agent](00_The_one_liner_research_agent.ipynb)**: Found in README.md
+- **[Notebook 01: The Chief of Staff Agent](01_The_chief_of_staff_agent.ipynb)**: Found in README.md
+- **[Notebook 02: The Observability Agent](02_The_observability_agent.ipynb)**: Found in README.md
+- **agent_visualizer**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **allowed_tools**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **budget_impact**: Found in 01_The_chief_of_staff_agent.ipynb
+- **cell_type**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **chief_of_staff**: Found in 01_The_chief_of_staff_agent.ipynb
+- **chief_of_staff_agent**: Found in README.md, 02_The_observability_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **claude_agent_sdk**: Found in README.md, 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **codemirror_mode**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **continue_conversation**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **decision_matrix**: Found in 01_The_chief_of_staff_agent.ipynb
+- **disallowed_tools**: Found in 00_The_one_liner_research_agent.ipynb
+- **display_name**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **execute_result**: Found in 01_The_chief_of_staff_agent.ipynb
+- **execution_count**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **file_extension**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **financial_forecast**: Found in 01_The_chief_of_staff_agent.ipynb
+- **flow_diagram**: Found in 01_The_chief_of_staff_agent.ipynb
+- **get_activity_text**: Found in 00_The_one_liner_research_agent.ipynb
+- **git_mcp**: Found in 02_The_observability_agent.ipynb
+- **github_mcp**: Found in 02_The_observability_agent.ipynb
+- **hiring_decision**: Found in 01_The_chief_of_staff_agent.ipynb
+- **hiring_impact**: Found in 01_The_chief_of_staff_agent.ipynb
+- **ipynb_checkpoints**: Found in .gitignore
+- **language_info**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **load_dotenv**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **mcp_server_git**: Found in 02_The_observability_agent.ipynb
+- **mcp_servers**: Found in 02_The_observability_agent.ipynb
+- **messages_executive**: Found in 01_The_chief_of_staff_agent.ipynb
+- **messages_technical**: Found in 01_The_chief_of_staff_agent.ipynb
+- **nbconvert_exporter**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **nbformat_minor**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **observability_agent**: Found in README.md, 02_The_observability_agent.ipynb
+- **output_reports**: Found in 01_The_chief_of_staff_agent.ipynb
+- **output_style**: Found in 01_The_chief_of_staff_agent.ipynb
+- **output_type**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **permission_mode**: Found in 02_The_observability_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **print_activity**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **print_final_result**: Found in 00_The_one_liner_research_agent.ipynb
+- **projects_claude**: Found in 00_The_one_liner_research_agent.ipynb
+- **pygments_lexer**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **receive_response**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **report_history**: Found in 01_The_chief_of_staff_agent.ipynb
+- **research_agent**: Found in README.md, 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb
+- **send_query**: Found in 02_The_observability_agent.ipynb, 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **simple_calculation**: Found in 01_The_chief_of_staff_agent.ipynb
+- **subagent_type**: Found in 01_The_chief_of_staff_agent.ipynb
+- **system_prompt**: Found in 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **talent_scorer**: Found in 01_The_chief_of_staff_agent.ipynb
+- **tool_usage_log**: Found in 01_The_chief_of_staff_agent.ipynb
+- **visualize_conversation**: Found in 00_The_one_liner_research_agent.ipynb, 01_The_chief_of_staff_agent.ipynb
+- **your_key_here**: Found in 00_The_one_liner_research_agent.ipynb
+
+---
+*Generated by Repo Book Generator v1.0.0*

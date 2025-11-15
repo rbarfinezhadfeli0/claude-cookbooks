@@ -1,0 +1,203 @@
+# Keywords Summary: .
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ACTION**: Found in LICENSE
+- **AND**: Found in LICENSE
+- **ANTHROPIC_API_KEY**: Found in CONTRIBUTING.md, .env.example
+- **ANY**: Found in LICENSE
+- **API**: Found in lychee.toml, pyproject.toml, README.md, CONTRIBUTING.md, .env.example
+- **ARISING**: Found in LICENSE
+- **AUTHORS**: Found in LICENSE
+- **AWS**: Found in README.md
+- **Additional Resources**: Found in README.md
+- **Advanced Techniques**: Found in README.md
+- **BUT**: Found in LICENSE
+- **Before Committing**: Found in CONTRIBUTING.md
+- **CI/CD**: Found in CONTRIBUTING.md
+- **CLAIM**: Found in LICENSE
+- **CLAUDE_MODEL**: Found in .env.example
+- **CONNECTION**: Found in LICENSE
+- **CONTRACT**: Found in LICENSE
+- **COPYRIGHT**: Found in LICENSE
+- **Capabilities**: Found in README.md
+- **Check all notebooks**: Found in CONTRIBUTING.md
+- **Claude Code Slash Commands**: Found in CONTRIBUTING.md
+- **Claude Cookbooks**: Found in README.md
+- **Contributing**: Found in README.md
+- **Contributing to Claude Cookbooks**: Found in CONTRIBUTING.md
+- **Contribution Guidelines**: Found in CONTRIBUTING.md
+- **DAMAGES**: Found in LICENSE
+- **DEALINGS**: Found in LICENSE
+- **DEBUG**: Found in .env.example
+- **DLL**: Found in .gitignore
+- **Development Setup**: Found in CONTRIBUTING.md
+- **ENV**: Found in .gitignore
+- **EVENT**: Found in LICENSE
+- **EXPRESS**: Found in LICENSE
+- **ExecutePreprocessor**: Found in CONTRIBUTING.md
+- **Explore Further**: Found in README.md
+- **FITNESS**: Found in LICENSE
+- **FOR**: Found in LICENSE
+- **FROM**: Found in LICENSE
+- **Getting Help**: Found in CONTRIBUTING.md
+- **Git Workflow**: Found in CONTRIBUTING.md
+- **GitHub**: Found in CONTRIBUTING.md
+- **HOLDERS**: Found in LICENSE
+- **IMPLIED**: Found in LICENSE
+- **INCLUDING**: Found in LICENSE
+- **JSON**: Found in README.md
+- **KIND**: Found in LICENSE
+- **LIABILITY**: Found in LICENSE
+- **LIABLE**: Found in LICENSE
+- **LIMITED**: Found in LICENSE
+- **License**: Found in CONTRIBUTING.md
+- **Local Testing**: Found in CONTRIBUTING.md
+- **LsSf**: Found in CONTRIBUTING.md
+- **MANIFEST**: Found in .gitignore
+- **MAX_TOKENS**: Found in .env.example
+- **MERCHANTABILITY**: Found in LICENSE
+- **MIT**: Found in CONTRIBUTING.md, LICENSE
+- **Multimodal Capabilities**: Found in README.md
+- **NONINFRINGEMENT**: Found in LICENSE
+- **NOT**: Found in LICENSE
+- **Notebook Best Practices**: Found in CONTRIBUTING.md
+- **OTHER**: Found in LICENSE
+- **OTHERWISE**: Found in LICENSE
+- **OUT**: Found in LICENSE
+- **PARTICULAR**: Found in LICENSE
+- **PEP**: Found in .gitignore
+- **PHONY**: Found in Makefile
+- **PROVIDED**: Found in LICENSE
+- **PURPOSE**: Found in LICENSE
+- **Pre-commit Hooks**: Found in CONTRIBUTING.md
+- **Prerequisites**: Found in README.md, CONTRIBUTING.md
+- **Pull Request Guidelines**: Found in CONTRIBUTING.md
+- **PyBuilder**: Found in .gitignore
+- **PyInstaller**: Found in .gitignore
+- **PyPy**: Found in uv.lock
+- **Quality Standards**: Found in CONTRIBUTING.md
+- **Quick Start**: Found in CONTRIBUTING.md
+- **README**: Found in CONTRIBUTING.md
+- **Run pre-commit on all files**: Found in CONTRIBUTING.md
+- **Run the same validations that CI will run**: Found in CONTRIBUTING.md
+- **SHALL**: Found in LICENSE
+- **SOFTWARE**: Found in LICENSE
+- **SQL**: Found in README.md
+- **SageMath**: Found in .gitignore
+- **Security**: Found in CONTRIBUTING.md
+- **TEST_MODE**: Found in .env.example
+- **THE**: Found in LICENSE
+- **TORT**: Found in LICENSE
+- **Table of recipes**: Found in README.md
+- **Testing**: Found in CONTRIBUTING.md
+- **The Notebook Validation Stack**: Found in CONTRIBUTING.md
+- **Third-Party Integrations**: Found in README.md
+- **Tool Use and Integration**: Found in README.md
+- **USE**: Found in LICENSE
+- **WARRANTIES**: Found in LICENSE
+- **WARRANTY**: Found in LICENSE
+- **WHETHER**: Found in LICENSE
+- **WITH**: Found in LICENSE
+- **WITHOUT**: Found in LICENSE
+- **annotated_types**: Found in uv.lock
+- **anthropic_api_fundamentals**: Found in README.md
+- **anthropic_cookbook**: Found in pyproject.toml
+- **api_key**: Found in CONTRIBUTING.md
+- **async_lru**: Found in uv.lock
+- **best_practices_for_vision**: Found in README.md
+- **building_evals**: Found in README.md
+- **building_moderation_filter**: Found in README.md
+- **calculator_tool**: Found in README.md
+- **charset_normalizer**: Found in uv.lock
+- **customer_service_agent**: Found in README.md
+- **demo_memory**: Found in .gitignore
+- **docstring_parser**: Found in uv.lock
+- **exclude_path**: Found in lychee.toml
+- **fallback_extensions**: Found in lychee.toml
+- **getting_started_with_vision**: Found in README.md
+- **hf_xet**: Found in uv.lock
+- **how_to_create_embeddings**: Found in README.md
+- **how_to_enable_json_mode**: Found in README.md
+- **how_to_make_sql_queries**: Found in README.md
+- **how_to_transcribe_text**: Found in README.md
+- **huggingface_hub**: Found in uv.lock
+- **illustrated_responses**: Found in README.md
+- **implementation_name**: Found in uv.lock
+- **include_fragments**: Found in lychee.toml
+- **ipynb_checkpoints**: Found in lychee.toml, .gitignore
+- **ipython_config**: Found in .gitignore
+- **ipython_pygments_lexers**: Found in uv.lock
+- **jsonschema_specifications**: Found in uv.lock
+- **jupyter_client**: Found in uv.lock
+- **jupyter_console**: Found in uv.lock
+- **jupyter_core**: Found in uv.lock
+- **jupyter_events**: Found in uv.lock
+- **jupyter_lsp**: Found in uv.lock
+- **jupyter_server**: Found in uv.lock
+- **jupyter_server_terminals**: Found in uv.lock
+- **jupyterlab_pygments**: Found in uv.lock
+- **jupyterlab_server**: Found in uv.lock
+- **jupyterlab_widgets**: Found in uv.lock
+- **kernel_name**: Found in CONTRIBUTING.md
+- **langchain_core**: Found in uv.lock
+- **langchain_text_splitters**: Found in uv.lock
+- **local_cache**: Found in .gitignore
+- **local_settings**: Found in .gitignore
+- **matplotlib_inline**: Found in uv.lock
+- **max_cache_age**: Found in lychee.toml
+- **max_redirects**: Found in lychee.toml
+- **max_retries**: Found in lychee.toml
+- **memory_storage**: Found in .gitignore
+- **model_cache**: Found in .gitignore
+- **mypy_cache**: Found in .gitignore
+- **nest_asyncio**: Found in uv.lock
+- **notebook_shim**: Found in uv.lock
+- **notebook_validation_checkpoint**: Found in .gitignore
+- **notebook_validation_state**: Found in .gitignore
+- **os_name**: Found in uv.lock
+- **pass_filenames**: Found in .pre-commit-config.yaml
+- **pdf_upload_summarization**: Found in README.md
+- **platform_machine**: Found in uv.lock
+- **platform_python_implementation**: Found in uv.lock
+- **pre_commit**: Found in uv.lock
+- **profile_default**: Found in .gitignore
+- **prometheus_client**: Found in uv.lock
+- **prompt_caching**: Found in README.md
+- **prompt_toolkit**: Found in uv.lock
+- **pure_eval**: Found in uv.lock
+- **pydantic_core**: Found in uv.lock
+- **pytest_cache**: Found in Makefile, .gitignore
+- **python_dateutil**: Found in uv.lock
+- **python_full_version**: Found in uv.lock
+- **python_json_logger**: Found in uv.lock
+- **rag_using_pinecone**: Found in README.md
+- **read_web_pages_with_haiku**: Found in README.md
+- **reading_charts_graphs_powerpoints**: Found in README.md
+- **requests_toolbelt**: Found in uv.lock
+- **require_https**: Found in lychee.toml
+- **retrieval_augmented_generation**: Found in README.md
+- **retry_wait_time**: Found in lychee.toml
+- **rpds_py**: Found in uv.lock
+- **ruff_cache**: Found in Makefile, .gitignore
+- **skip_code_blocks**: Found in lychee.toml
+- **stack_data**: Found in uv.lock
+- **sys_platform**: Found in uv.lock
+- **test_output**: Found in CONTRIBUTING.md
+- **test_outputs**: Found in .gitignore
+- **third_party**: Found in README.md
+- **tool_use**: Found in README.md, .gitignore
+- **tuned_qa**: Found in .gitignore
+- **typer_slim**: Found in uv.lock
+- **types_or**: Found in .pre-commit-config.yaml
+- **typing_extensions**: Found in uv.lock
+- **typing_inspection**: Found in uv.lock
+- **uri_template**: Found in uv.lock
+- **using_sub_agents**: Found in README.md
+- **validate_notebooks**: Found in .pre-commit-config.yaml, CONTRIBUTING.md
+- **websocket_client**: Found in uv.lock
+
+---
+*Generated by Repo Book Generator v1.0.0*

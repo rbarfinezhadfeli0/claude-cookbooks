@@ -1,0 +1,106 @@
+# Keywords Summary: extended_thinking
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ANSWER**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **ANTHROPIC_API_KEY**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **API**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **BLOCK**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **COMPLETE**: Found in extended_thinking_with_tool_use.ipynb
+- **END**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **ERROR**: Found in extended_thinking_with_tool_use.ipynb
+- **EXECUTING**: Found in extended_thinking_with_tool_use.ipynb
+- **EXECUTION**: Found in extended_thinking_with_tool_use.ipynb
+- **FINAL**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **FOLLOW**: Found in extended_thinking_with_tool_use.ipynb
+- **FULL**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **INITIAL**: Found in extended_thinking_with_tool_use.ipynb
+- **ITERATION**: Found in extended_thinking_with_tool_use.ipynb
+- **MAX_TOKENS**: Found in extended_thinking_with_tool_use.ipynb
+- **MODEL_NAME**: Found in extended_thinking_with_tool_use.ipynb
+- **REDACTED**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **REQUEST**: Found in extended_thinking_with_tool_use.ipynb
+- **RESPONSE**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **RESULT**: Found in extended_thinking_with_tool_use.ipynb
+- **SENDING**: Found in extended_thinking_with_tool_use.ipynb
+- **SUCCESS**: Found in extended_thinking_with_tool_use.ipynb
+- **TEST**: Found in extended_thinking_with_tool_use.ipynb
+- **THINKING**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **THINKING_BUDGET_TOKENS**: Found in extended_thinking_with_tool_use.ipynb
+- **TOOL**: Found in extended_thinking_with_tool_use.ipynb
+- **TextBlock**: Found in extended_thinking.ipynb
+- **USE**: Found in extended_thinking_with_tool_use.ipynb
+- **WARNING**: Found in extended_thinking.ipynb
+- **WITH**: Found in extended_thinking_with_tool_use.ipynb
+- **WITHOUT**: Found in extended_thinking_with_tool_use.ipynb
+- **assistant_blocks**: Found in extended_thinking_with_tool_use.ipynb
+- **base_messages**: Found in extended_thinking.ipynb
+- **base_token_count**: Found in extended_thinking.ipynb
+- **basic_thinking_example**: Found in extended_thinking.ipynb
+- **budget_tokens**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **cell_type**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **codemirror_mode**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **complete_blocks**: Found in extended_thinking_with_tool_use.ipynb
+- **complete_response**: Found in extended_thinking_with_tool_use.ipynb
+- **content_block**: Found in extended_thinking.ipynb
+- **content_block_delta**: Found in extended_thinking.ipynb
+- **content_block_start**: Found in extended_thinking.ipynb
+- **content_block_stop**: Found in extended_thinking.ipynb
+- **context_window**: Found in extended_thinking.ipynb
+- **count_tokens**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **create_sample_messages**: Found in extended_thinking.ipynb
+- **current_block_type**: Found in extended_thinking.ipynb
+- **current_content**: Found in extended_thinking.ipynb
+- **demonstrate_common_errors**: Found in extended_thinking.ipynb
+- **display_name**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **end_turn**: Found in extended_thinking_with_tool_use.ipynb
+- **execution_count**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **file_extension**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **final_answer_tokens**: Found in extended_thinking.ipynb
+- **full_conversation**: Found in extended_thinking_with_tool_use.ipynb
+- **incomplete_response**: Found in extended_thinking_with_tool_use.ipynb
+- **input_schema**: Found in extended_thinking_with_tool_use.ipynb
+- **input_tokens**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **invalid_request_error**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **language_info**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **long_content**: Found in extended_thinking.ipynb
+- **max_tokens**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **message_stop**: Found in extended_thinking.ipynb
+- **multiple_tool_calls_with_thinking**: Found in extended_thinking_with_tool_use.ipynb
+- **nbformat_minor**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **news_data**: Found in extended_thinking_with_tool_use.ipynb
+- **output_type**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **partial_blocks**: Found in extended_thinking_with_tool_use.ipynb
+- **print_thinking_response**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **pygments_lexer**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **redacted_blocks**: Found in extended_thinking.ipynb
+- **redacted_thinking**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **redacted_thinking_example**: Found in extended_thinking.ipynb
+- **second_text**: Found in extended_thinking_with_tool_use.ipynb
+- **second_thinking**: Found in extended_thinking_with_tool_use.ipynb
+- **stop_reason**: Found in extended_thinking_with_tool_use.ipynb
+- **streaming_with_thinking**: Found in extended_thinking.ipynb
+- **text_blocks**: Found in extended_thinking.ipynb
+- **text_delta**: Found in extended_thinking.ipynb
+- **thinking_block_preservation_example**: Found in extended_thinking_with_tool_use.ipynb
+- **thinking_blocks**: Found in extended_thinking_with_tool_use.ipynb, extended_thinking.ipynb
+- **thinking_budgets**: Found in extended_thinking.ipynb
+- **thinking_delta**: Found in extended_thinking.ipynb
+- **thinking_tokens**: Found in extended_thinking.ipynb
+- **token_counting_example**: Found in extended_thinking.ipynb
+- **tool_block**: Found in extended_thinking_with_tool_use.ipynb
+- **tool_result**: Found in extended_thinking_with_tool_use.ipynb
+- **tool_use**: Found in extended_thinking_with_tool_use.ipynb
+- **tool_use_block**: Found in extended_thinking_with_tool_use.ipynb
+- **tool_use_blocks**: Found in extended_thinking_with_tool_use.ipynb
+- **tool_use_id**: Found in extended_thinking_with_tool_use.ipynb
+- **tool_use_with_thinking**: Found in extended_thinking_with_tool_use.ipynb
+- **top_k**: Found in extended_thinking.ipynb
+- **top_p**: Found in extended_thinking.ipynb
+- **weather_data**: Found in extended_thinking_with_tool_use.ipynb
+- **your_api_key_here**: Found in extended_thinking_with_tool_use.ipynb
+
+---
+*Generated by Repo Book Generator v1.0.0*

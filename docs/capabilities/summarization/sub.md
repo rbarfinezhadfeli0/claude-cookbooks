@@ -1,0 +1,127 @@
+# Keywords Summary: capabilities/summarization
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **AGREEMENT**: Found in guide.ipynb
+- **ANTHROPIC_API_KEY**: Found in guide.ipynb
+- **ANY**: Found in guide.ipynb
+- **API**: Found in guide.ipynb
+- **BROTHERS**: Found in guide.ipynb
+- **BSL**: Found in guide.ipynb
+- **BjHjx**: Found in guide.ipynb
+- **CAPIT**: Found in guide.ipynb
+- **CAPITAL**: Found in guide.ipynb
+- **COHEN**: Found in guide.ipynb
+- **COMMERCIAL**: Found in guide.ipynb
+- **COMP**: Found in guide.ipynb
+- **COMPANY**: Found in guide.ipynb
+- **CciIx**: Found in guide.ipynb
+- **Contents**: Found in README.md
+- **DOTALL**: Found in guide.ipynb
+- **DataFrame**: Found in guide.ipynb
+- **FAIL**: Found in guide.ipynb
+- **GmyNx**: Found in guide.ipynb
+- **HYLFY**: Found in guide.ipynb
+- **IokbyaTkc**: Found in guide.ipynb
+- **JSON**: Found in guide.ipynb
+- **LLC**: Found in guide.ipynb
+- **LLM**: Found in guide.ipynb
+- **LLP**: Found in guide.ipynb
+- **LOO**: Found in guide.ipynb
+- **LegalSummaryIndexedDocuments**: Found in guide.ipynb
+- **MANAGEMENT**: Found in guide.ipynb
+- **MatplotlibDeprecationWarning**: Found in guide.ipynb
+- **NanoSphere**: Found in guide.ipynb
+- **OFAC**: Found in guide.ipynb
+- **OabbyhatCiff**: Found in guide.ipynb
+- **PASS**: Found in guide.ipynb
+- **PDF**: Found in guide.ipynb
+- **PPPP**: Found in guide.ipynb
+- **PdfReader**: Found in guide.ipynb
+- **RAG**: Found in guide.ipynb
+- **README**: Found in README.md, guide.ipynb
+- **ROUGE**: Found in guide.ipynb
+- **SEC**: Found in guide.ipynb
+- **SUBLEASE**: Found in guide.ipynb
+- **SUBLESSOR**: Found in guide.ipynb
+- **SpQogb**: Found in guide.ipynb
+- **Summarization with Claude**: Found in README.md
+- **TABERNA**: Found in guide.ipynb
+- **THIS**: Found in guide.ipynb
+- **TechHub**: Found in guide.ipynb
+- **TxMe**: Found in guide.ipynb
+- **UNKNOWN**: Found in guide.ipynb
+- **WHEREAS**: Found in guide.ipynb
+- **XML**: Found in guide.ipynb
+- **add_document**: Found in guide.ipynb
+- **api_key**: Found in guide.ipynb
+- **basic_multishot_response**: Found in guide.ipynb
+- **basic_response**: Found in guide.ipynb
+- **basic_summarize**: Found in guide.ipynb
+- **basic_summarize_multishot**: Found in guide.ipynb
+- **basic_summarize_score**: Found in guide.ipynb
+- **cell_type**: Found in guide.ipynb
+- **chunk_size**: Found in guide.ipynb
+- **chunk_summaries**: Found in guide.ipynb
+- **chunk_text**: Found in guide.ipynb
+- **clean_text**: Found in guide.ipynb
+- **cleaned_text**: Found in guide.ipynb
+- **codemirror_mode**: Found in guide.ipynb
+- **display_data**: Found in guide.ipynb
+- **display_name**: Found in guide.ipynb
+- **doc_content**: Found in guide.ipynb
+- **doc_id**: Found in guide.ipynb
+- **execution_count**: Found in guide.ipynb
+- **extract_relevant_clauses**: Found in guide.ipynb
+- **extract_result**: Found in guide.ipynb
+- **extract_text**: Found in guide.ipynb
+- **extract_text_from_pdf**: Found in guide.ipynb
+- **extracted_text**: Found in guide.ipynb
+- **file_extension**: Found in guide.ipynb
+- **final_summary_prompt**: Found in guide.ipynb
+- **generate_summaries**: Found in guide.ipynb
+- **get_llm_text**: Found in guide.ipynb
+- **guided_legal_summary**: Found in guide.ipynb
+- **guided_legal_summary_score**: Found in guide.ipynb
+- **guided_sublease_summary**: Found in guide.ipynb
+- **language_info**: Found in guide.ipynb
+- **legal_query**: Found in guide.ipynb
+- **legal_summary**: Found in guide.ipynb
+- **llm_ready_text**: Found in guide.ipynb
+- **load_dotenv**: Found in guide.ipynb
+- **long_summary**: Found in guide.ipynb
+- **max_tokens**: Found in guide.ipynb
+- **multiple_subleases**: Found in guide.ipynb
+- **nbconvert_exporter**: Found in guide.ipynb
+- **nbformat_minor**: Found in guide.ipynb
+- **output_type**: Found in guide.ipynb
+- **parse_sections_regex**: Found in guide.ipynb
+- **parsed_sections**: Found in guide.ipynb
+- **pass_rate**: Found in guide.ipynb
+- **pdf_path**: Found in guide.ipynb
+- **prepare_for_llm**: Found in guide.ipynb
+- **pygments_lexer**: Found in guide.ipynb
+- **rank_documents**: Found in guide.ipynb
+- **ranked_indices**: Found in guide.ipynb
+- **ranked_results**: Found in guide.ipynb
+- **ranked_score**: Found in guide.ipynb
+- **ranked_scores**: Found in guide.ipynb
+- **read_csv**: Found in guide.ipynb
+- **relevant_clauses**: Found in guide.ipynb
+- **result_df**: Found in guide.ipynb
+- **result_pivot**: Found in guide.ipynb
+- **score_cols**: Found in guide.ipynb
+- **score_data**: Found in guide.ipynb
+- **stop_sequences**: Found in guide.ipynb
+- **sublease_summary**: Found in guide.ipynb
+- **summarize_long_document**: Found in guide.ipynb
+- **summarize_long_document_score**: Found in guide.ipynb
+- **summary_stats**: Found in guide.ipynb
+- **tight_layout**: Found in guide.ipynb
+- **top_doc_id**: Found in guide.ipynb
+- **top_k**: Found in guide.ipynb
+
+---
+*Generated by Repo Book Generator v1.0.0*

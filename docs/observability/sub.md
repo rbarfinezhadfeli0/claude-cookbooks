@@ -1,0 +1,106 @@
+# Keywords Summary: observability
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ANTHROPIC_ADMIN_API_KEY**: Found in usage_cost_api.ipynb
+- **API**: Found in usage_cost_api.ipynb
+- **CSV**: Found in usage_cost_api.ipynb
+- **DictWriter**: Found in usage_cost_api.ipynb
+- **RequestException**: Found in usage_cost_api.ipynb
+- **TypeError**: Found in usage_cost_api.ipynb
+- **USD**: Found in usage_cost_api.ipynb
+- **ValueError**: Found in usage_cost_api.ipynb
+- **all_buckets**: Found in usage_cost_api.ipynb
+- **all_data**: Found in usage_cost_api.ipynb
+- **amount_usd**: Found in usage_cost_api.ipynb
+- **analyze_cost_data**: Found in usage_cost_api.ipynb
+- **analyze_usage_data**: Found in usage_cost_api.ipynb
+- **api_key**: Found in usage_cost_api.ipynb
+- **base_uri**: Found in usage_cost_api.ipynb
+- **base_url**: Found in usage_cost_api.ipynb
+- **bucket_cache_creation**: Found in usage_cost_api.ipynb
+- **bucket_cache_reads**: Found in usage_cost_api.ipynb
+- **bucket_cost**: Found in usage_cost_api.ipynb
+- **bucket_output**: Found in usage_cost_api.ipynb
+- **bucket_uncached**: Found in usage_cost_api.ipynb
+- **bucket_web_searches**: Found in usage_cost_api.ipynb
+- **bucket_width**: Found in usage_cost_api.ipynb
+- **cache_creation**: Found in usage_cost_api.ipynb
+- **cache_creation_tokens**: Found in usage_cost_api.ipynb
+- **cache_efficiency**: Found in usage_cost_api.ipynb
+- **cache_read_input_tokens**: Found in usage_cost_api.ipynb
+- **cache_read_tokens**: Found in usage_cost_api.ipynb
+- **cache_reads**: Found in usage_cost_api.ipynb
+- **cell_type**: Found in usage_cost_api.ipynb
+- **codemirror_mode**: Found in usage_cost_api.ipynb
+- **cost_data**: Found in usage_cost_api.ipynb
+- **cost_minor_units**: Found in usage_cost_api.ipynb
+- **cost_report**: Found in usage_cost_api.ipynb
+- **cost_response**: Found in usage_cost_api.ipynb
+- **cost_usd**: Found in usage_cost_api.ipynb
+- **current_params**: Found in usage_cost_api.ipynb
+- **daily_costs**: Found in usage_cost_api.ipynb
+- **daily_data**: Found in usage_cost_api.ipynb
+- **daily_usage**: Found in usage_cost_api.ipynb
+- **days_back**: Found in usage_cost_api.ipynb
+- **display_name**: Found in usage_cost_api.ipynb
+- **end_time**: Found in usage_cost_api.ipynb
+- **ending_at**: Found in usage_cost_api.ipynb
+- **execution_count**: Found in usage_cost_api.ipynb
+- **export_costs_to_csv**: Found in usage_cost_api.ipynb
+- **export_usage_to_csv**: Found in usage_cost_api.ipynb
+- **fetch_all_usage_data**: Found in usage_cost_api.ipynb
+- **file_extension**: Found in usage_cost_api.ipynb
+- **filter_usage_example**: Found in usage_cost_api.ipynb
+- **filtered_usage**: Found in usage_cost_api.ipynb
+- **get_daily_costs**: Found in usage_cost_api.ipynb
+- **get_daily_usage**: Found in usage_cost_api.ipynb
+- **get_usage_by_model**: Found in usage_cost_api.ipynb
+- **group_by**: Found in usage_cost_api.ipynb
+- **has_more**: Found in usage_cost_api.ipynb
+- **language_info**: Found in usage_cost_api.ipynb
+- **large_dataset**: Found in usage_cost_api.ipynb
+- **large_dataset_example**: Found in usage_cost_api.ipynb
+- **max_pages**: Found in usage_cost_api.ipynb
+- **model_usage**: Found in usage_cost_api.ipynb
+- **my_cost_data**: Found in usage_cost_api.ipynb
+- **my_usage_data**: Found in usage_cost_api.ipynb
+- **nbconvert_exporter**: Found in usage_cost_api.ipynb
+- **nbformat_minor**: Found in usage_cost_api.ipynb
+- **next_page**: Found in usage_cost_api.ipynb
+- **output_file**: Found in usage_cost_api.ipynb
+- **output_tokens**: Found in usage_cost_api.ipynb
+- **output_type**: Found in usage_cost_api.ipynb
+- **page_count**: Found in usage_cost_api.ipynb
+- **page_data**: Found in usage_cost_api.ipynb
+- **pygments_lexer**: Found in usage_cost_api.ipynb
+- **raise_for_status**: Found in usage_cost_api.ipynb
+- **server_tool_use**: Found in usage_cost_api.ipynb
+- **server_tools**: Found in usage_cost_api.ipynb
+- **service_tier**: Found in usage_cost_api.ipynb
+- **service_tiers**: Found in usage_cost_api.ipynb
+- **start_time**: Found in usage_cost_api.ipynb
+- **starting_at**: Found in usage_cost_api.ipynb
+- **status_code**: Found in usage_cost_api.ipynb
+- **test_connection**: Found in usage_cost_api.ipynb
+- **total_cache_creation**: Found in usage_cost_api.ipynb
+- **total_cache_reads**: Found in usage_cost_api.ipynb
+- **total_cost_minor_units**: Found in usage_cost_api.ipynb
+- **total_cost_usd**: Found in usage_cost_api.ipynb
+- **total_input_tokens**: Found in usage_cost_api.ipynb
+- **total_output**: Found in usage_cost_api.ipynb
+- **total_tokens**: Found in usage_cost_api.ipynb
+- **total_uncached_input**: Found in usage_cost_api.ipynb
+- **total_web_searches**: Found in usage_cost_api.ipynb
+- **uncached_input_tokens**: Found in usage_cost_api.ipynb
+- **usage_data**: Found in usage_cost_api.ipynb
+- **usage_report**: Found in usage_cost_api.ipynb
+- **usage_response**: Found in usage_cost_api.ipynb
+- **web_search_requests**: Found in usage_cost_api.ipynb
+- **web_searches**: Found in usage_cost_api.ipynb
+- **workspace_id**: Found in usage_cost_api.ipynb
+
+---
+*Generated by Repo Book Generator v1.0.0*

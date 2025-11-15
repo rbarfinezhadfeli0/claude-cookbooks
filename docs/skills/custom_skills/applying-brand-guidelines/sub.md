@@ -1,0 +1,199 @@
+# Keywords Summary: skills/custom_skills/applying-brand-guidelines
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **Accessibility Standards**: Found in REFERENCE.md
+- **Application Instructions**: Found in SKILL.md
+- **BRAND**: Found in validate_brand.py
+- **Before Finalizing**: Found in SKILL.md
+- **Brand Guidelines Reference**: Found in REFERENCE.md
+- **Brand Identity**: Found in SKILL.md
+- **BrandFormatter**: Found in apply_brand.py
+- **BrandGuidelines**: Found in validate_brand.py
+- **BrandValidator**: Found in validate_brand.py
+- **CMYK**: Found in REFERENCE.md
+- **COLORS**: Found in apply_brand.py
+- **COMPANY**: Found in apply_brand.py
+- **CONFIDENTIAL**: Found in apply_brand.py
+- **Color Codes Reference**: Found in REFERENCE.md
+- **Color Contrast**: Found in REFERENCE.md
+- **Color Palette**: Found in SKILL.md
+- **Common Mistakes to Avoid**: Found in REFERENCE.md
+- **Company: Acme Corporation**: Found in SKILL.md
+- **Contact for Questions**: Found in REFERENCE.md
+- **Content Guidelines**: Found in SKILL.md
+- **Corporate Brand Guidelines Skill**: Found in SKILL.md
+- **Currency Display**: Found in REFERENCE.md
+- **DRAFT**: Found in apply_brand.py
+- **Data Presentation**: Found in SKILL.md
+- **Date Formats by Region**: Found in REFERENCE.md
+- **Department-Specific Guidelines**: Found in REFERENCE.md
+- **Dict**: Found in validate_brand.py, apply_brand.py
+- **Document Standards**: Found in SKILL.md
+- **Document Templates**: Found in REFERENCE.md
+- **EUR**: Found in REFERENCE.md
+- **Email Signature**: Found in REFERENCE.md
+- **Examples**: Found in REFERENCE.md
+- **Excel Spreadsheets**: Found in SKILL.md
+- **FAILED**: Found in validate_brand.py
+- **FFFFFF**: Found in REFERENCE.md, validate_brand.py, SKILL.md, apply_brand.py
+- **FONTS**: Found in apply_brand.py
+- **File Naming Conventions**: Found in REFERENCE.md
+- **FileNotFoundError**: Found in validate_brand.py
+- **Finance**: Found in REFERENCE.md
+- **Font Sizes**: Found in REFERENCE.md
+- **For Digital (RGB/Hex)**: Found in REFERENCE.md
+- **For Print (CMYK)**: Found in REFERENCE.md
+- **GBP**: Found in REFERENCE.md
+- **IGNORECASE**: Found in validate_brand.py
+- **ISO**: Found in REFERENCE.md
+- **International Considerations**: Found in REFERENCE.md
+- **JSON**: Found in validate_brand.py
+- **Legal**: Found in REFERENCE.md
+- **Logo Usage**: Found in SKILL.md
+- **Marketing**: Found in REFERENCE.md
+- **Must-Have Elements**: Found in REFERENCE.md
+- **Never Use**: Found in REFERENCE.md
+- **Notes**: Found in SKILL.md
+- **PASSED**: Found in validate_brand.py
+- **PDF**: Found in SKILL.md, apply_brand.py
+- **PDF Documents**: Found in SKILL.md
+- **PowerPoint**: Found in SKILL.md, apply_brand.py
+- **PowerPoint Presentations**: Found in SKILL.md
+- **Prohibited Elements**: Found in SKILL.md
+- **Quality Standards**: Found in SKILL.md
+- **Quick Reference Card**: Found in REFERENCE.md
+- **REPORT**: Found in validate_brand.py
+- **RGB**: Found in REFERENCE.md, validate_brand.py, SKILL.md
+- **Report Header**: Found in REFERENCE.md
+- **SAMPLE**: Found in apply_brand.py
+- **SKILL**: Found in validate_brand.py
+- **SUGGESTIONS**: Found in validate_brand.py
+- **Scripts**: Found in SKILL.md
+- **Slide Footer**: Found in REFERENCE.md
+- **Standard Format**: Found in REFERENCE.md
+- **Standard Phrases**: Found in SKILL.md
+- **Tone of Voice**: Found in SKILL.md
+- **TypeError**: Found in validate_brand.py
+- **Typography**: Found in SKILL.md
+- **USD**: Found in REFERENCE.md
+- **VALIDATION**: Found in validate_brand.py
+- **VIOLATIONS**: Found in validate_brand.py
+- **ValidationResult**: Found in validate_brand.py
+- **ValueError**: Found in apply_brand.py
+- **Version History**: Found in REFERENCE.md
+- **Visual Standards**: Found in SKILL.md
+- **WARNINGS**: Found in validate_brand.py
+- **XXX**: Found in SKILL.md
+- **YYYY**: Found in REFERENCE.md, SKILL.md
+- **__init__**: Found in validate_brand.py, apply_brand.py
+- **_find_closest_brand_color**: Found in apply_brand.py
+- **acme_blue**: Found in apply_brand.py
+- **acme_logo**: Found in apply_brand.py
+- **acme_navy**: Found in apply_brand.py
+- **all_violations**: Found in validate_brand.py
+- **all_warnings**: Found in validate_brand.py
+- **alternating_color**: Found in apply_brand.py
+- **alternating_rows**: Found in apply_brand.py
+- **apply_brand**: Found in SKILL.md
+- **apply_brand_to_document**: Found in apply_brand.py
+- **apply_watermark**: Found in apply_brand.py
+- **approved_colors**: Found in validate_brand.py, apply_brand.py
+- **background_color**: Found in apply_brand.py
+- **border_color**: Found in apply_brand.py
+- **brand_name**: Found in validate_brand.py
+- **brand_pattern**: Found in validate_brand.py
+- **brand_v**: Found in validate_brand.py
+- **brand_w**: Found in validate_brand.py
+- **branded_config**: Found in apply_brand.py
+- **branded_excel**: Found in apply_brand.py
+- **branded_ppt**: Found in apply_brand.py
+- **bullet_style**: Found in apply_brand.py
+- **calculate_score**: Found in validate_brand.py
+- **cell_style**: Found in apply_brand.py
+- **chart_colors**: Found in apply_brand.py
+- **class**: Found in validate_brand.py
+- **color_scheme**: Found in apply_brand.py
+- **color_upper**: Found in apply_brand.py
+- **color_v**: Found in validate_brand.py
+- **color_w**: Found in validate_brand.py
+- **colors_used**: Found in apply_brand.py
+- **company_name**: Found in apply_brand.py
+- **content_area**: Found in apply_brand.py
+- **content_lower**: Found in validate_brand.py
+- **content_slide**: Found in apply_brand.py
+- **dataclass**: Found in validate_brand.py
+- **document_config**: Found in apply_brand.py
+- **document_type**: Found in apply_brand.py
+- **error_red**: Found in apply_brand.py
+- **excel_config**: Found in apply_brand.py
+- **font_clean**: Found in validate_brand.py
+- **font_patterns**: Found in validate_brand.py
+- **font_size**: Found in apply_brand.py
+- **font_v**: Found in validate_brand.py
+- **font_w**: Found in validate_brand.py
+- **format_excel**: Found in apply_brand.py
+- **format_number**: Found in apply_brand.py
+- **format_pdf**: Found in apply_brand.py
+- **format_powerpoint**: Found in apply_brand.py
+- **format_type**: Found in apply_brand.py
+- **found_colors**: Found in validate_brand.py
+- **found_fonts**: Found in validate_brand.py
+- **generate_suggestions**: Found in validate_brand.py
+- **get_acme_corporation_guidelines**: Found in validate_brand.py
+- **get_chart_palette**: Found in apply_brand.py
+- **header_style**: Found in apply_brand.py
+- **hex_pattern**: Found in validate_brand.py
+- **include_logo**: Found in apply_brand.py
+- **json**: Found in validate_brand.py
+- **large_number**: Found in apply_brand.py
+- **light_gray**: Found in apply_brand.py
+- **line_spacing**: Found in apply_brand.py
+- **load_guidelines_from_json**: Found in validate_brand.py
+- **logo_path**: Found in apply_brand.py
+- **logo_position**: Found in apply_brand.py
+- **logo_usage_rules**: Found in validate_brand.py
+- **main**: Found in validate_brand.py
+- **neutral_gray**: Found in apply_brand.py
+- **num_series**: Found in apply_brand.py
+- **num_slides**: Found in apply_brand.py
+- **page_number**: Found in apply_brand.py
+- **paragraph_spacing**: Found in apply_brand.py
+- **ppt_config**: Found in apply_brand.py
+- **presentation_config**: Found in apply_brand.py
+- **primary_colors**: Found in validate_brand.py
+- **prohibited_words**: Found in validate_brand.py
+- **re**: Found in validate_brand.py
+- **rgb_pattern**: Found in validate_brand.py
+- **secondary_colors**: Found in validate_brand.py
+- **show_date**: Found in apply_brand.py
+- **show_slide_number**: Found in apply_brand.py
+- **spacing_after**: Found in apply_brand.py
+- **subtitle_color**: Found in apply_brand.py
+- **success_green**: Found in apply_brand.py
+- **table_style**: Found in apply_brand.py
+- **test_content**: Found in validate_brand.py
+- **text_color**: Found in apply_brand.py
+- **title_area**: Found in apply_brand.py
+- **title_bar**: Found in apply_brand.py
+- **title_color**: Found in apply_brand.py
+- **title_slide**: Found in apply_brand.py
+- **tone_keywords**: Found in validate_brand.py
+- **tone_matches**: Found in validate_brand.py
+- **tone_v**: Found in validate_brand.py
+- **tone_w**: Found in validate_brand.py
+- **validate**: Found in validate_brand.py
+- **validate_brand**: Found in SKILL.md
+- **validate_brand_name**: Found in validate_brand.py
+- **validate_colors**: Found in validate_brand.py, apply_brand.py
+- **validate_fonts**: Found in validate_brand.py
+- **validate_tone**: Found in validate_brand.py
+- **violation_penalty**: Found in validate_brand.py
+- **warning_amber**: Found in apply_brand.py
+- **warning_penalty**: Found in validate_brand.py
+- **workbook_config**: Found in apply_brand.py
+
+---
+*Generated by Repo Book Generator v1.0.0*

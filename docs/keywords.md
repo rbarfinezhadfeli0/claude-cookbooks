@@ -1,0 +1,7479 @@
+# Global Keywords Index
+
+## All Keywords A-Z
+
+This is a comprehensive index of all keywords extracted from the repository.
+
+- **1. Discounted Cash Flow (DCF) Analysis**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **1. Install uv, [node](https://nodejs.org/en/download/), and the Claude Code CLI (if you haven't already)**: `claude_agent_sdk/README.md`
+- **1. Introduction**: `.claude/skills/cookbook-audit/style_guide.md`
+- **1. Introduction (Required)**: `.claude/skills/cookbook-audit/SKILL.md`
+- **1. Narrative Quality: X/5**: `.claude/skills/cookbook-audit/SKILL.md`
+- **1. SDK Version**: `skills/CLAUDE.md`
+- **1. Total Cost Analysis**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **2. Beta Namespace Required**: `skills/CLAUDE.md`
+- **2. Burn Rate Impact**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **2. Clone and set up the project**: `claude_agent_sdk/README.md`
+- **2. Code Quality: X/5**: `.claude/skills/cookbook-audit/SKILL.md`
+- **2. Prerequisites & Setup**: `.claude/skills/cookbook-audit/style_guide.md`
+- **2. Prerequisites & Setup (Required)**: `.claude/skills/cookbook-audit/SKILL.md`
+- **2. Sensitivity Analysis**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **3. Beta Headers Placement**: `skills/CLAUDE.md`
+- **3. Core Cookbook Sections**: `.claude/skills/cookbook-audit/style_guide.md`
+- **3. Main Content (Required)**: `.claude/skills/cookbook-audit/SKILL.md`
+- **3. Monte Carlo Simulation**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **3. Register venv as Jupyter kernel so that you can use it in the notebooks**: `claude_agent_sdk/README.md`
+- **3. Runway Analysis**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **3. Technical Accuracy: X/5**: `.claude/skills/cookbook-audit/SKILL.md`
+- **4. Actionability & Understanding: X/5**: `.claude/skills/cookbook-audit/SKILL.md`
+- **4. Claude API Key**: `claude_agent_sdk/README.md`
+- **4. Conclusion (Recommended)**: `.claude/skills/cookbook-audit/SKILL.md`
+- **4. File ID Extraction**: `skills/CLAUDE.md`
+- **4. ROI Considerations**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **4. Scenario Planning**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **5. Alternative Options Considered**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **5. Files API Response Objects**: `skills/CLAUDE.md`
+- **5. GitHub Token for Notebook 02**: `claude_agent_sdk/README.md`
+- **6. Jupyter Kernel Selection**: `skills/CLAUDE.md`
+- **6. Risk Factors**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **7. Module Reload Required**: `skills/CLAUDE.md`
+- **8. Document Generation Times**: `skills/CLAUDE.md`
+- **A Note on This Evaluation Suite**: `capabilities/text_to_sql/evaluation/README.md`, `capabilities/summarization/evaluation/README.md`
+- **AAAAA**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **AAAAB**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **AAB**: `multimodal/how_to_transcribe_text.ipynb`
+- **AABBA**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **AADP**: `multimodal/how_to_transcribe_text.ipynb`
+- **AAFCO**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **AAP**: `multimodal/how_to_transcribe_text.ipynb`
+- **AAPL**: `misc/metaprompt.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `skills/sample_data/portfolio_holdings.json`
+- **AAU**: `multimodal/how_to_transcribe_text.ipynb`
+- **AAVG**: `multimodal/how_to_transcribe_text.ipynb`
+- **AAX**: `multimodal/how_to_transcribe_text.ipynb`
+- **ABA**: `multimodal/getting_started_with_vision.ipynb`, `capabilities/summarization/data/sample-lease1.txt`
+- **ABABB**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ABAC**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ABC**: `finetuning/datasets/json_mode_dataset.jsonl`, `multimodal/how_to_transcribe_text.ipynb`
+- **ABCDE**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ABLNL**: `multimodal/how_to_transcribe_text.ipynb`
+- **ABNBX**: `multimodal/how_to_transcribe_text.ipynb`
+- **ABOVE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **ABQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **ABQQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **ABQXA**: `multimodal/getting_started_with_vision.ipynb`
+- **ABR**: `multimodal/how_to_transcribe_text.ipynb`
+- **ABXFD**: `multimodal/how_to_transcribe_text.ipynb`
+- **ABXY**: `multimodal/how_to_transcribe_text.ipynb`
+- **ACA**: `multimodal/best_practices_for_vision.ipynb`
+- **ACBF**: `multimodal/how_to_transcribe_text.ipynb`
+- **ACCEPTABLE**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **ACCEPTANCE**: `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **ACCEPTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **ACCESS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **ACCORD**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **ACCORDING**: `capabilities/summarization/data/sample-lease3.txt`
+- **ACF**: `multimodal/how_to_transcribe_text.ipynb`
+- **ACH**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **ACK**: `capabilities/text_to_sql/guide.ipynb`
+- **ACKNOWLEDGE**: `capabilities/summarization/data/sample-lease5.txt`
+- **ACKNOWLEDGEMENT**: `capabilities/summarization/data/sample-lease5.txt`
+- **ACKNOWLEDGES**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **ACKNOWLEDGMENT**: `capabilities/summarization/data/sample-lease5.txt`
+- **ACME**: `misc/generate_test_cases.ipynb`
+- **ACT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **ACTING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **ACTION**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease6.txt`
+- **ACTIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **ACTUALLY**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **ADA**: `capabilities/summarization/data/sample-lease1.txt`
+- **ADC**: `capabilities/text_to_sql/guide.ipynb`
+- **ADCZTPI**: `multimodal/using_sub_agents.ipynb`
+- **ADDITION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **ADDITIONAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **ADDRESS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **ADHERENCE**: `capabilities/summarization/data/sample-lease1.txt`
+- **ADJUSTMENT**: `capabilities/summarization/data/sample-lease3.txt`
+- **ADL**: `multimodal/how_to_transcribe_text.ipynb`
+- **ADQDNK**: `multimodal/how_to_transcribe_text.ipynb`
+- **ADVERTISING**: `capabilities/summarization/data/sample-lease7.txt`
+- **AEBNN**: `multimodal/how_to_transcribe_text.ipynb`
+- **AEE**: `multimodal/how_to_transcribe_text.ipynb`
+- **AEF**: `multimodal/how_to_transcribe_text.ipynb`
+- **AEL**: `multimodal/how_to_transcribe_text.ipynb`
+- **AES**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AET**: `multimodal/best_practices_for_vision.ipynb`
+- **AFAM**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **AFDXPKB**: `multimodal/how_to_transcribe_text.ipynb`
+- **AFEX**: `multimodal/getting_started_with_vision.ipynb`
+- **AFMX**: `multimodal/getting_started_with_vision.ipynb`
+- **AFT**: `multimodal/how_to_transcribe_text.ipynb`
+- **AFTER**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **AFUX**: `multimodal/getting_started_with_vision.ipynb`
+- **AFZ**: `multimodal/getting_started_with_vision.ipynb`
+- **AGAINST**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **AGENT**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **AGI**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **AGN**: `multimodal/how_to_transcribe_text.ipynb`
+- **AGO**: `multimodal/getting_started_with_vision.ipynb`
+- **AGQL**: `multimodal/how_to_transcribe_text.ipynb`, `multimodal/best_practices_for_vision.ipynb`
+- **AGREE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **AGREEING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **AGREEMENT**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt` (and 7 more)
+- **AGREEMENTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`
+- **AGREES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **AHE**: `multimodal/getting_started_with_vision.ipynb`
+- **AHF**: `multimodal/getting_started_with_vision.ipynb`
+- **AHIDKGGA**: `capabilities/text_to_sql/guide.ipynb`
+- **AHP**: `capabilities/text_to_sql/guide.ipynb`
+- **AHR**: `multimodal/how_to_transcribe_text.ipynb`
+- **AHT**: `multimodal/getting_started_with_vision.ipynb`
+- **AHV**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIGS**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIHX**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIJB**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIN**: `multimodal/how_to_transcribe_text.ipynb`
+- **AINU**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIQCP**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIR**: `multimodal/getting_started_with_vision.ipynb`
+- **AIRLX**: `multimodal/how_to_transcribe_text.ipynb`
+- **AISD**: `multimodal/how_to_transcribe_text.ipynb`
+- **AISKT**: `multimodal/getting_started_with_vision.ipynb`
+- **AIT**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIV**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIXR**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIZO**: `multimodal/how_to_transcribe_text.ipynb`
+- **AIZR**: `multimodal/how_to_transcribe_text.ipynb`
+- **AI_PROMPT**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **AJFO**: `multimodal/how_to_transcribe_text.ipynb`
+- **AJOR**: `multimodal/how_to_transcribe_text.ipynb`
+- **AJYQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **AKA**: `multimodal/how_to_transcribe_text.ipynb`
+- **AKC**: `multimodal/how_to_transcribe_text.ipynb`, `multimodal/best_practices_for_vision.ipynb`
+- **AKDPXV**: `multimodal/how_to_transcribe_text.ipynb`
+- **AKDV**: `multimodal/how_to_transcribe_text.ipynb`
+- **AKY**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ALA**: `multimodal/how_to_transcribe_text.ipynb`
+- **ALC**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease2.txt`
+- **ALIBABA**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **ALK**: `multimodal/getting_started_with_vision.ipynb`
+- **ALL**: `tool_use/memory_demo/sample_code/cache_manager.py`, `tool_use/memory_demo/sample_code/sql_query_builder.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt` (and 3 more)
+- **ALLEGED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **ALLOW**: `misc/building_moderation_filter.ipynb`
+- **ALONG**: `capabilities/summarization/data/sample-lease3.txt`
+- **ALP**: `multimodal/how_to_transcribe_text.ipynb`
+- **ALR**: `multimodal/getting_started_with_vision.ipynb`
+- **ALSO**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **ALTERATIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **ALTH**: `multimodal/how_to_transcribe_text.ipynb`
+- **ALU**: `multimodal/how_to_transcribe_text.ipynb`
+- **ALWAYS**: `third_party/LlamaIndex/ReAct_Agent.ipynb`, `patterns/agents/prompts/research_subagent.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **ALY**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMDY**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMFM**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMFMP**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMH**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMHV**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMJHJ**: `multimodal/getting_started_with_vision.ipynb`
+- **AMKP**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMKSM**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMOUNT**: `capabilities/summarization/data/sample-lease9-summary.txt`
+- **AMSM**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMTL**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMTRAK**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **AMW**: `multimodal/how_to_transcribe_text.ipynb`
+- **AMZN**: `skills/sample_data/portfolio_holdings.json`
+- **ANALYSIS**: `patterns/agents/orchestrator_workers.ipynb`, `patterns/agents/basic_workflows.ipynb`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 1 more)
+- **ANAOP**: `multimodal/how_to_transcribe_text.ipynb`
+- **AND**: `LICENSE`, `tool_use/memory_cookbook.ipynb`, `misc/speculative_prompt_caching.ipynb`, `patterns/agents/orchestrator_workers.ipynb`, `capabilities/text_to_sql/data/results.csv` (and 10 more)
+- **ANKR**: `multimodal/how_to_transcribe_text.ipynb`
+- **ANNUAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **ANNUAL_REPORT**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ANP**: `multimodal/how_to_transcribe_text.ipynb`
+- **ANQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **ANRF**: `multimodal/getting_started_with_vision.ipynb`
+- **ANSI**: `patterns/agents/orchestrator_workers.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **ANSWER**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **ANTF**: `multimodal/getting_started_with_vision.ipynb`
+- **ANTHROPIC**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **ANTHROPIC_ADMIN_API_KEY**: `observability/usage_cost_api.ipynb`
+- **ANTHROPIC_API_KEY**: `CONTRIBUTING.md`, `.env.example`, `tool_use/memory_cookbook.ipynb`, `tool_use/.env.example`, `tool_use/memory_demo/code_review_demo.py` (and 57 more)
+- **ANTHROPIC_BASE_URL**: `skills/CLAUDE.md`
+- **ANTHROPIC_MODEL**: `tool_use/memory_cookbook.ipynb`, `tool_use/.env.example`, `tool_use/memory_demo/code_review_demo.py`, `skills/.env.example`, `skills/notebooks/01_skills_introduction.ipynb` (and 1 more)
+- **ANTHROPIC_SEARCH_MODEL**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **ANY**: `LICENSE`, `patterns/agents/prompts/research_lead_agent.md`, `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt` (and 3 more)
+- **ANYONE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **ANYTHING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **AOB**: `multimodal/how_to_transcribe_text.ipynb`
+- **AOGB**: `multimodal/how_to_transcribe_text.ipynb`
+- **AOKD**: `multimodal/how_to_transcribe_text.ipynb`
+- **AONH**: `multimodal/how_to_transcribe_text.ipynb`
+- **AOOL**: `multimodal/getting_started_with_vision.ipynb`
+- **AOP**: `multimodal/how_to_transcribe_text.ipynb`
+- **AOT**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **APAC**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **APCLS**: `multimodal/how_to_transcribe_text.ipynb`
+- **APCUXH**: `multimodal/getting_started_with_vision.ipynb`
+- **APDC**: `multimodal/how_to_transcribe_text.ipynb`
+- **APHF**: `multimodal/getting_started_with_vision.ipynb`
+- **API**: `lychee.toml`, `pyproject.toml`, `README.md`, `CONTRIBUTING.md`, `.env.example` (and 88 more)
+- **API Configuration**: `skills/README.md`
+- **API Key Issues**: `third_party/ElevenLabs/README.md`
+- **APISOC**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **APIW**: `multimodal/how_to_transcribe_text.ipynb`
+- **API_KEY**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`, `.claude/skills/cookbook-audit/SKILL.md`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb` (and 1 more)
+- **APOE**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **APP**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **APPEND**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **APPLICABLE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **APPP**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **APPQ**: `multimodal/getting_started_with_vision.ipynb`
+- **APPROACHES**: `patterns/agents/orchestrator_workers.ipynb`
+- **APQHP**: `multimodal/best_practices_for_vision.ipynb`
+- **APV**: `multimodal/how_to_transcribe_text.ipynb`
+- **APVVK**: `multimodal/getting_started_with_vision.ipynb`
+- **APW**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **APX**: `multimodal/how_to_transcribe_text.ipynb`, `multimodal/getting_started_with_vision.ipynb`
+- **AQAA**: `multimodal/best_practices_for_vision.ipynb`
+- **AQKYIO**: `capabilities/text_to_sql/guide.ipynb`
+- **ARE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **AREAS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **ARISING**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **ARKK**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ARN**: `third_party/VoyageAI/how_to_create_embeddings.md`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 2 more)
+- **ARR**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`, `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py` (and 4 more)
+- **ARTICLE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **ASAP**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ASC**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`
+- **ASIC**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ASPECTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **ASSIGNMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt` (and 2 more)
+- **ASTM**: `patterns/agents/orchestrator_workers.ipynb`
+- **ATHY**: `multimodal/best_practices_for_vision.ipynb`
+- **ATTEST**: `capabilities/summarization/data/sample-lease1.txt`
+- **ATTN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **ATTORNEY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **ATTORNEYS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **ATTORNMENT**: `capabilities/summarization/data/sample-lease7.txt`
+- **AUC**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **AUDIO_FILE_URL**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **AUOL**: `multimodal/how_to_transcribe_text.ipynb`
+- **AUP**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AURORA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **AUTHORITY**: `capabilities/summarization/data/sample-lease1.txt`
+- **AUTHORS**: `LICENSE`
+- **AUTOMATED**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **AUTOMATION**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **AUWH**: `multimodal/how_to_transcribe_text.ipynb`
+- **AVENUE**: `capabilities/summarization/data/sample-lease3.txt`
+- **AVERAGE**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **AVG**: `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **AVK**: `multimodal/best_practices_for_vision.ipynb`
+- **AVVGYF**: `multimodal/best_practices_for_vision.ipynb`
+- **AWARD**: `capabilities/summarization/data/sample-lease5.txt`
+- **AWD**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **AWEKXEZ**: `multimodal/best_practices_for_vision.ipynb`
+- **AWK**: `multimodal/best_practices_for_vision.ipynb`
+- **AWS**: `README.md`, `tool_use/memory_cookbook.ipynb`, `finetuning/finetuning_on_bedrock.ipynb`, `finetuning/datasets/json_mode_dataset.jsonl`, `third_party/VoyageAI/how_to_create_embeddings.md` (and 17 more)
+- **AWS Marketplace**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **AWS_ACCESS_KEY_ID**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/end_to_end_dataset.csv`
+- **AWS_REGION**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AWS_SECRET_ACCESS_KEY**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/end_to_end_dataset.csv`
+- **AXE**: `capabilities/text_to_sql/guide.ipynb`
+- **AagYef**: `multimodal/best_practices_for_vision.ipynb`
+- **AbYw**: `multimodal/best_practices_for_vision.ipynb`
+- **AbstractHashingFunction**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Accessibility Standards**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **AcdxIf**: `multimodal/best_practices_for_vision.ipynb`
+- **Acknowledgments**: `skills/README.md`
+- **AcmeBoost**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeCloud**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeCo**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeCorp**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeDataCo**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeFinBot**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeGiant**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeGuard**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeSecurity**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeTrade**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AcmeVault**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AdVyuv**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **Adding a New Notebook Section**: `skills/CLAUDE.md`
+- **Additional Context**: `.github/pull_request_template.md`
+- **Additional Resources**: `README.md`
+- **Advanced Techniques**: `README.md`
+- **AeroMobil**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **AfCnh**: `multimodal/how_to_transcribe_text.ipynb`
+- **AfEdte**: `multimodal/how_to_transcribe_text.ipynb`
+- **AgSe**: `capabilities/text_to_sql/guide.ipynb`
+- **AgentBuild**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AgentExecutor**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **AheLmti**: `multimodal/best_practices_for_vision.ipynb`
+- **AhyKnKqdlXkp**: `multimodal/best_practices_for_vision.ipynb`
+- **AiLtMfv**: `tool_use/vision_with_tools.ipynb`
+- **AiYa**: `multimodal/how_to_transcribe_text.ipynb`
+- **AipSte**: `tool_use/vision_with_tools.ipynb`
+- **AjPpa**: `capabilities/text_to_sql/guide.ipynb`
+- **AjPx**: `tool_use/vision_with_tools.ipynb`
+- **AlNffjEizIfk**: `capabilities/text_to_sql/guide.ipynb`
+- **AlRoVgoaMw**: `multimodal/best_practices_for_vision.ipynb`
+- **AlicePepper**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Alternative Options**: `claude_agent_sdk/chief_of_staff_agent/.claude/commands/strategic-brief.md`
+- **Alternatively, you can use vo = voyageai.Client(api_key="<your secret key>")**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **AlwaysFalse**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **AmQtrd**: `multimodal/best_practices_for_vision.ipynb`
+- **AnZoa**: `capabilities/text_to_sql/guide.ipynb`
+- **Analysis Overview**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **AnalysisDetect**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AnalyticsBot**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AnoRkPp**: `multimodal/how_to_transcribe_text.ipynb`
+- **AnsweringBuild**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Anthropic**: `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`, `patterns/agents/util.py`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py` (and 3 more)
+- **AnthropicBedrock**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AnthropicGetting**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AnthropicMultiModal**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **AnthropicSecretsDetector**: `scripts/detect-secrets/plugins.py`, `scripts/detect-secrets/.secrets.baseline`
+- **AnthropicVertex**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Any**: `tool_use/memory_tool.py`, `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py` (and 1 more)
+- **AoNasMwf**: `multimodal/best_practices_for_vision.ipynb`
+- **AomvjpCe**: `multimodal/best_practices_for_vision.ipynb`
+- **AppendMany**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **AppendUnsafe**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Appendix**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **Application Instructions**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **AqEx**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ArXiv**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **Architecture Overview**: `skills/CLAUDE.md`
+- **ArgumentMatchers**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ArgumentParser**: `scripts/validate_all_notebooks.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **ArtifactoryDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **AsRawFd**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **AssertionError**: `third_party/ElevenLabs/README.md`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **AssistantAfter**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AssistantAs**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AssistantBased**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AssistantBoard**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AssistantHere**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AssistantMessage**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **AssistantMethodology**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AssistantThe**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AssistantTo**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AssistantUnderstood**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **AsyncAPIClient**: `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **AsyncAnthropic**: `misc/speculative_prompt_caching.ipynb`
+- **AsyncClient**: `misc/speculative_prompt_caching.ipynb`
+- **AtZltIcfd**: `capabilities/text_to_sql/guide.ipynb`
+- **AtomicBool**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **AttributeError**: `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/observability_agent/agent.py`
+- **Audio Popping or Crackling**: `third_party/ElevenLabs/README.md`
+- **AudioQueue**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **AudioSegment**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **Audit Report Format**: `.claude/skills/cookbook-audit/SKILL.md`
+- **AvFormatCtxId**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Available Data**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **Available Models**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **Available Scripts**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **AwZu**: `capabilities/text_to_sql/guide.ipynb`
+- **AxYjMf**: `capabilities/text_to_sql/guide.ipynb`
+- **AxesImage**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **AxxUw**: `multimodal/getting_started_with_vision.ipynb`
+- **AyEgxQwt**: `multimodal/best_practices_for_vision.ipynb`
+- **AzRn**: `multimodal/best_practices_for_vision.ipynb`
+- **AzcbglkOwNcbp**: `capabilities/text_to_sql/guide.ipynb`
+- **AzureStorageKeyDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **BAAAB**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BAABA**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BAABB**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BAAI**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **BABBA**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BANKRUPTCY**: `capabilities/summarization/data/sample-lease3.txt`
+- **BASE**: `finetuning/datasets/json_mode_dataset.jsonl`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`, `capabilities/summarization/data/sample-lease7.txt`
+- **BASED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **BASE_REF**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`
+- **BASE_SHA**: `.github/workflows/notebook-diff-comment.yml`
+- **BASE_SYSTEM_PROMPT**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **BASIC**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **BAV**: `capabilities/text_to_sql/guide.ipynb`
+- **BAY**: `multimodal/best_practices_for_vision.ipynb`
+- **BBD**: `capabilities/text_to_sql/guide.ipynb`
+- **BBYNW**: `multimodal/best_practices_for_vision.ipynb`
+- **BBZ**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **BCR**: `multimodal/best_practices_for_vision.ipynb`
+- **BCTPF**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **BDTES**: `multimodal/best_practices_for_vision.ipynb`
+- **BDXJGF**: `multimodal/best_practices_for_vision.ipynb`
+- **BEARS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **BEEN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease9.txt`
+- **BEFORE**: `third_party/MongoDB/rag_using_mongodb.ipynb`, `misc/metaprompt.ipynb`, `patterns/agents/prompts/citations_agent.md`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **BEGIN**: `misc/metaprompt.ipynb`
+- **BEGINNING**: `capabilities/summarization/data/sample-lease3.txt`
+- **BEHALF**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **BEING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **BELOW**: `capabilities/summarization/data/sample-lease5.txt`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **BEM**: `tool_use/vision_with_tools.ipynb`
+- **BENCHMARKS**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **BENEFIT**: `patterns/agents/orchestrator_workers.ipynb`
+- **BENEFITS**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **BERNARD**: `capabilities/summarization/data/sample-lease5.txt`
+- **BFG**: `capabilities/text_to_sql/guide.ipynb`
+- **BFJCA**: `capabilities/text_to_sql/guide.ipynb`
+- **BFOP**: `multimodal/best_practices_for_vision.ipynb`
+- **BFW**: `multimodal/best_practices_for_vision.ipynb`
+- **BGZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **BHQS**: `multimodal/best_practices_for_vision.ipynb`
+- **BIOS**: `claude_agent_sdk/02_The_observability_agent.ipynb`
+- **BIV**: `capabilities/text_to_sql/guide.ipynb`
+- **BJPI**: `multimodal/how_to_transcribe_text.ipynb`
+- **BJT**: `multimodal/how_to_transcribe_text.ipynb`
+- **BLAS**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BLEU**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/summarization/evaluation/README.md`, `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **BLGA**: `multimodal/how_to_transcribe_text.ipynb`
+- **BLOB**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BLOCK**: `misc/building_moderation_filter.ipynb`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **BLUE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`
+- **BMEG**: `capabilities/text_to_sql/guide.ipynb`
+- **BMI**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **BMX**: `capabilities/text_to_sql/guide.ipynb`
+- **BOMA**: `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **BOSV**: `capabilities/text_to_sql/guide.ipynb`
+- **BOUNDARIES**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BOUNDARY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **BPA**: `patterns/agents/orchestrator_workers.ipynb`
+- **BPS**: `patterns/agents/orchestrator_workers.ipynb`
+- **BPU**: `multimodal/how_to_transcribe_text.ipynb`
+- **BQYUPFJ**: `multimodal/reading_charts_graphs_powerpoints.ipynb`
+- **BRANCH**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **BRAND**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **BRANDYWINE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **BREACH**: `capabilities/summarization/data/sample-lease7.txt`
+- **BRIGHT**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **BRING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **BROKEN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **BROKER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease6.txt` (and 1 more)
+- **BROKERS**: `capabilities/summarization/data/sample-lease1.txt`
+- **BROTHERS**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **BSD**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BSL**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/multiple_subleases.py`
+- **BST**: `multimodal/best_practices_for_vision.ipynb`
+- **BTS**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **BTYM**: `tool_use/vision_with_tools.ipynb`
+- **BUCK**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **BUFFER_CLEANUP_THRESHOLD**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **BUG**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/cache_manager.py`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/sql_query_builder.py`, `tool_use/memory_demo/sample_code/api_client_v1.py` (and 1 more)
+- **BUGS**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **BUILDING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **BUILDINGS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **BUJ**: `multimodal/how_to_transcribe_text.ipynb`
+- **BURLINGTON**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **BUSINESS**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **BUT**: `LICENSE`, `tool_use/memory_cookbook.ipynb`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 4 more)
+- **BVP**: `capabilities/text_to_sql/guide.ipynb`
+- **BVUO**: `multimodal/best_practices_for_vision.ipynb`
+- **BXD**: `capabilities/text_to_sql/guide.ipynb`
+- **BYO**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **BZCXM**: `multimodal/how_to_transcribe_text.ipynb`
+- **BZH**: `capabilities/text_to_sql/guide.ipynb`
+- **BaQe**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **Background**: `claude_agent_sdk/README.md`
+- **BadParametersException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BadRequestError**: `skills/notebooks/01_skills_introduction.ipynb`
+- **BalloonHashingFunction**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Base Compensation (Per Engineer)**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **BaseModel**: `tool_use/tool_use_with_pydantic.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **BasePlugin**: `scripts/detect-secrets/plugins.py`
+- **BasicAuthDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **BbuRe**: `capabilities/classification/guide.ipynb`
+- **BcAxbZi**: `tool_use/vision_with_tools.ipynb`
+- **BcryptFunction**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BdWa**: `multimodal/best_practices_for_vision.ipynb`
+- **BeautifulSoup**: `tool_use/extracting_structured_json.ipynb`, `misc/prompt_caching.ipynb`
+- **BedrockAccessing**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **BedrockSubscribe**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Before Committing**: `CONTRIBUTING.md`
+- **Before Finalizing**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **BeforeClass**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Best Practices**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **Best Practices Applied**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **BetaMessageBatch**: `misc/batch_processing.ipynb`
+- **Beyond Coding: The Agent Builder's Toolkit**: `claude_agent_sdk/README.md`
+- **BfBk**: `multimodal/how_to_transcribe_text.ipynb`
+- **BiConsumer**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BieGvb**: `multimodal/how_to_transcribe_text.ipynb`
+- **BioGen**: `capabilities/summarization/data/multiple_subleases.py`
+- **BjHjx**: `capabilities/summarization/guide.ipynb`
+- **BjMqEwrlkDka**: `multimodal/how_to_transcribe_text.ipynb`
+- **BjNlu**: `multimodal/best_practices_for_vision.ipynb`
+- **BjUi**: `multimodal/best_practices_for_vision.ipynb`
+- **BlackRock**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **BlinkCursor**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BlinkTimeout**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BoBk**: `capabilities/text_to_sql/guide.ipynb`
+- **Board Composition**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **BpiMu**: `multimodal/how_to_transcribe_text.ipynb`
+- **BpjRo**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **BpqaTuHz**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **BrGdBc**: `multimodal/how_to_transcribe_text.ipynb`
+- **Brand Guidelines Reference**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Brand Identity**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **BrandFormatter**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **BrandGuidelines**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **BrandValidator**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **BreJmTlVn**: `capabilities/text_to_sql/guide.ipynb`
+- **BroadcastMedia**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **BtShared**: `misc/speculative_prompt_caching.ipynb`
+- **BtwjRd**: `multimodal/best_practices_for_vision.ipynb`
+- **Budget Impact Analysis: Hiring 3 Senior Engineers**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **BufferedWriter**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **BuildDockerMojo**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Building Effective Agents Cookbook**: `patterns/agents/README.md`
+- **Building Powerful Agents with the Claude Agent SDK**: `claude_agent_sdk/README.md`
+- **Built-in Skills Reference**: `skills/README.md`
+- **BvGeo**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **BvkNowhc**: `multimodal/best_practices_for_vision.ipynb`
+- **BxCdOp**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **BxLah**: `multimodal/getting_started_with_vision.ipynb`
+- **ByteStreams**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CAC**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json` (and 2 more)
+- **CACHEFLOW**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`
+- **CAGR**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **CALIFORNIA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CANADA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **CANAL**: `capabilities/summarization/data/sample-lease3.txt`
+- **CANDIDATE**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **CAPACITY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CAPIT**: `capabilities/summarization/guide.ipynb`
+- **CAPITAL**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CAPM**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **CAPTCHA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **CARE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **CASE**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`, `capabilities/text_to_sql/data/results.csv`
+- **CASH_IN_BANK**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **CASUALTY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **CATEGORIES**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CATEGORY**: `misc/building_moderation_filter.ipynb`
+- **CAUSE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **CBHQ**: `capabilities/text_to_sql/guide.ipynb`
+- **CBP**: `capabilities/text_to_sql/guide.ipynb`
+- **CCD**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **CCPA**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CCRX**: `multimodal/how_to_transcribe_text.ipynb`
+- **CCSYIO**: `multimodal/best_practices_for_vision.ipynb`
+- **CDM**: `capabilities/classification/guide.ipynb`
+- **CDN**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CDP**: `multimodal/best_practices_for_vision.ipynb`
+- **CDROM**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`
+- **CDT**: `multimodal/best_practices_for_vision.ipynb`
+- **CEH**: `multimodal/how_to_transcribe_text.ipynb`
+- **CENTER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **CENTRE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CEO**: `tool_use/extracting_structured_json.ipynb`, `finetuning/datasets/json_mode_dataset.jsonl`, `claude_agent_sdk/README.md`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md` (and 5 more)
+- **CERCLA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **CERTAIN**: `capabilities/summarization/data/sample-lease1.txt`
+- **CERTIFICATE**: `capabilities/summarization/data/sample-lease1.txt`
+- **CERTIFICATES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **CFO**: `multimodal/reading_charts_graphs_powerpoints.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 7 more)
+- **CFQAHRW**: `tool_use/vision_with_tools.ipynb`
+- **CFR**: `patterns/agents/orchestrator_workers.ipynb`, `capabilities/summarization/data/sample-lease1.txt`
+- **CGE**: `capabilities/text_to_sql/guide.ipynb`
+- **CGK**: `multimodal/how_to_transcribe_text.ipynb`
+- **CHANGED_FILES**: `.github/workflows/claude-model-check.yml`, `.github/workflows/links.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml`
+- **CHANGED_NOTEBOOKS**: `.github/workflows/notebook-diff-comment.yml`
+- **CHANGELOG**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **CHANNELS**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **CHARGE**: `capabilities/summarization/data/sample-lease7.txt`
+- **CHARGES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CHARS**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CHF**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CHFJ**: `tool_use/vision_with_tools.ipynb`
+- **CHI**: `tool_use/vision_with_tools.ipynb`
+- **CHIANG**: `capabilities/summarization/data/sample-lease7.txt`
+- **CHINA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **CHINO**: `multimodal/best_practices_for_vision.ipynb`
+- **CHIPS**: `patterns/agents/prompts/research_lead_agent.md`
+- **CHUNK_CONTEXT_PROMPT**: `capabilities/contextual-embeddings/guide.ipynb`
+- **CI/CD**: `CONTRIBUTING.md`
+- **CIA**: `finetuning/datasets/json_mode_dataset.jsonl`, `multimodal/best_practices_for_vision.ipynb`
+- **CIRA**: `capabilities/summarization/data/sample-lease1.txt`
+- **CITY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **CIVP**: `multimodal/how_to_transcribe_text.ipynb`
+- **CLAIM**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CLAIMED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **CLAIMING**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **CLAIMS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **CLAUDE**: `coding/prompting_for_frontend_aesthetics.ipynb`, `claude_agent_sdk/README.md`, `claude_agent_sdk/.gitignore`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md` (and 13 more)
+- **CLAUDE.md - Chief of Staff Context**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **CLAUDEMESSAGES**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CLAUDE_MODEL**: `.env.example`
+- **CLAUDE_PROJECT_DIR**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/.claude/settings.local.json`
+- **CLEANING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CLEANUP**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **CLFQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **CLI**: `claude_agent_sdk/README.md`, `claude_agent_sdk/observability_agent/docker/Dockerfile`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json` (and 9 more)
+- **CLIENT**: `misc/generate_test_cases.ipynb`, `misc/metaprompt.ipynb`
+- **CLO_NAME**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CLX**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **CMD**: `claude_agent_sdk/observability_agent/docker/Dockerfile`
+- **CMYK**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **CNDG**: `capabilities/text_to_sql/guide.ipynb`
+- **CNK**: `multimodal/how_to_transcribe_text.ipynb`
+- **CNPIGQ**: `capabilities/classification/guide.ipynb`
+- **COALESCE**: `capabilities/text_to_sql/data/results.csv`
+- **COAT**: `capabilities/summarization/data/sample-lease4.txt`
+- **CODE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **COEFFICIENT_TOLERANCE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **COF**: `multimodal/best_practices_for_vision.ipynb`
+- **COGS**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **COHEN**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease1.txt`
+- **COHERE_API_KEY**: `capabilities/contextual-embeddings/guide.ipynb`
+- **COLLECTION_NAME**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **COLOR**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **COLORS**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **COMMAND**: `skills/.claude/hooks/pre-bash.sh`
+- **COMMENCED**: `capabilities/summarization/data/sample-lease1.txt`
+- **COMMENCEMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **COMMENCING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **COMMERCE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **COMMERCIAL**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **COMMISSION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **COMMISSIONER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **COMMISSIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **COMMON**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **COMMUNICATIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **COMP**: `capabilities/summarization/guide.ipynb`
+- **COMPANY**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease9.txt` (and 1 more)
+- **COMPANY_NAME**: `misc/metaprompt.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **COMPARISON**: `misc/speculative_prompt_caching.ipynb`
+- **COMPENSATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **COMPETENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **COMPETITOR_ANALYSIS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **COMPLETE**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **COMPLEX**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **COMPLIANCE**: `capabilities/summarization/data/sample-lease3.txt`
+- **COMPONENTS**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **COMPUGEN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease2.txt`
+- **CONCERNING**: `capabilities/summarization/data/sample-lease5.txt`
+- **CONCERNS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CONDEMNATION**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **CONDEMNED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **CONDITION**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/api_client_v1.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `capabilities/summarization/data/results.csv` (and 4 more)
+- **CONDITIONS**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **CONFESS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CONFESSED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CONFESSION**: `capabilities/summarization/data/sample-lease1.txt`
+- **CONFIDENTIAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9-summary.txt`, `capabilities/summarization/data/sample-lease9.txt`, `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **CONFIRMATION**: `capabilities/summarization/data/sample-lease1.txt`
+- **CONFLICTING**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **CONGRESS**: `capabilities/summarization/data/sample-lease6.txt`
+- **CONNECTION**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CONOCO**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CONOCOPHILLIPS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CONSENT**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt` (and 2 more)
+- **CONSENTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **CONSIDERATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **CONSIDERATIONS**: `patterns/agents/basic_workflows.ipynb`
+- **CONSPICUOUS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CONSTITUTIONAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CONSTRUCTION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CONSTRUCT_VARIABLES_BLOCK**: `misc/generate_test_cases.ipynb`
+- **CONSTRUCT_VARIABLES_NAMES**: `misc/generate_test_cases.ipynb`
+- **CONSULTATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **CONSUMER**: `capabilities/summarization/data/sample-lease6.txt`
+- **CONSUMERS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **CONTACT_NAME**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CONTAINED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CONTENT**: `patterns/agents/orchestrator_workers.ipynb`
+- **CONTENTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **CONTEXT_MANAGEMENT**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **CONTINGENCY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CONTRACT**: `LICENSE`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CONTRARY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CONTRIBUTING**: `skills/README.md`
+- **CONTRIBUTORS**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CONVERSATION**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py`
+- **COPY**: `claude_agent_sdk/observability_agent/docker/Dockerfile`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **COPYRIGHT**: `LICENSE`
+- **CORNER**: `capabilities/summarization/data/sample-lease3.txt`
+- **CORPORATION**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **COST**: `capabilities/summarization/data/sample-lease7.txt`
+- **COSTS**: `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **COUNSEL**: `capabilities/summarization/data/sample-lease1.txt`
+- **COUNT**: `capabilities/text_to_sql/data/results.csv`
+- **COUNTERPARTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **COUNTY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **COURT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **COUSINS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **COVENANT**: `capabilities/summarization/data/sample-lease1.txt`
+- **COVENANTS**: `capabilities/summarization/data/sample-lease7.txt`
+- **COVER**: `capabilities/summarization/data/sample-lease6.txt`
+- **COVID**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **CPA**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **CPI**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **CPP**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **CPS**: `capabilities/summarization/data/sample-lease4.txt`
+- **CPU**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CQB**: `capabilities/text_to_sql/guide.ipynb`
+- **CQPP**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **CREATE**: `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **CREATED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CREDIT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **CRITICAL**: `coding/prompting_for_frontend_aesthetics.ipynb`, `.claude/skills/cookbook-audit/validate_notebook.py`
+- **CRLE**: `capabilities/text_to_sql/guide.ipynb`
+- **CROWN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **CRP**: `multimodal/getting_started_with_vision.ipynb`
+- **CRR**: `capabilities/text_to_sql/guide.ipynb`
+- **CSA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **CSB**: `capabilities/text_to_sql/guide.ipynb`
+- **CSBA**: `multimodal/best_practices_for_vision.ipynb`
+- **CSC**: `capabilities/text_to_sql/guide.ipynb`
+- **CSI**: `multimodal/best_practices_for_vision.ipynb`
+- **CSS**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **CSV**: `observability/usage_cost_api.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `skills/CLAUDE.md`, `skills/README.md`, `skills/custom_skills/analyzing-financial-statements/SKILL.md` (and 2 more)
+- **CTA**: `coding/prompting_for_frontend_aesthetics.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CTE**: `capabilities/text_to_sql/data/results.csv`
+- **CTLMK**: `multimodal/best_practices_for_vision.ipynb`
+- **CTO**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **CTT**: `multimodal/getting_started_with_vision.ipynb`
+- **CTXY**: `multimodal/getting_started_with_vision.ipynb`
+- **CURE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **CURRENT_BURN_MONTHLY**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **CURRENT_RUNWAY_MONTHS**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **CUSTOMERS**: `patterns/agents/basic_workflows.ipynb`
+- **CUSTOMER_EMAIL**: `misc/metaprompt.ipynb`
+- **CUTTER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **CVD**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **CVJNPZ**: `multimodal/best_practices_for_vision.ipynb`
+- **CVNA**: `multimodal/reading_charts_graphs_powerpoints.ipynb`
+- **CWG**: `capabilities/text_to_sql/guide.ipynb`
+- **CXT**: `multimodal/how_to_transcribe_text.ipynb`
+- **CYAAM**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **CYG**: `capabilities/text_to_sql/guide.ipynb`
+- **CYH**: `multimodal/how_to_transcribe_text.ipynb`
+- **CYIW**: `multimodal/best_practices_for_vision.ipynb`
+- **CZQT**: `capabilities/classification/guide.ipynb`
+- **CZV**: `multimodal/best_practices_for_vision.ipynb`
+- **CacheFlow**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease4-summary.txt`
+- **CacheManager**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **Callable**: `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/observability_agent/agent.py`
+- **CallingDiscover**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CallingFrame**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Can I count the number of tokens in a string before embedding it?**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **CapEx**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **Capabilities**: `README.md`, `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **CasesTips**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Cash & Runway**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **Cash Flow Forecast**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **CbNz**: `multimodal/how_to_transcribe_text.ipynb`
+- **CbzUp**: `multimodal/how_to_transcribe_text.ipynb`
+- **CcKuch**: `multimodal/best_practices_for_vision.ipynb`
+- **CciIx**: `capabilities/summarization/guide.ipynb`
+- **CdCajvRl**: `multimodal/how_to_transcribe_text.ipynb`
+- **CeeEf**: `multimodal/how_to_transcribe_text.ipynb`
+- **CenterFind**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CfystBn**: `capabilities/text_to_sql/guide.ipynb`
+- **ChWrd**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **CharStreams**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ChatAnthropic**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **ChatPromptTemplate**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **Check all notebooks**: `CONTRIBUTING.md`
+- **Check outputs directory for generated files**: `skills/CLAUDE.md`
+- **Chief of Staff Agent Architecture**: `claude_agent_sdk/chief_of_staff_agent/flow_diagram.md`
+- **ChildProcess**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/summarization/data/results.csv`
+- **CiPa**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **CiigdxBr**: `multimodal/getting_started_with_vision.ipynb`
+- **CiimVcj**: `multimodal/getting_started_with_vision.ipynb`
+- **CilLb**: `capabilities/text_to_sql/guide.ipynb`
+- **CjoBy**: `multimodal/best_practices_for_vision.ipynb`
+- **Classification with Claude**: `capabilities/classification/README.md`
+- **ClassificationCategorize**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ClassifierChoosing**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Claude Capabilities**: `capabilities/README.md`
+- **Claude Code Slash Commands**: `CONTRIBUTING.md`
+- **Claude Cookbooks**: `README.md`
+- **Claude Skills Cookbook 🚀**: `skills/README.md`
+- **ClaudeAgentOptions**: `claude_agent_sdk/README.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/research_agent/agent.py` (and 2 more)
+- **ClaudeDefining**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ClaudeExplore**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ClaudeKey**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ClaudeModel**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ClaudeStart**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ClientError**: `tool_use/memory_cookbook.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`
+- **ClientSession**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **ClientTimeout**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **ClientWithRetrieval**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **ClipboardContext**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CloneEmpty**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CloudGuard**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CloudantDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **CmIj**: `multimodal/getting_started_with_vision.ipynb`
+- **CmhaJbpfSm**: `multimodal/getting_started_with_vision.ipynb`
+- **CmlfEaw**: `multimodal/how_to_transcribe_text.ipynb`
+- **CmyqKf**: `tool_use/vision_with_tools.ipynb`
+- **CnjUbv**: `multimodal/getting_started_with_vision.ipynb`
+- **CoGgd**: `multimodal/getting_started_with_vision.ipynb`
+- **CoUqjEqTepqaocqo**: `multimodal/getting_started_with_vision.ipynb`
+- **Code Presentation**: `.claude/skills/cookbook-audit/SKILL.md`
+- **Code Presentation Anti-Patterns**: `.claude/skills/cookbook-audit/SKILL.md`
+- **CodeAssist**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **CodeReviewAssistant**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **CodeSeg**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CodeSegment**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Color Codes Reference**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Color Contrast**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Color Palette**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **ColumnMultiPolygon**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ColumnPoint**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ColumnRef**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ColumnTuple**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Common Anti-Patterns to Flag**: `.claude/skills/cookbook-audit/SKILL.md`
+- **Common Issues**: `skills/README.md`
+- **Common Mistakes to Avoid**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Common Tasks**: `skills/CLAUDE.md`
+- **Common Use Cases**: `skills/README.md`
+- **Communication Flow Diagram**: `claude_agent_sdk/research_agent/architecture_diagram.md`, `claude_agent_sdk/observability_agent/architecture_diagram.md`
+- **Communication Principles**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`
+- **Community & Support**: `skills/README.md`
+- **Company Overview**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **Company: Acme Corporation**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **Compensation Benchmarks**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **Competitive Landscape**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **ComplaintThe**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Complete Agent Implementations**: `claude_agent_sdk/README.md`
+- **CompletionPrompt**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CompletionsAmazon**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CompletionsCreate**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Compute the similarity**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **Conclusion Anti-Patterns**: `.claude/skills/cookbook-audit/SKILL.md`
+- **ConfigPtr**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Configure API key**: `skills/CLAUDE.md`
+- **ConnectionError**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ConnectionFailure**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **ConocoPhillips**: `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease5-summary.txt`
+- **ConsistencyThe**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ConsoleEnjoy**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Contact for Questions**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Content Guidelines**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **Content Philosophy: Action + Understanding**: `.claude/skills/cookbook-audit/SKILL.md`
+- **ContentBlock**: `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `third_party/WolframAlpha/using_llm_api.ipynb`
+- **ContentBlockToolUse**: `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `third_party/WolframAlpha/using_llm_api.ipynb`
+- **ContentType**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **Contents**: `capabilities/classification/README.md`, `capabilities/text_to_sql/README.md`, `capabilities/retrieval_augmented_generation/README.md`, `capabilities/contextual-embeddings/README.md`, `capabilities/summarization/README.md`
+- **Contributing**: `README.md`, `claude_agent_sdk/README.md`, `skills/README.md`
+- **Contributing to Claude Cookbooks**: `CONTRIBUTING.md`
+- **Contribution Guidelines**: `CONTRIBUTING.md`
+- **ConversationBufferWindowMemory**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **ConversationCreate**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ConversationHistory**: `misc/prompt_caching.ipynb`
+- **Cookbook Audit**: `.claude/skills/cookbook-audit/SKILL.md`
+- **Cookbook Checklist (if applicable)**: `.github/pull_request_template.md`
+- **Cookbook Structure**: `skills/README.md`
+- **CookbooksLearn**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **CookbooksMore**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Core Capabilities**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **CoroCoro**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **Corporate Brand Guidelines Skill**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **CpFjzxz**: `multimodal/getting_started_with_vision.ipynb`
+- **CqHxnu**: `multimodal/how_to_transcribe_text.ipynb`
+- **CqlTaWv**: `multimodal/how_to_transcribe_text.ipynb`
+- **CrackResult**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Create and activate virtual environment**: `skills/CLAUDE.md`
+- **Creating Custom Skills**: `skills/README.md`
+- **Creating Sample Data**: `skills/CLAUDE.md`
+- **CreativeStudio**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **CredentialRetrieverFactory**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CrhscOgZp**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **CsNdRuYb**: `multimodal/getting_started_with_vision.ipynb`
+- **CtvBf**: `multimodal/how_to_transcribe_text.ipynb`
+- **Currency Display**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Current Financial Position (as of Q2 2024)**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **Current Priorities (Q2 2024)**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **CurrentDate**: `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`
+- **CursorIcon**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CursorShape**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CustomSecs**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **CvPr**: `multimodal/getting_started_with_vision.ipynb`
+- **CvvBv**: `multimodal/how_to_transcribe_text.ipynb`
+- **CvwBsNa**: `multimodal/how_to_transcribe_text.ipynb`
+- **CvxPk**: `capabilities/text_to_sql/guide.ipynb`
+- **CwvHn**: `tool_use/vision_with_tools.ipynb`
+- **CyCejvu**: `capabilities/text_to_sql/guide.ipynb`
+- **CyDn**: `capabilities/text_to_sql/guide.ipynb`
+- **DAB**: `multimodal/getting_started_with_vision.ipynb`
+- **DAMAGE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **DAMAGES**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **DANGEROUS**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **DAOCCCLQZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **DASH**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **DATA**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DATABASE_PATH**: `capabilities/text_to_sql/evaluation/prompts.py`
+- **DATASET**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DATA_DIR**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **DATE**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **DATED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **DATE_PART**: `capabilities/text_to_sql/data/results.csv`
+- **DAZIB**: `tool_use/vision_with_tools.ipynb`
+- **DBUG**: `multimodal/best_practices_for_vision.ipynb`
+- **DBX**: `multimodal/best_practices_for_vision.ipynb`
+- **DB_NAME**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **DCED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **DCF**: `skills/custom_skills/creating-financial-models/SKILL.md`, `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **DCF Model Output**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **DCFModel**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **DCHECK**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DCOS**: `multimodal/how_to_transcribe_text.ipynb`
+- **DDB**: `multimodal/how_to_transcribe_text.ipynb`
+- **DDD**: `tool_use/vision_with_tools.ipynb`, `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **DDH**: `capabilities/text_to_sql/guide.ipynb`
+- **DDNWN**: `multimodal/best_practices_for_vision.ipynb`
+- **DDU**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **DEALINGS**: `LICENSE`
+- **DEB**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DEBUG**: `.env.example`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **DECEPTIVE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **DECISION**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **DEFAULT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 3 more)
+- **DEFAULTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **DEFAULT_CLIENT_ARGS**: `misc/speculative_prompt_caching.ipynb`
+- **DEFAULT_MODEL**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DEFERRED**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DEFICIENCY**: `capabilities/summarization/data/sample-lease5.txt`
+- **DEFINED**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **DEFINITIONS**: `capabilities/summarization/data/sample-lease3.txt`
+- **DEI**: `capabilities/text_to_sql/guide.ipynb`
+- **DELETE**: `tool_use/memory_demo/sample_code/sql_query_builder.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **DELETES**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **DELETION**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **DELXQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **DEMISE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **DEMISED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **DENNY**: `capabilities/summarization/data/sample-lease3.txt`
+- **DEPORT**: `capabilities/summarization/data/sample-lease7.txt`
+- **DEPOSIT**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease3.txt` (and 1 more)
+- **DESC**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **DESCRIBED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **DESCRIPTION**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **DESIRES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **DESTRUCTION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`
+- **DETECT**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **DETERMINED**: `capabilities/summarization/data/sample-lease1.txt`
+- **DFA**: `tool_use/vision_with_tools.ipynb`
+- **DFS**: `multimodal/getting_started_with_vision.ipynb`
+- **DGR**: `multimodal/how_to_transcribe_text.ipynb`
+- **DG_KEY**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **DIALOGUE**: `misc/metaprompt.ipynb`
+- **DIE**: `capabilities/text_to_sql/guide.ipynb`
+- **DISCLAIMER**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **DISCLAIMERS**: `capabilities/summarization/data/sample-lease5.txt`
+- **DISCLAIMS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **DISCUSS**: `capabilities/summarization/data/sample-lease1.txt`
+- **DISTILLED_AESTHETICS_PROMPT**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **DISTINCT**: `capabilities/text_to_sql/data/results.csv`
+- **DIY**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **DJJA**: `multimodal/getting_started_with_vision.ipynb`
+- **DJQ**: `multimodal/best_practices_for_vision.ipynb`
+- **DKW**: `capabilities/classification/guide.ipynb`
+- **DLD**: `multimodal/how_to_transcribe_text.ipynb`
+- **DLKE**: `capabilities/text_to_sql/guide.ipynb`
+- **DLL**: `.gitignore`, `capabilities/classification/guide.ipynb`
+- **DMH**: `tool_use/vision_with_tools.ipynb`
+- **DMX**: `multimodal/how_to_transcribe_text.ipynb`
+- **DNA**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `misc/batch_processing.ipynb`
+- **DNAISINTERESTING**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DNFRBNUA**: `multimodal/getting_started_with_vision.ipynb`
+- **DNR**: `multimodal/how_to_transcribe_text.ipynb`
+- **DOB**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DOCKER_HOST**: `claude_agent_sdk/observability_agent/docker/docker-compose.yml`
+- **DOCTYPE**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **DOCUMENT**: `misc/metaprompt.ipynb`
+- **DOCUMENTS**: `misc/generate_test_cases.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DOCUMENT_CONTEXT_PROMPT**: `capabilities/contextual-embeddings/guide.ipynb`
+- **DOES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **DOM**: `patterns/agents/prompts/research_subagent.md`
+- **DONALD**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **DONE**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DONOR_DETAILS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DOO**: `multimodal/best_practices_for_vision.ipynb`
+- **DOP**: `multimodal/best_practices_for_vision.ipynb`
+- **DOTALL**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `multimodal/reading_charts_graphs_powerpoints.ipynb`, `misc/building_evals.ipynb`, `misc/how_to_enable_json_mode.ipynb`, `misc/generate_test_cases.ipynb` (and 10 more)
+- **DOZ**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/classification/guide.ipynb`
+- **DQB**: `capabilities/text_to_sql/guide.ipynb`
+- **DQDS**: `capabilities/classification/guide.ipynb`
+- **DQF**: `capabilities/text_to_sql/guide.ipynb`
+- **DQWB**: `multimodal/best_practices_for_vision.ipynb`
+- **DRAFT**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **DRESS**: `multimodal/best_practices_for_vision.ipynb`
+- **DROP**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **DRY**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **DSA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **DSH**: `multimodal/how_to_transcribe_text.ipynb`
+- **DSW**: `multimodal/how_to_transcribe_text.ipynb`
+- **DTAJM**: `multimodal/getting_started_with_vision.ipynb`
+- **DTPA**: `capabilities/summarization/data/sample-lease6.txt`
+- **DUE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **DURING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **DUU**: `capabilities/text_to_sql/guide.ipynb`
+- **DVG**: `capabilities/text_to_sql/guide.ipynb`
+- **DVPH**: `capabilities/classification/guide.ipynb`
+- **DWAM**: `multimodal/how_to_transcribe_text.ipynb`
+- **DWDULARSAB**: `multimodal/how_to_transcribe_text.ipynb`
+- **DXO**: `multimodal/best_practices_for_vision.ipynb`
+- **DYKKZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **DYPE**: `multimodal/best_practices_for_vision.ipynb`
+- **DZM**: `multimodal/how_to_transcribe_text.ipynb`
+- **DaAd**: `capabilities/classification/guide.ipynb`
+- **Data Analysis**: `skills/README.md`
+- **Data Presentation**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **DataCo**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DataCountSec**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DataFrame**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/MongoDB/rag_using_mongodb.ipynb`, `capabilities/classification/guide.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/summarization/guide.ipynb` (and 2 more)
+- **DataFrames**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **DataOutputView**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DataProcessor**: `tool_use/memory_demo/sample_code/cache_manager.py`, `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **DataPrompting**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **DataSection**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DataStream**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Date Formats by Region**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **DateTimeParseException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DazhOjPqvDysu**: `capabilities/text_to_sql/guide.ipynb`
+- **DbpjMvv**: `multimodal/best_practices_for_vision.ipynb`
+- **DcBmiJy**: `multimodal/how_to_transcribe_text.ipynb`
+- **DdDz**: `capabilities/classification/guide.ipynb`
+- **DdJlz**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **DeFi**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **DeHe**: `multimodal/how_to_transcribe_text.ipynb`
+- **DeVuono**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **Debugging API Errors**: `skills/CLAUDE.md`
+- **Decision Framework**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **Deepgram <> Claude Cookbooks**: `third_party/Deepgram/README.md`
+- **DeepgramClient**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **DefaultCredentialRetrieversTest**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DelayedSearch**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Delete a file**: `skills/README.md`
+- **DeleteResult**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **DenPtr**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DenseVectorTypeInfo**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DenyAllFilter**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DenyAllFilterTest**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Department-Specific Guidelines**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Dependency Issues**: `third_party/ElevenLabs/README.md`
+- **Description**: `.github/pull_request_template.md`
+- **DescriptionStyleModel**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **DeserializeOwned**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Detailed Findings**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **Detailed Scoring**: `.claude/skills/cookbook-audit/SKILL.md`
+- **DevOps**: `claude_agent_sdk/README.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/financial_data/hiring_costs.csv`
+- **DevTools**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **Development Gotchas**: `skills/CLAUDE.md`
+- **Development Setup**: `CONTRIBUTING.md`
+- **DfeXawd**: `multimodal/best_practices_for_vision.ipynb`
+- **DhFfxc**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **DiHd**: `tool_use/vision_with_tools.ipynb`
+- **DiIdmiEh**: `tool_use/vision_with_tools.ipynb`
+- **Dict**: `tool_use/memory_demo/sample_code/cache_manager.py`, `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`, `capabilities/summarization/evaluation/custom_evals/llm_eval.py`, `capabilities/summarization/evaluation/custom_evals/rouge_eval.py` (and 7 more)
+- **DictWriter**: `observability/usage_cost_api.ipynb`
+- **DictionaryColumnType**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DiffExecutor**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DifferentialObserversTuple**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DigestException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **DimensionDescriptionvoyage**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Directory Structure**: `skills/CLAUDE.md`
+- **DiscordBotTokenDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **DksLw**: `multimodal/how_to_transcribe_text.ipynb`
+- **DksPbf**: `multimodal/best_practices_for_vision.ipynb`
+- **DlRcoYz**: `multimodal/how_to_transcribe_text.ipynb`
+- **DlbAno**: `capabilities/text_to_sql/guide.ipynb`
+- **DmcqLuo**: `multimodal/best_practices_for_vision.ipynb`
+- **DnEmEuk**: `multimodal/best_practices_for_vision.ipynb`
+- **DnUtt**: `multimodal/how_to_transcribe_text.ipynb`
+- **DnYi**: `capabilities/text_to_sql/guide.ipynb`
+- **DnlydgiGmfh**: `multimodal/best_practices_for_vision.ipynb`
+- **DnxAafw**: `multimodal/getting_started_with_vision.ipynb`
+- **DoBwgdHf**: `multimodal/how_to_transcribe_text.ipynb`
+- **DocuSign**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **Document Automation**: `skills/README.md`
+- **Document Standards**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **Document Templates**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **DocumentAgents**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **Documentation**: `skills/README.md`
+- **DocumentationEverything**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Download file content (binary)**: `skills/README.md`
+- **DqyssVf**: `capabilities/text_to_sql/guide.ipynb`
+- **DrEnDela**: `multimodal/how_to_transcribe_text.ipynb`
+- **DsYcWbdl**: `tool_use/vision_with_tools.ipynb`
+- **DsgTf**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **DtJt**: `multimodal/best_practices_for_vision.ipynb`
+- **DualSense**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **DvFn**: `capabilities/classification/guide.ipynb`
+- **DwEdeq**: `multimodal/best_practices_for_vision.ipynb`
+- **DwEt**: `capabilities/text_to_sql/guide.ipynb`
+- **DwsVg**: `multimodal/how_to_transcribe_text.ipynb`
+- **DyfCf**: `multimodal/how_to_transcribe_text.ipynb`
+- **EACH**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **EASSQT**: `multimodal/getting_started_with_vision.ipynb`
+- **EAST**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **EASTLAKE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **EAW**: `multimodal/best_practices_for_vision.ipynb`
+- **EBA**: `multimodal/how_to_transcribe_text.ipynb`
+- **EBIT**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **EBITDA**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py` (and 2 more)
+- **EBSB**: `multimodal/how_to_transcribe_text.ipynb`
+- **EBV**: `multimodal/getting_started_with_vision.ipynb`
+- **ECC**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **EDGAR**: `patterns/agents/prompts/research_lead_agent.md`, `capabilities/summarization/data/sample-lease8.txt`
+- **EDS**: `multimodal/how_to_transcribe_text.ipynb`
+- **EDU**: `multimodal/best_practices_for_vision.ipynb`
+- **EFFECT**: `capabilities/summarization/data/sample-lease1.txt`
+- **EHBB**: `multimodal/getting_started_with_vision.ipynb`
+- **EHH**: `multimodal/best_practices_for_vision.ipynb`
+- **EHI**: `multimodal/how_to_transcribe_text.ipynb`
+- **EHV**: `capabilities/text_to_sql/guide.ipynb`
+- **EITHER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **EIX**: `multimodal/best_practices_for_vision.ipynb`
+- **EJE**: `multimodal/best_practices_for_vision.ipynb`
+- **EJECTMENT**: `capabilities/summarization/data/sample-lease1.txt`
+- **EJQ**: `multimodal/best_practices_for_vision.ipynb`
+- **EJS**: `multimodal/best_practices_for_vision.ipynb`
+- **EKQP**: `tool_use/vision_with_tools.ipynb`
+- **EKS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **EKSU**: `multimodal/best_practices_for_vision.ipynb`
+- **ELECTRICITY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **ELEVENLABS_API_KEY**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `third_party/ElevenLabs/README.md`, `third_party/ElevenLabs/.env.example`
+- **ELFX**: `misc/pdf_upload_summarization.ipynb`
+- **ELSE**: `capabilities/text_to_sql/data/results.csv`
+- **EMAIL**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **EMEA**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **EMOTIONAL**: `patterns/agents/orchestrator_workers.ipynb`
+- **EMPLOYEES**: `misc/how_to_make_sql_queries.ipynb`, `patterns/agents/basic_workflows.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **ENCUMBRANCE**: `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`
+- **ENCUMBRANCES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **END**: `multimodal/reading_charts_graphs_powerpoints.ipynb`, `patterns/agents/evaluator_optimizer.ipynb`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`, `capabilities/text_to_sql/data/results.csv` (and 2 more)
+- **ENERGY**: `capabilities/summarization/data/sample-lease3.txt`
+- **ENIAC**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ENJOYMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **ENTER**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **ENTERING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **ENTERPRISE**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **ENTIRE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **ENTITY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **ENTRY**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **ENUMERATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **ENV**: `.gitignore`
+- **ENVIORNMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **ENVIRONMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **ENVIRONMENTAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **EOF**: `.github/workflows/links.yml`
+- **EON**: `capabilities/text_to_sql/guide.ipynb`
+- **EOX**: `multimodal/how_to_transcribe_text.ipynb`
+- **EPA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **EPS**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **EQM**: `capabilities/text_to_sql/guide.ipynb`
+- **EQUINIX**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **EQUIPMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **ERROR**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json` (and 1 more)
+- **ESA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ESH**: `tool_use/vision_with_tools.ipynb`
+- **ESSENCE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **ESTATE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **ESTOPPEL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **ETA**: `multimodal/how_to_transcribe_text.ipynb`
+- **ETC**: `multimodal/best_practices_for_vision.ipynb`
+- **ETF**: `finetuning/datasets/json_mode_dataset.jsonl`, `skills/sample_data/portfolio_holdings.json`
+- **ETL**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **ETV**: `multimodal/getting_started_with_vision.ipynb`
+- **EULA**: `third_party/VoyageAI/how_to_create_embeddings.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **EUR**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **EVALUATED**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **EVALUATION**: `patterns/agents/evaluator_optimizer.ipynb`, `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **EVALUATION_PROMPT**: `tool_evaluation/tool_evaluation.ipynb`
+- **EVENT**: `LICENSE`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **EVGASL**: `capabilities/text_to_sql/guide.ipynb`
+- **EVIDENCE**: `capabilities/summarization/data/sample-lease1.txt`
+- **EVP**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **EVR**: `tool_use/vision_with_tools.ipynb`
+- **EVV**: `multimodal/best_practices_for_vision.ipynb`
+- **EWBQW**: `capabilities/text_to_sql/guide.ipynb`
+- **EXAMPLES**: `misc/generate_test_cases.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **EXBGR**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **EXCELLENT**: `patterns/agents/prompts/research_lead_agent.md`
+- **EXCHANGE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **EXECUTED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **EXECUTES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **EXECUTING**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **EXECUTION**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **EXECUTIVE**: `capabilities/summarization/data/sample-lease7.txt`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **EXEMPLARY**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EXHIBIT**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`
+- **EXHIBITS**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **EXISTS**: `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **EXOK**: `multimodal/best_practices_for_vision.ipynb`
+- **EXPANDS**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **EXPANSION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **EXPECT_DEATH**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EXPECT_TRUE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EXPENSES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **EXPIRED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **EXPOSE**: `claude_agent_sdk/observability_agent/docker/Dockerfile`
+- **EXPRESS**: `LICENSE`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/sample-lease5.txt`
+- **EXPRESSLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **EXTENSION**: `capabilities/summarization/data/sample-lease1.txt`
+- **EXTENT**: `capabilities/summarization/data/multiple_subleases.py`
+- **EXTRACT**: `capabilities/text_to_sql/data/results.csv`
+- **EaTmw**: `multimodal/best_practices_for_vision.ipynb`
+- **EaWy**: `multimodal/how_to_transcribe_text.ipynb`
+- **EasyJet**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **EbDoz**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **EcoFlow**: `patterns/agents/orchestrator_workers.ipynb`
+- **EdauuQf**: `multimodal/best_practices_for_vision.ipynb`
+- **Edit .env and add your ANTHROPIC_API_KEY**: `skills/CLAUDE.md`, `skills/README.md`
+- **EdtBazQafNc**: `multimodal/getting_started_with_vision.ipynb`
+- **EgUm**: `capabilities/text_to_sql/guide.ipynb`
+- **EhmbOqWpg**: `multimodal/how_to_transcribe_text.ipynb`
+- **EjDwz**: `multimodal/how_to_transcribe_text.ipynb`
+- **EkAf**: `capabilities/text_to_sql/guide.ipynb`
+- **EkFijmg**: `multimodal/best_practices_for_vision.ipynb`
+- **EkHjiw**: `multimodal/how_to_transcribe_text.ipynb`
+- **ElementTree**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `tool_evaluation/tool_evaluation.ipynb`
+- **ElevenLabs**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `third_party/ElevenLabs/README.md`, `third_party/ElevenLabs/.env.example`
+- **ElevenLabs <> Claude Cookbooks**: `third_party/ElevenLabs/README.md`
+- **EmZe**: `multimodal/best_practices_for_vision.ipynb`
+- **Email Signature**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **EmailStr**: `tool_use/tool_use_with_pydantic.ipynb`
+- **Embed the documents**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **Embed the query**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **Embeddings**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **EnDxn**: `multimodal/best_practices_for_vision.ipynb`
+- **End to End Evaluations**: `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **EndValue**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Engineering Capacity Impact**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **EnqdHvks**: `multimodal/how_to_transcribe_text.ipynb`
+- **EntityAssociation**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **EntityProperty**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **EntityValue**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **EnumIter**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EnumMap**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Environment Setup**: `skills/CLAUDE.md`
+- **Environment Variables**: `skills/CLAUDE.md`
+- **EofUlhcz**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **EoljKajejqg**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **EpQl**: `multimodal/best_practices_for_vision.ipynb`
+- **EpxZjbuw**: `capabilities/text_to_sql/guide.ipynb`
+- **EqHd**: `multimodal/best_practices_for_vision.ipynb`
+- **ErrCode**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ErrNo**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ErrorKind**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ErrorResponse**: `tool_use/memory_cookbook.ipynb`
+- **EsjKtTc**: `multimodal/best_practices_for_vision.ipynb`
+- **EtJk**: `multimodal/best_practices_for_vision.ipynb`
+- **EuZa**: `multimodal/how_to_transcribe_text.ipynb`
+- **European Expansion**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **Evaluation Criteria**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **EvaluationUnderstanding**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Evaluations with Promptfoo**: `capabilities/classification/evaluation/README.md`, `capabilities/text_to_sql/evaluation/README.md`, `capabilities/retrieval_augmented_generation/evaluation/README.md`, `capabilities/summarization/evaluation/README.md`
+- **EventHandlers**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EventListener**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EventLoopProxy**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EventType**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EventedPty**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EventedReadWrite**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **EvfedSvvfs**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ExOn**: `capabilities/classification/guide.ipynb`
+- **Example Analyses**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **Example Output**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`
+- **Example Usage**: `skills/custom_skills/creating-financial-models/SKILL.md`, `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **Example: Creating and Downloading an Excel File**: `skills/README.md`
+- **ExampleCorp**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Examples**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Examples & Suggestions**: `.claude/skills/cookbook-audit/SKILL.md`
+- **ExamplesUserAnalyze**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ExamplesWith**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Excel Spreadsheets**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **ExchangeAsking**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ExecutePreprocessor**: `CONTRIBUTING.md`, `scripts/validate_all_notebooks.py`, `.github/workflows/notebook-quality.yml`
+- **Executive Summary**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`, `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/commands/strategic-brief.md`, `.claude/skills/cookbook-audit/SKILL.md`
+- **ExhpmYyk**: `capabilities/text_to_sql/guide.ipynb`
+- **ExitPlanMode**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **Expected Agent Communication Flow**: `claude_agent_sdk/chief_of_staff_agent/flow_diagram.md`
+- **Explore Further**: `README.md`
+- **ExportSection**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ExtractOutputPreprocessor**: `.github/workflows/links.yml`
+- **ExtractionUncover**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ExtractorSee**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **EyivdbnAc**: `multimodal/how_to_transcribe_text.ipynb`
+- **EzBzp**: `multimodal/how_to_transcribe_text.ipynb`
+- **EzXm**: `tool_use/vision_with_tools.ipynb`
+- **EziOlkFc**: `multimodal/best_practices_for_vision.ipynb`
+- **EztHi**: `multimodal/getting_started_with_vision.ipynb`
+- **FAANG**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`
+- **FAC**: `multimodal/getting_started_with_vision.ipynb`
+- **FACT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **FACTORS**: `patterns/agents/basic_workflows.ipynb`
+- **FAIL**: `patterns/agents/evaluator_optimizer.ipynb`, `capabilities/classification/data/results.csv`, `capabilities/text_to_sql/data/results.csv`, `capabilities/summarization/guide.ipynb`
+- **FAILED**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **FAOF**: `multimodal/how_to_transcribe_text.ipynb`
+- **FAQ**: `misc/generate_test_cases.ipynb`, `misc/metaprompt.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 1 more)
+- **FAULTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **FBI**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **FBZ**: `multimodal/getting_started_with_vision.ipynb`
+- **FCF**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **FCNMQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **FDA**: `patterns/agents/orchestrator_workers.ipynb`
+- **FDB**: `capabilities/text_to_sql/guide.ipynb`
+- **FDIC**: `capabilities/summarization/data/sample-lease4.txt`
+- **FDJ**: `multimodal/getting_started_with_vision.ipynb`
+- **FEBRUARY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **FEEDBACK**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FEEDBACK_DATA**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FEES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **FEET**: `capabilities/summarization/data/sample-lease3.txt`
+- **FFAIP**: `multimodal/best_practices_for_vision.ipynb`
+- **FFE**: `capabilities/summarization/data/sample-lease6.txt`
+- **FFFAD**: `multimodal/getting_started_with_vision.ipynb`
+- **FFFFFF**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`, `skills/custom_skills/applying-brand-guidelines/validate_brand.py`, `skills/custom_skills/applying-brand-guidelines/SKILL.md`, `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **FFKC**: `multimodal/how_to_transcribe_text.ipynb`
+- **FFMPEG_PTR_FETCH**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **FFU**: `multimodal/how_to_transcribe_text.ipynb`
+- **FGUH**: `multimodal/how_to_transcribe_text.ipynb`
+- **FGZB**: `multimodal/best_practices_for_vision.ipynb`
+- **FHA**: `capabilities/text_to_sql/guide.ipynb`
+- **FHQB**: `multimodal/how_to_transcribe_text.ipynb`
+- **FIE**: `capabilities/text_to_sql/guide.ipynb`
+- **FILE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **FILED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **FILES**: `.github/workflows/links.yml`
+- **FILE_COUNT**: `skills/.claude/hooks/session-start.sh`
+- **FILE_PATH**: `skills/.claude/hooks/pre-write.sh`
+- **FILING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **FILTERED**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **FIM**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **FINAL**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **FINANCE**: `capabilities/summarization/data/sample-lease1.txt`
+- **FINANCIAL**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **FINANCIALS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FINE_TUNING**: `finetuning/finetuning_on_bedrock.ipynb`
+- **FINRA**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FIRE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **FIRST**: `tool_use/memory_cookbook.ipynb`
+- **FITNESS**: `LICENSE`, `capabilities/summarization/data/sample-lease5.txt`
+- **FIV**: `tool_use/vision_with_tools.ipynb`
+- **FIVE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **FIXED**: `tool_use/memory_cookbook.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **FJC**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **FJFSS**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **FKF**: `multimodal/how_to_transcribe_text.ipynb`
+- **FKM**: `multimodal/getting_started_with_vision.ipynb`
+- **FLA**: `multimodal/how_to_transcribe_text.ipynb`
+- **FLOOR**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **FLX**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **FLXI**: `multimodal/best_practices_for_vision.ipynb`
+- **FME**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **FNR**: `tool_use/vision_with_tools.ipynb`
+- **FOJC**: `capabilities/text_to_sql/guide.ipynb`
+- **FOLLOW**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **FOLLOWS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **FONTS**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **FOR**: `LICENSE`, `patterns/agents/basic_workflows.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt` (and 3 more)
+- **FORECAST**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **FOREGOING**: `capabilities/summarization/data/sample-lease1.txt`
+- **FORM**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **FORMER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **FORNU**: `multimodal/how_to_transcribe_text.ipynb`
+- **FORTH**: `capabilities/summarization/data/sample-lease1.txt`
+- **FORTHWITH**: `capabilities/summarization/data/sample-lease1.txt`
+- **FOURTH**: `capabilities/summarization/data/sample-lease7.txt`
+- **FPNR**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **FPTB**: `capabilities/classification/guide.ipynb`
+- **FREE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **FREMONT**: `capabilities/summarization/data/sample-lease3.txt`
+- **FRG**: `multimodal/best_practices_for_vision.ipynb`
+- **FROM**: `LICENSE`, `tool_use/memory_demo/sample_code/sql_query_builder.py`, `misc/how_to_make_sql_queries.ipynb`, `claude_agent_sdk/observability_agent/docker/Dockerfile`, `capabilities/text_to_sql/data/results.csv` (and 3 more)
+- **FSA**: `multimodal/how_to_transcribe_text.ipynb`
+- **FSBR**: `multimodal/how_to_transcribe_text.ipynb`
+- **FUD**: `multimodal/best_practices_for_vision.ipynb`
+- **FULL**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **FULLEST**: `capabilities/summarization/data/multiple_subleases.py`
+- **FUM**: `multimodal/how_to_transcribe_text.ipynb`
+- **FUNCTIONS**: `misc/metaprompt.ipynb`
+- **FURTHER**: `patterns/agents/prompts/research_lead_agent.md`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **FURTHERMORE**: `capabilities/summarization/data/sample-lease1.txt`
+- **FUTURE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **FVV**: `multimodal/how_to_transcribe_text.ipynb`
+- **FWL**: `multimodal/getting_started_with_vision.ipynb`
+- **FWZV**: `multimodal/best_practices_for_vision.ipynb`
+- **FYE**: `capabilities/text_to_sql/guide.ipynb`
+- **FYP**: `multimodal/how_to_transcribe_text.ipynb`
+- **FYQ**: `capabilities/text_to_sql/guide.ipynb`
+- **FaCgOvuEz**: `multimodal/how_to_transcribe_text.ipynb`
+- **FactCheck**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **FairnessIf**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FamilyClaude**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FamilyEnterprise**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FamilySearch**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **FbPzvhfhb**: `capabilities/text_to_sql/guide.ipynb`
+- **FdBuvsvhzUf**: `multimodal/how_to_transcribe_text.ipynb`
+- **FeTj**: `capabilities/classification/guide.ipynb`
+- **FeatureCreating**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FeaturesDear**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **FedEx**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **FemNpGmPp**: `multimodal/how_to_transcribe_text.ipynb`
+- **FequDcbp**: `multimodal/how_to_transcribe_text.ipynb`
+- **FfZt**: `multimodal/best_practices_for_vision.ipynb`
+- **FfyMf**: `capabilities/text_to_sql/guide.ipynb`
+- **FgMsMh**: `multimodal/best_practices_for_vision.ipynb`
+- **FgbcceOt**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **FgksFsmmlwkf**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **FhZm**: `multimodal/how_to_transcribe_text.ipynb`
+- **FiIbRfpdx**: `multimodal/how_to_transcribe_text.ipynb`
+- **File Naming Conventions**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **FileEntriesLayer**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **FileMetadata**: `skills/CLAUDE.md`
+- **FileMetadata fields: id, filename, size_bytes (not size), mime_type, created_at, type, downloadable**: `skills/CLAUDE.md`
+- **FileNotFoundError**: `scripts/validate_all_notebooks.py`, `.claude/skills/cookbook-audit/validate_notebook.py`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **FileSource**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **Files API Methods**: `skills/README.md`
+- **FinData**: `claude_agent_sdk/chief_of_staff_agent/flow_diagram.md`
+- **FinOps**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Final Recommendation & Action Plan**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **Finance**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Financial Analysis (via financial-analyst)**: `claude_agent_sdk/chief_of_staff_agent/.claude/commands/strategic-brief.md`
+- **Financial Health Score: 8.5/10**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **Financial Impact**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **Financial Modeling Suite**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **Financial Ratio Calculator Skill**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **Financial Reporting**: `skills/README.md`
+- **Financial Returns**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **Financial Risks**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **Financial Snapshot**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **FinancialRatioCalculator**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **Finding 1: [Title]**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **Finding 2: [Continue pattern]**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **FjGtwtxqOz**: `tool_use/vision_with_tools.ipynb`
+- **FkFo**: `capabilities/text_to_sql/guide.ipynb`
+- **FlexibleOrchestrator**: `patterns/agents/orchestrator_workers.ipynb`
+- **FloatProgressModel**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **FmMvvmdsi**: `capabilities/text_to_sql/guide.ipynb`
+- **FmqwAn**: `multimodal/how_to_transcribe_text.ipynb`
+- **FnFeHz**: `multimodal/how_to_transcribe_text.ipynb`
+- **FnMut**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **FoAz**: `multimodal/best_practices_for_vision.ipynb`
+- **FoVyt**: `multimodal/best_practices_for_vision.ipynb`
+- **FofhVv**: `capabilities/text_to_sql/guide.ipynb`
+- **Font Sizes**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **For DCF Analysis**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **For Digital (RGB/Hex)**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **For Monte Carlo Simulation**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **For Print (CMYK)**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **For Scenario Planning**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **For Sensitivity Analysis**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **Format Template**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`
+- **FpGd**: `capabilities/text_to_sql/guide.ipynb`
+- **FqhjoKc**: `multimodal/how_to_transcribe_text.ipynb`
+- **FqvmyUyihvMi**: `multimodal/best_practices_for_vision.ipynb`
+- **FrEzusu**: `multimodal/how_to_transcribe_text.ipynb`
+- **Frequently Asked Questions**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **FsBp**: `capabilities/text_to_sql/guide.ipynb`
+- **FssvhIcj**: `multimodal/best_practices_for_vision.ipynb`
+- **FtJe**: `multimodal/how_to_transcribe_text.ipynb`
+- **FtQey**: `multimodal/best_practices_for_vision.ipynb`
+- **FtqOp**: `multimodal/best_practices_for_vision.ipynb`
+- **FuVznk**: `multimodal/getting_started_with_vision.ipynb`
+- **FudRy**: `capabilities/text_to_sql/guide.ipynb`
+- **Fully Loaded Costs (3 Engineers)**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **FunctionSection**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **FunctionTool**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **FvKqtc**: `multimodal/best_practices_for_vision.ipynb`
+- **FvdMm**: `multimodal/best_practices_for_vision.ipynb`
+- **FwUd**: `capabilities/text_to_sql/guide.ipynb`
+- **FwYr**: `tool_use/vision_with_tools.ipynb`
+- **FzpSonjf**: `multimodal/best_practices_for_vision.ipynb`
+- **GABA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **GAE**: `multimodal/how_to_transcribe_text.ipynb`
+- **GAT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **GBP**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **GCP**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 8 more)
+- **GDD**: `multimodal/how_to_transcribe_text.ipynb`
+- **GDP**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **GDPR**: `coding/prompting_for_frontend_aesthetics.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **GEM**: `multimodal/best_practices_for_vision.ipynb`
+- **GENERAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **GENERATING**: `patterns/agents/orchestrator_workers.ipynb`
+- **GENERATION**: `patterns/agents/evaluator_optimizer.ipynb`
+- **GET**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **GFCKYQ**: `multimodal/best_practices_for_vision.ipynb`
+- **GFF**: `capabilities/text_to_sql/guide.ipynb`
+- **GFH**: `capabilities/text_to_sql/guide.ipynb`
+- **GFQQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **GGA**: `multimodal/best_practices_for_vision.ipynb`
+- **GGJ**: `capabilities/text_to_sql/guide.ipynb`
+- **GGU**: `multimodal/best_practices_for_vision.ipynb`
+- **GHBF**: `multimodal/how_to_transcribe_text.ipynb`
+- **GHBTM**: `multimodal/how_to_transcribe_text.ipynb`
+- **GHH**: `tool_use/vision_with_tools.ipynb`
+- **GH_TOKEN**: `.github/workflows/notebook-diff-comment.yml`, `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`
+- **GIC**: `capabilities/text_to_sql/guide.ipynb`
+- **GIF**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json` (and 1 more)
+- **GIL**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **GIP**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **GITHUB_MCP_SERVER**: `claude_agent_sdk/observability_agent/agent.py`
+- **GITHUB_OUTPUT**: `.github/workflows/notebook-diff-comment.yml`, `.github/workflows/claude-model-check.yml`, `.github/workflows/links.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/notebook-quality.yml` (and 2 more)
+- **GITHUB_PERSONAL_ACCESS_TOKEN**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/observability_agent/agent.py`
+- **GITHUB_STEP_SUMMARY**: `.github/workflows/lint-format.yml`
+- **GITHUB_TOKEN**: `.github/workflows/notebook-diff-comment.yml`, `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/notebook-quality.yml`, `.github/workflows/claude-link-review.yml` (and 5 more)
+- **GIVE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **GIVEN**: `capabilities/summarization/data/sample-lease5.txt`
+- **GIVES**: `capabilities/summarization/data/sample-lease6.txt`
+- **GJLKTS**: `capabilities/text_to_sql/guide.ipynb`
+- **GKA**: `multimodal/how_to_transcribe_text.ipynb`
+- **GKE**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **GLP**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **GLX**: `capabilities/text_to_sql/guide.ipynb`
+- **GMA**: `multimodal/how_to_transcribe_text.ipynb`
+- **GMBH**: `capabilities/summarization/data/sample-lease3.txt`
+- **GMG**: `capabilities/text_to_sql/guide.ipynb`
+- **GMOV**: `multimodal/best_practices_for_vision.ipynb`
+- **GNS**: `multimodal/how_to_transcribe_text.ipynb`, `multimodal/best_practices_for_vision.ipynb`
+- **GOA**: `multimodal/best_practices_for_vision.ipynb`
+- **GOOGLETEST_INCLUDE_GTEST_GTEST_DEATH_TEST_H_**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **GOVERNING**: `capabilities/summarization/data/sample-lease1.txt`
+- **GOVERNMENTAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **GPA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **GPS**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **GPT**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **GPU**: `finetuning/datasets/json_mode_dataset.jsonl`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **GQD**: `multimodal/getting_started_with_vision.ipynb`
+- **GROUP**: `third_party/MongoDB/rag_using_mongodb.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **GTB**: `multimodal/how_to_transcribe_text.ipynb`
+- **GTEST_UNSUPPORTED_DEATH_TEST**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **GTQ**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **GTX**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **GUARANTEE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **GUARANTOR**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **GUARANTY**: `capabilities/summarization/data/sample-lease3.txt`
+- **GUH**: `capabilities/text_to_sql/guide.ipynb`
+- **GVA**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `multimodal/how_to_transcribe_text.ipynb`
+- **GWK**: `capabilities/text_to_sql/guide.ipynb`
+- **GXJ**: `multimodal/how_to_transcribe_text.ipynb`
+- **GYA**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **GYG**: `capabilities/text_to_sql/guide.ipynb`
+- **GYI**: `multimodal/best_practices_for_vision.ipynb`
+- **GZM**: `tool_use/vision_with_tools.ipynb`
+- **GZPDH**: `multimodal/how_to_transcribe_text.ipynb`
+- **GaIsdsStf**: `multimodal/best_practices_for_vision.ipynb`
+- **GcAo**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **GdBy**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **GdPnvp**: `multimodal/how_to_transcribe_text.ipynb`
+- **GdvnLn**: `multimodal/how_to_transcribe_text.ipynb`
+- **GenerationAccelerate**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **GenerationCraft**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Get Started**: `third_party/Deepgram/README.md`
+- **Get file metadata**: `skills/README.md`
+- **GetItem**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **GetTypeMeta**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Getting Help**: `CONTRIBUTING.md`
+- **Getting Started**: `patterns/agents/README.md`, `claude_agent_sdk/README.md`, `capabilities/README.md`, `capabilities/classification/evaluation/README.md`, `capabilities/text_to_sql/evaluation/README.md` (and 2 more)
+- **GhbkHnn**: `multimodal/best_practices_for_vision.ipynb`
+- **Git Workflow**: `CONTRIBUTING.md`
+- **GitHub**: `CONTRIBUTING.md`, `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`, `scripts/validate_all_notebooks.py`, `.github/workflows/notebook-quality.yml` (and 19 more)
+- **GitHubTokenDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **GitLabTokenDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **GjefQfr**: `multimodal/how_to_transcribe_text.ipynb`
+- **GkhJm**: `multimodal/how_to_transcribe_text.ipynb`
+- **GlobalProtect**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **GlyKrc**: `multimodal/getting_started_with_vision.ipynb`
+- **GmyNx**: `capabilities/summarization/guide.ipynb`
+- **GnmDeXqc**: `multimodal/best_practices_for_vision.ipynb`
+- **GoTlHgOi**: `multimodal/how_to_transcribe_text.ipynb`
+- **GoyGzTt**: `multimodal/getting_started_with_vision.ipynb`
+- **GqfNk**: `multimodal/best_practices_for_vision.ipynb`
+- **GrNhg**: `multimodal/best_practices_for_vision.ipynb`
+- **GrQk**: `capabilities/text_to_sql/guide.ipynb`
+- **GridCell**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **GsKa**: `multimodal/getting_started_with_vision.ipynb`
+- **GsOlBl**: `multimodal/how_to_transcribe_text.ipynb`
+- **GsWp**: `multimodal/how_to_transcribe_text.ipynb`
+- **GsZq**: `multimodal/how_to_transcribe_text.ipynb`
+- **GtJt**: `multimodal/best_practices_for_vision.ipynb`
+- **GtbOt**: `multimodal/best_practices_for_vision.ipynb`
+- **GuRd**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **GuestReg**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **GuideMaster**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **GuideOptimize**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Guides**: `capabilities/README.md`
+- **GwZaNwnu**: `multimodal/how_to_transcribe_text.ipynb`
+- **GylzFd**: `multimodal/best_practices_for_vision.ipynb`
+- **GyrVqnmPcc**: `multimodal/how_to_transcribe_text.ipynb`
+- **GzLeWbe**: `multimodal/best_practices_for_vision.ipynb`
+- **HAD**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **HAGS**: `multimodal/how_to_transcribe_text.ipynb`
+- **HAH**: `multimodal/how_to_transcribe_text.ipynb`
+- **HAIEZC**: `multimodal/best_practices_for_vision.ipynb`
+- **HAS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease9.txt`
+- **HAVE**: `capabilities/summarization/data/sample-lease1.txt`
+- **HAVING**: `capabilities/text_to_sql/data/results.csv`
+- **HAZARDOUS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease2.txt`
+- **HBI**: `multimodal/best_practices_for_vision.ipynb`
+- **HCBHC**: `multimodal/how_to_transcribe_text.ipynb`
+- **HCTV**: `multimodal/how_to_transcribe_text.ipynb`
+- **HDR**: `multimodal/how_to_transcribe_text.ipynb`
+- **HEAD**: `.github/workflows/claude-model-check.yml`, `.github/workflows/links.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml`
+- **HEADINGS**: `capabilities/summarization/data/sample-lease1.txt`
+- **HEAD_SHA**: `.github/workflows/notebook-diff-comment.yml`
+- **HEARING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **HEB**: `capabilities/text_to_sql/guide.ipynb`
+- **HEE**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **HELLO**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **HELLOMYNAMEISBEEANDILIKEDOGANDAPPLEANDTREE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HERE**: `misc/sampling_past_max_tokens.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **HEREBY**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease6.txt`
+- **HEREIN**: `capabilities/summarization/data/sample-lease1.txt`
+- **HEREINBEFORE**: `capabilities/summarization/data/sample-lease1.txt`
+- **HEREUNDER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **HEX**: `multimodal/reading_charts_graphs_powerpoints.ipynb`
+- **HFF**: `tool_use/vision_with_tools.ipynb`, `capabilities/classification/guide.ipynb`
+- **HFT**: `multimodal/how_to_transcribe_text.ipynb`
+- **HF_TOKEN**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **HGZ**: `multimodal/best_practices_for_vision.ipynb`
+- **HHF**: `multimodal/best_practices_for_vision.ipynb`
+- **HHH**: `multimodal/how_to_transcribe_text.ipynb`, `multimodal/best_practices_for_vision.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json` (and 1 more)
+- **HHL**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **HHXJC**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **HIGH**: `patterns/agents/basic_workflows.ipynb`, `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **HIPAA**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **HIRE**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **HIRING**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`, `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **HJTXGA**: `multimodal/best_practices_for_vision.ipynb`
+- **HMTBMSP**: `multimodal/best_practices_for_vision.ipynb`
+- **HNBH**: `capabilities/text_to_sql/guide.ipynb`
+- **HNK**: `multimodal/getting_started_with_vision.ipynb`
+- **HNZ**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **HOK**: `capabilities/text_to_sql/guide.ipynb`
+- **HOLD**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **HOLDERS**: `LICENSE`
+- **HOLDING**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **HOLDOVER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease7.txt`
+- **HOQ**: `capabilities/classification/guide.ipynb`
+- **HOW**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **HOYT**: `capabilities/summarization/data/sample-lease3.txt`
+- **HPI**: `capabilities/summarization/data/sample-lease6.txt`
+- **HPP**: `multimodal/using_sub_agents.ipynb`
+- **HQJ**: `capabilities/text_to_sql/guide.ipynb`
+- **HRERERER**: `capabilities/classification/guide.ipynb`
+- **HTH**: `multimodal/best_practices_for_vision.ipynb`
+- **HTML**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `coding/prompting_for_frontend_aesthetics.ipynb` (and 3 more)
+- **HTTP**: `tool_use/memory_cookbook.ipynb`, `third_party/VoyageAI/how_to_create_embeddings.md`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb` (and 18 more)
+- **HTTPS**: `.claude/commands/link-review.md`
+- **HUD**: `multimodal/best_practices_for_vision.ipynb`
+- **HUMAN_PROMPT**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **HUYX**: `multimodal/best_practices_for_vision.ipynb`
+- **HVAC**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt` (and 5 more)
+- **HXE**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **HXURG**: `capabilities/text_to_sql/guide.ipynb`
+- **HYE**: `capabilities/text_to_sql/guide.ipynb`
+- **HYLFY**: `capabilities/summarization/guide.ipynb`
+- **HZQ**: `capabilities/text_to_sql/guide.ipynb`
+- **HZT**: `capabilities/text_to_sql/guide.ipynb`
+- **HaXefQfr**: `multimodal/how_to_transcribe_text.ipynb`
+- **HaikuComing**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **HaikuDescriptionComing**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **HaikuDescriptionMost**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **HaikuStrengthsLegacy**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **HangUpServer**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HasMetadata**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HasOutputCol**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HashBuilder**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HashMap**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HashSet**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HashingFunction**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HbpZns**: `multimodal/how_to_transcribe_text.ipynb`
+- **HdJte**: `multimodal/best_practices_for_vision.ipynb`
+- **HdZz**: `multimodal/best_practices_for_vision.ipynb`
+- **HdctvEnh**: `multimodal/how_to_transcribe_text.ipynb`
+- **HdyZg**: `multimodal/best_practices_for_vision.ipynb`
+- **HeQd**: `multimodal/best_practices_for_vision.ipynb`
+- **HeVbqk**: `multimodal/best_practices_for_vision.ipynb`
+- **HeadOperatorCoordinatorProvider**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HeadOperatorCoordinatorTest**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HetfDyy**: `multimodal/best_practices_for_vision.ipynb`
+- **HfSpzQi**: `capabilities/text_to_sql/guide.ipynb`
+- **HfvGv**: `multimodal/best_practices_for_vision.ipynb`
+- **HgBeuAl**: `multimodal/best_practices_for_vision.ipynb`
+- **HiFfmd**: `multimodal/best_practices_for_vision.ipynb`
+- **HiRd**: `multimodal/best_practices_for_vision.ipynb`
+- **HigHlp**: `multimodal/how_to_transcribe_text.ipynb`
+- **High Priority Risks**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **HighThe**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Hiring Impact Analysis**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **Hiring Recommendations Format**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **HjExMco**: `multimodal/using_sub_agents.ipynb`
+- **HjZxGsmRh**: `capabilities/text_to_sql/guide.ipynb`
+- **HjvPb**: `capabilities/text_to_sql/guide.ipynb`
+- **HkuJd**: `capabilities/text_to_sql/guide.ipynb`
+- **HlDy**: `multimodal/how_to_transcribe_text.ipynb`
+- **HlQa**: `multimodal/best_practices_for_vision.ipynb`
+- **HlfzrGk**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **HmTtApIw**: `capabilities/classification/guide.ipynb`
+- **HmlAoxAb**: `capabilities/text_to_sql/guide.ipynb`
+- **HnDp**: `multimodal/how_to_transcribe_text.ipynb`
+- **HnIbqMnIn**: `capabilities/text_to_sql/guide.ipynb`
+- **HnrfPhp**: `multimodal/best_practices_for_vision.ipynb`
+- **HoCysrJv**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **HostFuncError**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **How It Works**: `skills/README.md`
+- **How do I calculate the distance between two embedding vectors?**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **How it Works**: `capabilities/text_to_sql/evaluation/README.md`, `capabilities/summarization/evaluation/README.md`
+- **How to Use**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **How to Use This Cookbook**: `third_party/ElevenLabs/README.md`
+- **How to get embeddings with Anthropic**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **HpFn**: `multimodal/best_practices_for_vision.ipynb`
+- **HqLvs**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **HrXz**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **HsMx**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **HtOvllJxKauFl**: `multimodal/best_practices_for_vision.ipynb`
+- **HtYwo**: `multimodal/best_practices_for_vision.ipynb`
+- **HteUnq**: `capabilities/text_to_sql/guide.ipynb`
+- **HttpResponseException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **HuggingFaceEmbedding**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **HumanEval**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **HumanMessage**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **HumanMessagePromptTemplate**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **HuyMm**: `multimodal/best_practices_for_vision.ipynb`
+- **HwzbHxcYzZe**: `multimodal/best_practices_for_vision.ipynb`
+- **HxWmt**: `multimodal/best_practices_for_vision.ipynb`
+- **HxoaGgo**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **HxxzYkzt**: `capabilities/text_to_sql/guide.ipynb`
+- **HyaYd**: `multimodal/getting_started_with_vision.ipynb`
+- **HyhPxn**: `capabilities/text_to_sql/guide.ipynb`
+- **HzcIu**: `multimodal/best_practices_for_vision.ipynb`
+- **HzgFnhZirFhkq**: `multimodal/how_to_transcribe_text.ipynb`
+- **IABA**: `multimodal/how_to_transcribe_text.ipynb`
+- **IAM**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **IANA**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **IAST**: `multimodal/how_to_transcribe_text.ipynb`
+- **IAU**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **IBM**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `coding/prompting_for_frontend_aesthetics.ipynb`
+- **ICGB**: `tool_use/vision_with_tools.ipynb`
+- **IDC**: `patterns/agents/prompts/research_lead_agent.md`
+- **IDE**: `third_party/ElevenLabs/README.md`, `third_party/Pinecone/claude_3_rag_agent.ipynb`, `coding/prompting_for_frontend_aesthetics.ipynb`, `skills/.gitignore`
+- **IDENTIFICATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **IDENTIFIED**: `patterns/agents/orchestrator_workers.ipynb`, `capabilities/summarization/data/sample-lease6.txt`
+- **IDF**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/summarization/data/sample-lease3.txt`
+- **IDL**: `multimodal/how_to_transcribe_text.ipynb`
+- **IEJFE**: `multimodal/best_practices_for_vision.ipynb`
+- **IFE**: `multimodal/best_practices_for_vision.ipynb`
+- **IFRS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **IFS**: `.github/workflows/notebook-diff-comment.yml`, `.github/workflows/links.yml`
+- **IGEPE**: `multimodal/best_practices_for_vision.ipynb`
+- **IGHZOK**: `tool_use/vision_with_tools.ipynb`
+- **IGNORECASE**: `scripts/detect-secrets/plugins.py`, `.claude/skills/cookbook-audit/validate_notebook.py`, `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **IGTV**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **IHLPJ**: `multimodal/best_practices_for_vision.ipynb`
+- **III**: `capabilities/summarization/data/sample-lease1.txt`
+- **IIXNS**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **IKQ**: `capabilities/text_to_sql/guide.ipynb`
+- **ILG**: `multimodal/getting_started_with_vision.ipynb`
+- **ILQ**: `multimodal/best_practices_for_vision.ipynb`
+- **IMAGE_DATA**: `multimodal/getting_started_with_vision.ipynb`
+- **IMAGE_MEDIA_TYPE**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **IMAGE_URL**: `multimodal/getting_started_with_vision.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **IME**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **IMPACT**: `patterns/agents/basic_workflows.ipynb`, `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **IMPACTS**: `patterns/agents/basic_workflows.ipynb`
+- **IMPLIED**: `LICENSE`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/sample-lease5.txt`
+- **IMPLIEDLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **IMPORTANT**: `patterns/agents/prompts/research_lead_agent.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `.claude/commands/link-review.md`, `.claude/commands/model-check.md` (and 3 more)
+- **IMPROVEMENTS**: `misc/speculative_prompt_caching.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 3 more)
+- **IMUX**: `capabilities/summarization/data/sample-lease4.txt`
+- **INC**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease6.txt` (and 3 more)
+- **INCIDENTAL**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **INCLUDING**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **INCLUSIVE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **INDEMNIFICATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **INDEMNIFY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **INDEMNIFYING**: `capabilities/summarization/data/sample-lease6.txt`
+- **INDEPENDENT**: `capabilities/summarization/data/sample-lease1.txt`
+- **INDUCE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **INF**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **INFO**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **INFOBLOX**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`
+- **INFORMATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **INITIAL**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **INJECTION**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **INJURIES**: `multimodal/how_to_transcribe_text.ipynb`
+- **INS**: `patterns/agents/orchestrator_workers.ipynb`
+- **INSERT**: `misc/how_to_make_sql_queries.ipynb`
+- **INSPECTION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **INSTALLMENTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **INSTANCE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **INSURANCE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt` (and 2 more)
+- **INTEGER**: `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **INTELLIGENTLY**: `capabilities/summarization/data/sample-lease1.txt`
+- **INTENTIONALLY**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **INTEREST**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **INTERSECTION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **INTO**: `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **INVENTORY**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **INVESTMENT**: `capabilities/summarization/data/sample-lease3.txt`
+- **INVESTORS**: `patterns/agents/basic_workflows.ipynb`
+- **INVOLVED**: `capabilities/summarization/data/sample-lease7.txt`
+- **IOA**: `multimodal/best_practices_for_vision.ipynb`
+- **IPA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **IRA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **IRP**: `tool_use/vision_with_tools.ipynb`
+- **IRR**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **ISDN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`
+- **ISO**: `patterns/agents/orchestrator_workers.ipynb`, `capabilities/summarization/data/sample-lease5.txt`, `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **ISRU**: `multimodal/how_to_transcribe_text.ipynb`
+- **ISS**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ISSUE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **ISSUES**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **ISY**: `multimodal/best_practices_for_vision.ipynb`
+- **ITERATION**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **ITO**: `tool_use/vision_with_tools.ipynb`
+- **ITS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **ITU**: `tool_use/vision_with_tools.ipynb`
+- **IUG**: `multimodal/best_practices_for_vision.ipynb`
+- **IUL**: `tool_use/vision_with_tools.ipynb`
+- **IWOTT**: `multimodal/how_to_transcribe_text.ipynb`
+- **IYM**: `multimodal/best_practices_for_vision.ipynb`
+- **IbmCloudIamDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **IbmCosHmacDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **IbyrQgj**: `multimodal/how_to_transcribe_text.ipynb`
+- **IdGv**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **IdentityTheft**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **IdmnKuzUn**: `multimodal/best_practices_for_vision.ipynb`
+- **IeFcmg**: `capabilities/text_to_sql/guide.ipynb`
+- **IfjHx**: `multimodal/how_to_transcribe_text.ipynb`
+- **IhRrakka**: `multimodal/best_practices_for_vision.ipynb`
+- **IiVm**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **IioJk**: `capabilities/text_to_sql/guide.ipynb`
+- **IkOd**: `capabilities/text_to_sql/guide.ipynb`
+- **IkaJej**: `capabilities/text_to_sql/guide.ipynb`
+- **IkxNmYuf**: `multimodal/how_to_transcribe_text.ipynb`
+- **ImPit**: `capabilities/text_to_sql/guide.ipynb`
+- **ImageMetadataOutput**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ImeKt**: `multimodal/getting_started_with_vision.ipynb`
+- **Immediate Actions (Q2 2024)**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **ImnVm**: `multimodal/best_practices_for_vision.ipynb`
+- **ImportError**: `third_party/ElevenLabs/README.md`
+- **InBiHe**: `tool_use/vision_with_tools.ipynb`
+- **InMemoryCorpus**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **InOn**: `capabilities/classification/guide.ipynb`
+- **IndexError**: `patterns/agents/evaluator_optimizer.ipynb`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/observability_agent/agent.py`
+- **IndexNode**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **IndexToStringModel**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **InferenceAdapter**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **InnovateTech**: `capabilities/summarization/data/multiple_subleases.py`
+- **Input Format**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **Input Requirements**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **InputStream**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **InputStreamReader**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **InsecureRegistryException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Install dependencies (MUST use local whl for Skills support)**: `skills/CLAUDE.md`
+- **Installation**: `skills/README.md`
+- **InstanceSection**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Instructions**: `.claude/skills/cookbook-audit/SKILL.md`
+- **IntegrationSentiment**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **International Considerations**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **InterruptedException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **IntersectionObserver**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **Interview Process**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **IntrSymbol**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Introduction**: `.claude/skills/cookbook-audit/style_guide.md`
+- **Introduction Anti-Patterns**: `.claude/skills/cookbook-audit/SKILL.md`
+- **InvalidArgument**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **InvalidImageReferenceException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **InvestorPlace**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **InvestorsDear**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **IokbyaTkc**: `capabilities/summarization/guide.ipynb`
+- **IpHlr**: `capabilities/text_to_sql/guide.ipynb`
+- **IqPu**: `multimodal/best_practices_for_vision.ipynb`
+- **IqgAmXvqos**: `multimodal/best_practices_for_vision.ipynb`
+- **IrLffXxx**: `multimodal/best_practices_for_vision.ipynb`
+- **IsjZeNlPi**: `multimodal/best_practices_for_vision.ipynb`
+- **IsyheGo**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **ItXuvFczSz**: `multimodal/getting_started_with_vision.ipynb`
+- **IuZx**: `multimodal/best_practices_for_vision.ipynb`
+- **IvGnifSdc**: `multimodal/how_to_transcribe_text.ipynb`
+- **IwAi**: `multimodal/best_practices_for_vision.ipynb`
+- **IwWh**: `multimodal/how_to_transcribe_text.ipynb`
+- **IxWss**: `multimodal/how_to_transcribe_text.ipynb`
+- **IxdDpgv**: `multimodal/best_practices_for_vision.ipynb`
+- **IxitFm**: `multimodal/how_to_transcribe_text.ipynb`
+- **IxsbGtPr**: `capabilities/text_to_sql/guide.ipynb`
+- **IySlg**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **IzNfFpRl**: `tool_use/vision_with_tools.ipynb`
+- **IzfuWdf**: `capabilities/text_to_sql/guide.ipynb`
+- **JAXA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **JDCG**: `multimodal/getting_started_with_vision.ipynb`
+- **JEBT**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JESSICA**: `capabilities/summarization/data/sample-lease7.txt`
+- **JGTJU**: `multimodal/how_to_transcribe_text.ipynb`
+- **JHP**: `multimodal/best_practices_for_vision.ipynb`
+- **JILMN**: `multimodal/how_to_transcribe_text.ipynb`
+- **JIVYR**: `tool_use/vision_with_tools.ipynb`
+- **JJE**: `multimodal/how_to_transcribe_text.ipynb`
+- **JJGN**: `multimodal/getting_started_with_vision.ipynb`
+- **JJT**: `multimodal/best_practices_for_vision.ipynb`
+- **JKM**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JLH**: `multimodal/how_to_transcribe_text.ipynb`
+- **JLL**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JMPW**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **JNJ**: `skills/sample_data/portfolio_holdings.json`
+- **JOHN**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **JOIN**: `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **JOO**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **JOQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **JPEG**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json` (and 1 more)
+- **JPM**: `skills/sample_data/portfolio_holdings.json`
+- **JPP**: `multimodal/best_practices_for_vision.ipynb`
+- **JQA**: `capabilities/text_to_sql/guide.ipynb`
+- **JQF**: `capabilities/text_to_sql/guide.ipynb`
+- **JQRO**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JSA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **JSH**: `capabilities/summarization/data/sample-lease5.txt`
+- **JSON**: `README.md`, `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/vision_with_tools.ipynb`, `tool_use/extracting_structured_json.ipynb` (and 36 more)
+- **JSONL**: `finetuning/finetuning_on_bedrock.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **JSV**: `capabilities/text_to_sql/guide.ipynb`
+- **JTA**: `capabilities/text_to_sql/guide.ipynb`
+- **JTR**: `multimodal/best_practices_for_vision.ipynb`
+- **JUDGMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **JUE**: `capabilities/text_to_sql/guide.ipynb`
+- **JUG**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JUH**: `multimodal/getting_started_with_vision.ipynb`
+- **JURISDICTION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **JURY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **JVNU**: `multimodal/how_to_transcribe_text.ipynb`
+- **JVVKLQUVCS**: `multimodal/how_to_transcribe_text.ipynb`
+- **JWT**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **JXO**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **JYA**: `multimodal/best_practices_for_vision.ipynb`
+- **JYF**: `capabilities/text_to_sql/guide.ipynb`
+- **JYG**: `multimodal/best_practices_for_vision.ipynb`
+- **JYKJ**: `capabilities/classification/guide.ipynb`
+- **JZZ**: `multimodal/best_practices_for_vision.ipynb`
+- **JapaneseEnables**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **JavaFeatureTransformer**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **JavaScript**: `coding/prompting_for_frontend_aesthetics.ipynb`, `patterns/agents/prompts/research_subagent.md`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **JbJmvd**: `multimodal/best_practices_for_vision.ipynb`
+- **JdDwPjXyki**: `multimodal/best_practices_for_vision.ipynb`
+- **JdYkrVfEx**: `multimodal/how_to_transcribe_text.ipynb`
+- **JetBrains**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **JfDukBje**: `multimodal/how_to_transcribe_text.ipynb`
+- **JhHp**: `capabilities/text_to_sql/guide.ipynb`
+- **JhKhpEm**: `multimodal/how_to_transcribe_text.ipynb`
+- **JheAjKs**: `multimodal/how_to_transcribe_text.ipynb`
+- **JhjkkjJbbhj**: `multimodal/getting_started_with_vision.ipynb`
+- **JibBuildRunner**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **JifvJk**: `multimodal/how_to_transcribe_text.ipynb`
+- **JiziixlpZraWjcOqeCt**: `multimodal/best_practices_for_vision.ipynb`
+- **JksTt**: `multimodal/how_to_transcribe_text.ipynb`
+- **JlsdtRai**: `multimodal/best_practices_for_vision.ipynb`
+- **JmkrQy**: `multimodal/best_practices_for_vision.ipynb`
+- **JnUw**: `capabilities/text_to_sql/guide.ipynb`
+- **JnZs**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JpCrv**: `capabilities/text_to_sql/guide.ipynb`
+- **JpMujKfWjtiIz**: `multimodal/best_practices_for_vision.ipynb`
+- **JppUa**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JqauDr**: `multimodal/how_to_transcribe_text.ipynb`
+- **JrZv**: `capabilities/text_to_sql/guide.ipynb`
+- **JsOf**: `multimodal/how_to_transcribe_text.ipynb`
+- **JsZt**: `multimodal/best_practices_for_vision.ipynb`
+- **JsonTemplateMapper**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **JsxcCz**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JtBf**: `multimodal/best_practices_for_vision.ipynb`
+- **JtBfimf**: `capabilities/text_to_sql/guide.ipynb`
+- **JupyterLab**: `third_party/VoyageAI/how_to_create_embeddings.md`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 3 more)
+- **JvhbxQvy**: `multimodal/how_to_transcribe_text.ipynb`
+- **JwTkfw**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **JwnttZneexsj**: `multimodal/best_practices_for_vision.ipynb`
+- **JwtTokenDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **JxRq**: `multimodal/best_practices_for_vision.ipynb`
+- **JxSj**: `multimodal/best_practices_for_vision.ipynb`
+- **JxgsYh**: `capabilities/text_to_sql/guide.ipynb`
+- **JylmFobi**: `multimodal/best_practices_for_vision.ipynb`
+- **JziDtWn**: `capabilities/classification/guide.ipynb`
+- **JznHt**: `capabilities/text_to_sql/guide.ipynb`
+- **KAADSL**: `multimodal/how_to_transcribe_text.ipynb`
+- **KAD**: `multimodal/best_practices_for_vision.ipynb`
+- **KALOBIOS**: `capabilities/summarization/data/sample-lease2.txt`
+- **KAPD**: `multimodal/how_to_transcribe_text.ipynb`
+- **KAPLAN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **KAREN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **KAV**: `multimodal/how_to_transcribe_text.ipynb`
+- **KAYMM**: `multimodal/best_practices_for_vision.ipynb`
+- **KAZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **KBMAE**: `capabilities/text_to_sql/guide.ipynb`
+- **KBR**: `multimodal/best_practices_for_vision.ipynb`
+- **KDE**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **KDLFQZL**: `multimodal/how_to_transcribe_text.ipynb`
+- **KDM**: `multimodal/how_to_transcribe_text.ipynb`
+- **KDOD**: `multimodal/how_to_transcribe_text.ipynb`
+- **KDPKNA**: `multimodal/how_to_transcribe_text.ipynb`
+- **KEO**: `multimodal/how_to_transcribe_text.ipynb`
+- **KEQB**: `capabilities/text_to_sql/guide.ipynb`
+- **KEQO**: `capabilities/text_to_sql/guide.ipynb`
+- **KEXSR**: `multimodal/best_practices_for_vision.ipynb`
+- **KEY**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb` (and 8 more)
+- **KGBU**: `multimodal/how_to_transcribe_text.ipynb`
+- **KGKU**: `multimodal/how_to_transcribe_text.ipynb`
+- **KGXP**: `multimodal/best_practices_for_vision.ipynb`
+- **KHH**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **KHJ**: `multimodal/best_practices_for_vision.ipynb`
+- **KHJJ**: `tool_use/vision_with_tools.ipynb`
+- **KHQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **KIH**: `capabilities/text_to_sql/guide.ipynb`
+- **KIKC**: `capabilities/text_to_sql/guide.ipynb`
+- **KIND**: `LICENSE`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **KING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **KJM**: `multimodal/getting_started_with_vision.ipynb`
+- **KJQV**: `multimodal/how_to_transcribe_text.ipynb`
+- **KKK**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **KKNW**: `multimodal/best_practices_for_vision.ipynb`
+- **KLA**: `multimodal/how_to_transcribe_text.ipynb`
+- **KLH**: `capabilities/text_to_sql/guide.ipynb`
+- **KLL**: `capabilities/text_to_sql/guide.ipynb`
+- **KMFU**: `capabilities/text_to_sql/guide.ipynb`
+- **KMH**: `multimodal/how_to_transcribe_text.ipynb`
+- **KMS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **KMV**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `multimodal/best_practices_for_vision.ipynb`
+- **KMW**: `multimodal/how_to_transcribe_text.ipynb`, `multimodal/best_practices_for_vision.ipynb`
+- **KNOWINGLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **KNOWN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **KNTX**: `multimodal/how_to_transcribe_text.ipynb`
+- **KOIZ**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **KOR**: `multimodal/how_to_transcribe_text.ipynb`
+- **KPC**: `multimodal/how_to_transcribe_text.ipynb`
+- **KPI**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`, `skills/notebooks/03_skills_custom_development.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **KPP**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/classification/guide.ipynb`
+- **KPVM**: `multimodal/how_to_transcribe_text.ipynb`
+- **KQPO**: `multimodal/how_to_transcribe_text.ipynb`
+- **KQU**: `multimodal/best_practices_for_vision.ipynb`
+- **KRJDE**: `multimodal/getting_started_with_vision.ipynb`
+- **KRT**: `capabilities/text_to_sql/guide.ipynb`
+- **KSB**: `multimodal/best_practices_for_vision.ipynb`
+- **KSO**: `multimodal/getting_started_with_vision.ipynb`
+- **KSOPHF**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9-summary.txt`, `capabilities/summarization/data/sample-lease9.txt`
+- **KSOPHN**: `capabilities/summarization/data/sample-lease9.txt`
+- **KSP**: `multimodal/how_to_transcribe_text.ipynb`
+- **KTOU**: `capabilities/text_to_sql/guide.ipynb`
+- **KTT**: `capabilities/text_to_sql/guide.ipynb`
+- **KVR**: `capabilities/text_to_sql/guide.ipynb`
+- **KWAUY**: `multimodal/best_practices_for_vision.ipynb`
+- **KWM**: `multimodal/best_practices_for_vision.ipynb`
+- **KWOG**: `capabilities/text_to_sql/guide.ipynb`
+- **KWZR**: `multimodal/best_practices_for_vision.ipynb`
+- **KXCT**: `multimodal/best_practices_for_vision.ipynb`
+- **KXT**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **KYC**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **KaAfBuyf**: `capabilities/text_to_sql/guide.ipynb`
+- **KaKtRd**: `multimodal/best_practices_for_vision.ipynb`
+- **KaOkxu**: `multimodal/how_to_transcribe_text.ipynb`
+- **KaloBios**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease2-summary.txt`
+- **KbslpUu**: `multimodal/best_practices_for_vision.ipynb`
+- **KdOnWynt**: `capabilities/text_to_sql/guide.ipynb`
+- **KeiVyzbe**: `capabilities/text_to_sql/guide.ipynb`
+- **Key Features**: `skills/README.md`
+- **Key Financial Ratios**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **Key Metrics**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **Key Metrics to Track**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **Key Supporting Factors:**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **Key Technical Details**: `skills/CLAUDE.md`
+- **KeyError**: `patterns/agents/orchestrator_workers.ipynb`
+- **KeyGenerateManaged**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **KeyImport**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **KeyboardInterrupt**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **KeypairExport**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **KeypairReplaceManaged**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **KeypairSecretkey**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **KeywordDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **KfjRp**: `multimodal/how_to_transcribe_text.ipynb`
+- **KgLji**: `multimodal/getting_started_with_vision.ipynb`
+- **KhFa**: `multimodal/how_to_transcribe_text.ipynb`
+- **KjDu**: `multimodal/how_to_transcribe_text.ipynb`
+- **KjYn**: `multimodal/getting_started_with_vision.ipynb`
+- **KkazhBxv**: `multimodal/getting_started_with_vision.ipynb`
+- **KkkEfPyeuDwx**: `multimodal/how_to_transcribe_text.ipynb`
+- **KloosguxNq**: `multimodal/getting_started_with_vision.ipynb`
+- **KnTu**: `multimodal/best_practices_for_vision.ipynb`
+- **KnUwCn**: `multimodal/how_to_transcribe_text.ipynb`
+- **KnYo**: `multimodal/getting_started_with_vision.ipynb`
+- **KnntFgtcq**: `multimodal/how_to_transcribe_text.ipynb`
+- **KoFc**: `capabilities/text_to_sql/guide.ipynb`
+- **KpXvUr**: `capabilities/text_to_sql/guide.ipynb`
+- **KrbooAw**: `multimodal/how_to_transcribe_text.ipynb`
+- **KsAp**: `multimodal/best_practices_for_vision.ipynb`
+- **KsdOus**: `multimodal/how_to_transcribe_text.ipynb`
+- **KtakLxc**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **KuWaOvVo**: `tool_use/vision_with_tools.ipynb`
+- **KwAwa**: `multimodal/best_practices_for_vision.ipynb`
+- **KwcEhTj**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **KxBc**: `multimodal/best_practices_for_vision.ipynb`
+- **KxmKoff**: `tool_use/vision_with_tools.ipynb`
+- **KxuveDub**: `capabilities/text_to_sql/guide.ipynb`
+- **KzkqUqyxtu**: `capabilities/classification/guide.ipynb`
+- **LAB**: `multimodal/best_practices_for_vision.ipynb`
+- **LAHB**: `multimodal/getting_started_with_vision.ipynb`
+- **LAKE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **LAN**: `capabilities/text_to_sql/guide.ipynb`
+- **LANCZOS**: `multimodal/using_sub_agents.ipynb`
+- **LAND**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **LANDLORD**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt` (and 2 more)
+- **LANDS**: `capabilities/summarization/data/sample-lease3.txt`
+- **LAST_UPDATE_CHECK_FILENAME**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **LAW**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease6.txt`
+- **LAWFUL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **LAWS**: `capabilities/summarization/data/sample-lease3.txt`
+- **LBA**: `multimodal/best_practices_for_vision.ipynb`
+- **LBG**: `capabilities/text_to_sql/guide.ipynb`
+- **LBO**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **LBUJXW**: `capabilities/text_to_sql/guide.ipynb`
+- **LCEL**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **LCFT**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **LCN**: `multimodal/best_practices_for_vision.ipynb`
+- **LDMBJ**: `multimodal/best_practices_for_vision.ipynb`
+- **LDR**: `multimodal/best_practices_for_vision.ipynb`
+- **LDU**: `multimodal/best_practices_for_vision.ipynb`
+- **LEASE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt` (and 3 more)
+- **LEASED**: `capabilities/summarization/data/sample-lease1.txt`
+- **LED**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **LEED**: `capabilities/summarization/data/sample-lease3.txt`
+- **LEFT**: `capabilities/text_to_sql/data/results.csv`
+- **LEGAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **LENDER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **LESSOR**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`
+- **LETTER**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **LFGB**: `patterns/agents/orchestrator_workers.ipynb`
+- **LFH**: `capabilities/text_to_sql/guide.ipynb`
+- **LFI**: `capabilities/text_to_sql/guide.ipynb`
+- **LFL**: `multimodal/how_to_transcribe_text.ipynb`
+- **LFS**: `tool_use/vision_with_tools.ipynb`
+- **LGD**: `multimodal/getting_started_with_vision.ipynb`
+- **LGF**: `multimodal/best_practices_for_vision.ipynb`
+- **LHBO**: `capabilities/text_to_sql/guide.ipynb`
+- **LHV**: `capabilities/text_to_sql/guide.ipynb`
+- **LIABILITIES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **LIABILITY**: `LICENSE`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt` (and 2 more)
+- **LIABLE**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **LIANG**: `capabilities/summarization/data/sample-lease7.txt`
+- **LICENSE**: `skills/README.md`
+- **LIEN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **LIENS**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **LIFESTYLE**: `patterns/agents/orchestrator_workers.ipynb`
+- **LIH**: `capabilities/text_to_sql/guide.ipynb`
+- **LIKE**: `tool_use/memory_demo/sample_code/sql_query_builder.py`, `capabilities/text_to_sql/data/results.csv`
+- **LIMIT**: `tool_use/memory_demo/sample_code/sql_query_builder.py`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **LIMITATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **LIMITED**: `LICENSE`, `third_party/MongoDB/rag_using_mongodb.ipynb`, `capabilities/summarization/data/sample-lease5.txt`
+- **LINE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **LINES**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **LIYC**: `capabilities/text_to_sql/guide.ipynb`
+- **LIZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **LJI**: `capabilities/text_to_sql/guide.ipynb`
+- **LJJ**: `tool_use/vision_with_tools.ipynb`
+- **LKCI**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **LKK**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **LKO**: `capabilities/text_to_sql/guide.ipynb`
+- **LLC**: `misc/metaprompt.ipynb`, `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease1-summary.txt`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt` (and 8 more)
+- **LLL**: `tool_use/vision_with_tools.ipynb`, `capabilities/classification/guide.ipynb`
+- **LLM**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb` (and 27 more)
+- **LLP**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **LLWZDQ**: `multimodal/best_practices_for_vision.ipynb`
+- **LLZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **LOCATED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **LOCATION**: `tool_use/extracting_structured_json.ipynb`
+- **LOGO**: `capabilities/summarization/data/sample-lease3.txt`
+- **LOH**: `multimodal/best_practices_for_vision.ipynb`
+- **LOKAI**: `multimodal/getting_started_with_vision.ipynb`
+- **LONG**: `patterns/agents/basic_workflows.ipynb`
+- **LOO**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/summarization/guide.ipynb`
+- **LOOK**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **LOP**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **LOSS**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **LOSSES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **LOT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **LOTS**: `capabilities/summarization/data/sample-lease3.txt`
+- **LOW**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **LPLPU**: `multimodal/best_practices_for_vision.ipynb`
+- **LPWS**: `capabilities/text_to_sql/guide.ipynb`
+- **LREM**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **LSHZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **LSU**: `multimodal/best_practices_for_vision.ipynb`
+- **LTKNR**: `capabilities/text_to_sql/guide.ipynb`
+- **LTQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **LTV**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json` (and 1 more)
+- **LUIS**: `capabilities/summarization/data/sample-lease5.txt`
+- **LVI**: `tool_use/tool_choice.ipynb`
+- **LVIII**: `misc/building_evals.ipynb`
+- **LVO**: `multimodal/how_to_transcribe_text.ipynb`
+- **LVPYI**: `capabilities/text_to_sql/guide.ipynb`
+- **LWIDDL**: `multimodal/how_to_transcribe_text.ipynb`
+- **LYU**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **LZFS**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **LZP**: `multimodal/best_practices_for_vision.ipynb`
+- **LaSalle**: `capabilities/summarization/data/sample-lease6.txt`
+- **LabyvTx**: `multimodal/best_practices_for_vision.ipynb`
+- **LangChain**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **Launch Jupyter**: `skills/CLAUDE.md`
+- **LayoutModel**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **LayoutView**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **LbzPl**: `multimodal/how_to_transcribe_text.ipynb`
+- **LcYziiy**: `multimodal/best_practices_for_vision.ipynb`
+- **LcdtttDg**: `capabilities/text_to_sql/guide.ipynb`
+- **LdAfrHu**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **LdMkzs**: `multimodal/best_practices_for_vision.ipynb`
+- **LdOy**: `capabilities/text_to_sql/guide.ipynb`
+- **LdhGq**: `capabilities/text_to_sql/guide.ipynb`
+- **LeBlanc**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **LeBron**: `misc/how_to_enable_json_mode.ipynb`
+- **Legal**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **LegalSummaryIndexedDocuments**: `capabilities/summarization/guide.ipynb`
+- **LengthEmbedding**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **LfCuq**: `multimodal/how_to_transcribe_text.ipynb`
+- **LgWuf**: `multimodal/best_practices_for_vision.ipynb`
+- **LiAx**: `capabilities/text_to_sql/guide.ipynb`
+- **LiEs**: `multimodal/best_practices_for_vision.ipynb`
+- **LibraryExplore**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **LibraryFind**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **License**: `CONTRIBUTING.md`, `skills/README.md`
+- **LicenseLen**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Limitations**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **Limitations and Disclaimers**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **LinearRegressionTest**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Link Quality Checks**: `.claude/commands/link-review.md`
+- **LinkedIn**: `coding/prompting_for_frontend_aesthetics.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`
+- **LinuxWindows**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **List**: `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/sql_query_builder.py`, `tool_use/memory_demo/sample_code/api_client_v1.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py` (and 1 more)
+- **List all files**: `skills/README.md`
+- **LiveAuctioneers**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **LkVx**: `multimodal/best_practices_for_vision.ipynb`
+- **LkzxLvi**: `multimodal/best_practices_for_vision.ipynb`
+- **LlUr**: `multimodal/best_practices_for_vision.ipynb`
+- **LlamaIndex**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/README.md`
+- **LlamaIndex <> Claude Cookbooks**: `third_party/LlamaIndex/README.md`
+- **LlepCsm**: `capabilities/text_to_sql/guide.ipynb`
+- **LlyWt**: `capabilities/text_to_sql/guide.ipynb`
+- **LnMywTz**: `multimodal/best_practices_for_vision.ipynb`
+- **LnWjFb**: `multimodal/best_practices_for_vision.ipynb`
+- **LnbZykf**: `multimodal/how_to_transcribe_text.ipynb`
+- **LntsKi**: `multimodal/best_practices_for_vision.ipynb`
+- **LoadBody**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Local Testing**: `CONTRIBUTING.md`
+- **Logo Usage**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **LongAdder**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **LowCardinalityHashKeyHash**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **LowThe**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **LsSf**: `CONTRIBUTING.md`, `claude_agent_sdk/README.md`
+- **LtJrrb**: `multimodal/best_practices_for_vision.ipynb`
+- **LtenfXyFestfy**: `multimodal/best_practices_for_vision.ipynb`
+- **LuvRgZfIk**: `multimodal/best_practices_for_vision.ipynb`
+- **LvHf**: `multimodal/getting_started_with_vision.ipynb`
+- **LvJx**: `multimodal/best_practices_for_vision.ipynb`
+- **LwFuMx**: `capabilities/text_to_sql/guide.ipynb`
+- **LwjijiBmsc**: `capabilities/text_to_sql/guide.ipynb`
+- **LwuXijeVeqmm**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **LwwDpwn**: `multimodal/how_to_transcribe_text.ipynb`
+- **LxRx**: `tool_use/vision_with_tools.ipynb`
+- **LxePqec**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **LxxYvi**: `multimodal/how_to_transcribe_text.ipynb`
+- **LyNlsizbt**: `multimodal/how_to_transcribe_text.ipynb`
+- **LzzzTdfn**: `capabilities/text_to_sql/guide.ipynb`
+- **MADE**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **MADFG**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **MAE**: `capabilities/text_to_sql/guide.ipynb`
+- **MAI**: `capabilities/summarization/data/sample-lease1.txt`
+- **MAINTENANCE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`
+- **MAKING**: `capabilities/summarization/data/sample-lease1.txt`
+- **MANAGEMENT**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease1.txt`
+- **MANAGING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **MANIFEST**: `.gitignore`
+- **MAPS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **MARCH**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **MARGIN**: `capabilities/summarization/data/sample-lease3.txt`
+- **MARKET**: `patterns/agents/basic_workflows.ipynb`
+- **MARKETS**: `multimodal/reading_charts_graphs_powerpoints.ipynb`
+- **MASTER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **MATERIALS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease2.txt`
+- **MATH**: `misc/metaprompt.ipynb`
+- **MATRIX**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **MATTER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **MATTERS**: `capabilities/summarization/data/sample-lease1.txt`
+- **MAV**: `multimodal/how_to_transcribe_text.ipynb`
+- **MAX**: `capabilities/text_to_sql/guide.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **MAXIMUM_CONCURRENT_REQUESTS**: `capabilities/classification/guide.ipynb`
+- **MAX_SEGMENT_SIZE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MAX_TOKENS**: `.env.example`, `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **MAY**: `capabilities/summarization/data/sample-lease1.txt`
+- **MAYBE**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **MBL**: `multimodal/how_to_transcribe_text.ipynb`
+- **MBPP**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **MB_OK**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MB_TASKMODAL**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MCP**: `claude_agent_sdk/README.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/.env.example` (and 4 more)
+- **MCU**: `capabilities/text_to_sql/guide.ipynb`
+- **MDWXZ**: `multimodal/getting_started_with_vision.ipynb`
+- **MEANING**: `capabilities/summarization/data/sample-lease1.txt`
+- **MEDIUM**: `patterns/agents/basic_workflows.ipynb`
+- **MEHH**: `tool_use/vision_with_tools.ipynb`
+- **MEMBER**: `.github/workflows/notebook-quality.yml`
+- **MEMORY**: `tool_use/memory_demo/code_review_demo.py`
+- **MENU**: `misc/metaprompt.ipynb`
+- **MEP**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **MEPZO**: `capabilities/text_to_sql/guide.ipynb`
+- **MERCHANTABILITY**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **MERN**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`
+- **MESSAGE**: `tool_use/tool_choice.ipynb`
+- **MESSAGES**: `tool_use/parallel_tools.ipynb`
+- **METRICS**: `patterns/agents/basic_workflows.ipynb`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **MFH**: `tool_use/vision_with_tools.ipynb`
+- **MFK**: `capabilities/text_to_sql/guide.ipynb`
+- **MFR**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **MFZ**: `multimodal/best_practices_for_vision.ipynb`
+- **MGDB**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **MGQ**: `capabilities/classification/guide.ipynb`
+- **MGS**: `capabilities/text_to_sql/guide.ipynb`
+- **MHI**: `capabilities/text_to_sql/guide.ipynb`
+- **MHXB**: `multimodal/how_to_transcribe_text.ipynb`
+- **MICHAEL**: `capabilities/summarization/data/sample-lease7.txt`
+- **MINIMUM**: `patterns/agents/prompts/research_subagent.md`
+- **MIN_SCREEN_LINES**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MIO**: `capabilities/text_to_sql/guide.ipynb`
+- **MISCELLANEOUS**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease3.txt` (and 1 more)
+- **MISCONDUCT**: `capabilities/summarization/data/sample-lease5.txt`
+- **MIT**: `CONTRIBUTING.md`, `LICENSE`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `skills/README.md`
+- **MITIGATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **MIX**: `capabilities/text_to_sql/guide.ipynb`
+- **MIXFPO**: `capabilities/text_to_sql/guide.ipynb`
+- **MJE**: `capabilities/text_to_sql/guide.ipynb`
+- **MJKK**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **MKSAWJ**: `tool_use/vision_with_tools.ipynb`
+- **MLB**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **MLC**: `capabilities/classification/guide.ipynb`
+- **MLS**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **MLT**: `multimodal/best_practices_for_vision.ipynb`
+- **MMH**: `multimodal/best_practices_for_vision.ipynb`
+- **MNKBC**: `multimodal/best_practices_for_vision.ipynb`
+- **MNN**: `multimodal/best_practices_for_vision.ipynb`
+- **MODE**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **MODEL**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`, `misc/speculative_prompt_caching.ipynb`, `patterns/agents/orchestrator_workers.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb` (and 7 more)
+- **MODEL_NAME**: `tool_use/tool_choice.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/vision_with_tools.ipynb` (and 22 more)
+- **MODERATE**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **MODIFICATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **MODIFY**: `capabilities/summarization/data/sample-lease1.txt`
+- **MOIC**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **MOJ**: `multimodal/best_practices_for_vision.ipynb`
+- **MONEY**: `capabilities/summarization/data/sample-lease1.txt`
+- **MONGO_URI**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **MONITORING**: `patterns/agents/basic_workflows.ipynb`
+- **MONTHLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **MOORMAN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **MORE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **MORSE_CODE_DICT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MORSE_CODE_DICT_INV**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MORTGAGEE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **MORTGAGES**: `capabilities/summarization/data/sample-lease5.txt`
+- **MOST**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **MOVEMENT**: `multimodal/best_practices_for_vision.ipynb`
+- **MPH**: `multimodal/how_to_transcribe_text.ipynb`
+- **MPXZEHR**: `multimodal/best_practices_for_vision.ipynb`
+- **MQF**: `capabilities/text_to_sql/guide.ipynb`
+- **MRR**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **MRYD**: `capabilities/text_to_sql/guide.ipynb`
+- **MSA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **MSFT**: `skills/sample_data/portfolio_holdings.json`
+- **MSP**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **MTPL**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **MUFON**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **MUJ**: `tool_use/vision_with_tools.ipynb`
+- **MULTIPLE**: `tool_use/memory_demo/sample_code/data_processor_v1.py`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **MUST**: `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/MongoDB/rag_using_mongodb.ipynb`, `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`, `skills/CLAUDE.md` (and 2 more)
+- **MXMM**: `capabilities/text_to_sql/guide.ipynb`
+- **MYG**: `capabilities/text_to_sql/guide.ipynb`
+- **MY_PROJECT_ID**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **MY_REGION**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **MZC**: `multimodal/best_practices_for_vision.ipynb`
+- **MaJeKw**: `multimodal/how_to_transcribe_text.ipynb`
+- **MadRfjazzAy**: `multimodal/best_practices_for_vision.ipynb`
+- **MahBa**: `multimodal/how_to_transcribe_text.ipynb`
+- **MailchimpDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **Make sure to select the venv kernel in VSCode: Cmd+Shift+P → "Python: Select Interpreter"**: `skills/CLAUDE.md`
+- **MakeFixedStrings**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MakeNumbers**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ManuallyDrop**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MapNoveltiesMetadata**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Marketing**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **MatplotlibDeprecationWarning**: `capabilities/summarization/guide.ipynb`
+- **MavenSettingsServerCredentials**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MbgjsEp**: `multimodal/best_practices_for_vision.ipynb`
+- **McCartney**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **McEntee**: `capabilities/summarization/data/sample-lease1.txt`
+- **McGf**: `multimodal/getting_started_with_vision.ipynb`
+- **McXku**: `multimodal/best_practices_for_vision.ipynb`
+- **McgirvakzqJk**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **MdQsRsm**: `capabilities/text_to_sql/guide.ipynb`
+- **MdWv**: `multimodal/best_practices_for_vision.ipynb`
+- **MeAy**: `multimodal/getting_started_with_vision.ipynb`
+- **MedTech**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **Medium-term Strategy (Q3-Q4 2024)**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **MediumThe**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **MeeuihdPfdd**: `capabilities/text_to_sql/guide.ipynb`
+- **MemoryGrow**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MemoryToolHandler**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`, `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **MergeScheduler**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **MessageMigrating**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **MessagesMessages**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Methodology**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **MethodologyIterating**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **MfPn**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **MfWi**: `capabilities/text_to_sql/guide.ipynb`
+- **MfeWfBh**: `multimodal/best_practices_for_vision.ipynb`
+- **MhMng**: `capabilities/text_to_sql/guide.ipynb`
+- **MiIw**: `capabilities/text_to_sql/guide.ipynb`
+- **MiRspi**: `multimodal/best_practices_for_vision.ipynb`
+- **Microphone Permissions**: `third_party/ElevenLabs/README.md`
+- **MinStack**: `patterns/agents/evaluator_optimizer.ipynb`
+- **MinimumTestCase**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Mitigation Strategies**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **MiyfOw**: `multimodal/best_practices_for_vision.ipynb`
+- **MjWrVqZbXlWe**: `capabilities/classification/guide.ipynb`
+- **MlKcqanv**: `multimodal/how_to_transcribe_text.ipynb`
+- **MlTctj**: `multimodal/how_to_transcribe_text.ipynb`
+- **MmOc**: `capabilities/text_to_sql/guide.ipynb`
+- **MnvPnmm**: `capabilities/text_to_sql/guide.ipynb`
+- **MockOperatorCoordinatorContext**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Model Types Supported**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **Modeling Standards**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **MongoClient**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **MongoCollection**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **Monte Carlo Output**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **More About ElevenLabs**: `third_party/ElevenLabs/README.md`
+- **More about Deepgram**: `third_party/Deepgram/README.md`
+- **Motivating Example**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **MrIjFz**: `capabilities/classification/guide.ipynb`
+- **MsPxk**: `capabilities/text_to_sql/guide.ipynb`
+- **MsWg**: `multimodal/best_practices_for_vision.ipynb`
+- **MsdxDgpg**: `multimodal/getting_started_with_vision.ipynb`
+- **MtKubxfs**: `multimodal/getting_started_with_vision.ipynb`
+- **MuSk**: `multimodal/best_practices_for_vision.ipynb`
+- **MultiEdit**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **MultiModal**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **Multimodal Capabilities**: `README.md`
+- **Must-Have Elements**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **MvQd**: `capabilities/text_to_sql/guide.ipynb`
+- **MwqYdvapJx**: `capabilities/text_to_sql/guide.ipynb`
+- **MzkBduv**: `multimodal/best_practices_for_vision.ipynb`
+- **NACFB**: `multimodal/getting_started_with_vision.ipynb`
+- **NAI**: `capabilities/summarization/data/sample-lease1.txt`
+- **NAND**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **NASA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **NASDAQ**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **NBA**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **NBC**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **NCAA**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **NCB**: `capabilities/text_to_sql/guide.ipynb`
+- **NCDJ**: `multimodal/best_practices_for_vision.ipynb`
+- **NDD**: `multimodal/best_practices_for_vision.ipynb`
+- **NDEBUG**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **NDN**: `multimodal/best_practices_for_vision.ipynb`
+- **NDQ**: `multimodal/getting_started_with_vision.ipynb`
+- **NDX**: `capabilities/text_to_sql/guide.ipynb`
+- **NDY**: `multimodal/how_to_transcribe_text.ipynb`
+- **NEEDS_IMPROVEMENT**: `patterns/agents/evaluator_optimizer.ipynb`
+- **NEGATES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **NEGATIVED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **NEGLIGENCE**: `capabilities/summarization/data/sample-lease5.txt`
+- **NEGLIGENT**: `capabilities/summarization/data/sample-lease6.txt`
+- **NEITHER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **NEM**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **NET**: `third_party/Deepgram/README.md`
+- **NEVER**: `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **NEW**: `tool_use/memory_cookbook.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **NEXT**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **NFL**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `misc/building_evals.ipynb`
+- **NGPJ**: `multimodal/best_practices_for_vision.ipynb`
+- **NGTNGP**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **NHD**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **NHE**: `capabilities/text_to_sql/guide.ipynb`
+- **NHL**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **NIA**: `capabilities/summarization/data/sample-lease6.txt`
+- **NID**: `multimodal/getting_started_with_vision.ipynb`
+- **NIPBMA**: `multimodal/how_to_transcribe_text.ipynb`
+- **NIYW**: `multimodal/getting_started_with_vision.ipynb`
+- **NIYWE**: `capabilities/text_to_sql/guide.ipynb`
+- **NJIE**: `capabilities/text_to_sql/guide.ipynb`
+- **NJO**: `multimodal/how_to_transcribe_text.ipynb`
+- **NJU**: `multimodal/getting_started_with_vision.ipynb`
+- **NJYJZR**: `multimodal/getting_started_with_vision.ipynb`
+- **NKC**: `capabilities/text_to_sql/guide.ipynb`
+- **NKI**: `multimodal/best_practices_for_vision.ipynb`
+- **NKND**: `multimodal/best_practices_for_vision.ipynb`
+- **NKQK**: `capabilities/text_to_sql/guide.ipynb`
+- **NKTO**: `tool_use/vision_with_tools.ipynb`
+- **NLL**: `multimodal/best_practices_for_vision.ipynb`
+- **NLP**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **NLTK**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **NLX**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **NMP**: `capabilities/text_to_sql/guide.ipynb`
+- **NMYN**: `multimodal/getting_started_with_vision.ipynb`
+- **NNF**: `multimodal/getting_started_with_vision.ipynb`
+- **NNP**: `multimodal/how_to_transcribe_text.ipynb`
+- **NOECAYLUAS**: `multimodal/getting_started_with_vision.ipynb`
+- **NON**: `capabilities/summarization/data/sample-lease7.txt`
+- **NONINFRINGEMENT**: `LICENSE`
+- **NOPAT**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **NOR**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **NORTH**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **NORTHEASTERLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **NORTHERLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **NORTHERN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **NOT**: `LICENSE`, `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `misc/how_to_make_sql_queries.ipynb` (and 14 more)
+- **NOTARY**: `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **NOTE**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json` (and 1 more)
+- **NOTE - Additional Deps**: `capabilities/summarization/evaluation/README.md`
+- **NOTEBOOK**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **NOTICE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **NOTICES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt` (and 2 more)
+- **NOTIFIED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **NOTWITHSTANDING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **NOT_FOUND**: `tool_evaluation/tool_evaluation.ipynb`
+- **NOVEMBER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **NOW**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 3 more)
+- **NPF**: `multimodal/how_to_transcribe_text.ipynb`
+- **NPS**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **NPV**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **NQJ**: `capabilities/text_to_sql/guide.ipynb`
+- **NQT**: `multimodal/best_practices_for_vision.ipynb`
+- **NRLEI**: `multimodal/getting_started_with_vision.ipynb`
+- **NSF**: `patterns/agents/orchestrator_workers.ipynb`
+- **NSLCB**: `multimodal/getting_started_with_vision.ipynb`
+- **NSQ**: `multimodal/getting_started_with_vision.ipynb`
+- **NUFORC**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **NULL**: `capabilities/text_to_sql/data/results.csv`
+- **NULLIFY**: `capabilities/summarization/data/sample-lease1.txt`
+- **NUY**: `multimodal/best_practices_for_vision.ipynb`
+- **NVDA**: `skills/sample_data/portfolio_holdings.json`
+- **NVF**: `tool_use/vision_with_tools.ipynb`
+- **NVIDIA**: `finetuning/datasets/json_mode_dataset.jsonl`, `skills/sample_data/portfolio_holdings.json`
+- **NVP**: `multimodal/how_to_transcribe_text.ipynb`
+- **NVR**: `multimodal/how_to_transcribe_text.ipynb`
+- **NWC**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **NWYF**: `capabilities/text_to_sql/guide.ipynb`
+- **NXT**: `multimodal/how_to_transcribe_text.ipynb`
+- **NYSE**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **NZSQD**: `capabilities/text_to_sql/guide.ipynb`
+- **NaErkDp**: `multimodal/getting_started_with_vision.ipynb`
+- **NameError**: `tool_use/calculator_tool.ipynb`
+- **NanoSphere**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/multiple_subleases.py`
+- **NautilusToBytesInputConverter**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **NbgSr**: `multimodal/best_practices_for_vision.ipynb`
+- **NctDq**: `multimodal/best_practices_for_vision.ipynb`
+- **NdJqoEmkws**: `multimodal/getting_started_with_vision.ipynb`
+- **NddoRv**: `multimodal/how_to_transcribe_text.ipynb`
+- **NeAsqyCzc**: `multimodal/best_practices_for_vision.ipynb`
+- **NeEe**: `capabilities/text_to_sql/guide.ipynb`
+- **NeRb**: `capabilities/text_to_sql/guide.ipynb`
+- **NegativePriority**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **NetBoost**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Never Use**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **NewWu**: `capabilities/text_to_sql/guide.ipynb`
+- **Next Steps**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **NfIu**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **NfNdvk**: `capabilities/text_to_sql/guide.ipynb`
+- **NfmGs**: `multimodal/best_practices_for_vision.ipynb`
+- **NfoTfg**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **NgYbg**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **NgcTr**: `tool_use/vision_with_tools.ipynb`
+- **NhcRp**: `multimodal/best_practices_for_vision.ipynb`
+- **NhrGd**: `multimodal/best_practices_for_vision.ipynb`
+- **NhrvTtQl**: `multimodal/best_practices_for_vision.ipynb`
+- **NizdAyzusNo**: `multimodal/best_practices_for_vision.ipynb`
+- **NjXv**: `multimodal/how_to_transcribe_text.ipynb`
+- **NkbBjrOag**: `multimodal/best_practices_for_vision.ipynb`
+- **NlcZu**: `capabilities/text_to_sql/guide.ipynb`
+- **NmieBpJxLf**: `multimodal/how_to_transcribe_text.ipynb`
+- **NmzeXevXqib**: `capabilities/classification/guide.ipynb`
+- **NoBu**: `multimodal/how_to_transcribe_text.ipynb`
+- **NojOgMiy**: `multimodal/best_practices_for_vision.ipynb`
+- **NotImplementedError**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **Notebook Best Practices**: `CONTRIBUTING.md`
+- **Notebook Structure & Content**: `claude_agent_sdk/README.md`
+- **NotebookValidator**: `scripts/validate_all_notebooks.py`, `.claude/skills/cookbook-audit/validate_notebook.py`
+- **Notes**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **NpQk**: `multimodal/how_to_transcribe_text.ipynb`
+- **NpfWugFhAr**: `multimodal/best_practices_for_vision.ipynb`
+- **NpmDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **NsJvt**: `multimodal/best_practices_for_vision.ipynb`
+- **NsSbm**: `capabilities/text_to_sql/guide.ipynb`
+- **NsbjKng**: `capabilities/text_to_sql/guide.ipynb`
+- **NsiJttj**: `tool_use/vision_with_tools.ipynb`
+- **NtPbxjp**: `multimodal/how_to_transcribe_text.ipynb`
+- **NuDiqcd**: `multimodal/best_practices_for_vision.ipynb`
+- **NuIcv**: `multimodal/best_practices_for_vision.ipynb`
+- **NuNgLtve**: `multimodal/how_to_transcribe_text.ipynb`
+- **NuWgFtflPm**: `multimodal/best_practices_for_vision.ipynb`
+- **NumberLinePlot**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **NvzoRz**: `capabilities/text_to_sql/guide.ipynb`
+- **NwysgBd**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **NxFg**: `multimodal/how_to_transcribe_text.ipynb`
+- **NxNpv**: `capabilities/text_to_sql/guide.ipynb`
+- **NxQbj**: `multimodal/getting_started_with_vision.ipynb`
+- **NxSo**: `tool_use/vision_with_tools.ipynb`
+- **OAD**: `capabilities/text_to_sql/guide.ipynb`
+- **OAE**: `capabilities/text_to_sql/guide.ipynb`
+- **OAH**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **OAHQ**: `capabilities/classification/guide.ipynb`
+- **OALJS**: `multimodal/best_practices_for_vision.ipynb`
+- **OAT**: `multimodal/getting_started_with_vision.ipynb`
+- **OBD**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **OBE**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **OBISPO**: `capabilities/summarization/data/sample-lease5.txt`
+- **OBLIGATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **OBLIGATIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **OBS**: `tool_use/vision_with_tools.ipynb`
+- **OBTAINING**: `capabilities/summarization/data/sample-lease1.txt`
+- **OCD**: `finetuning/datasets/json_mode_dataset.jsonl`, `multimodal/best_practices_for_vision.ipynb`
+- **OCDD**: `capabilities/classification/guide.ipynb`
+- **OCF**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **OCJ**: `capabilities/classification/guide.ipynb`
+- **OEB**: `multimodal/how_to_transcribe_text.ipynb`
+- **OEH**: `multimodal/using_sub_agents.ipynb`, `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **OEP**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `multimodal/best_practices_for_vision.ipynb`
+- **OEW**: `capabilities/text_to_sql/guide.ipynb`
+- **OFAC**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/multiple_subleases.py`
+- **OFC**: `tool_use/vision_with_tools.ipynb`
+- **OFFER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **OFFICE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **OFFICER**: `multimodal/best_practices_for_vision.ipynb`
+- **OFFICIAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **OGH**: `capabilities/text_to_sql/guide.ipynb`
+- **OGHH**: `multimodal/best_practices_for_vision.ipynb`
+- **OGHV**: `capabilities/text_to_sql/guide.ipynb`
+- **OHLVMQ**: `multimodal/best_practices_for_vision.ipynb`
+- **OHP**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **OIDC**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **OIG**: `capabilities/text_to_sql/guide.ipynb`
+- **OIX**: `tool_use/vision_with_tools.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **OJC**: `capabilities/text_to_sql/guide.ipynb`
+- **OJO**: `multimodal/best_practices_for_vision.ipynb`
+- **OKLL**: `capabilities/text_to_sql/guide.ipynb`
+- **OKM**: `multimodal/how_to_transcribe_text.ipynb`
+- **OKQO**: `capabilities/text_to_sql/guide.ipynb`
+- **OLB**: `multimodal/how_to_transcribe_text.ipynb`
+- **OLJ**: `multimodal/how_to_transcribe_text.ipynb`
+- **OLX**: `multimodal/how_to_transcribe_text.ipynb`
+- **OLYMPIA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **OMA**: `multimodal/how_to_transcribe_text.ipynb`
+- **OMISSION**: `capabilities/summarization/data/sample-lease6.txt`
+- **OMITTED**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`
+- **OML**: `multimodal/how_to_transcribe_text.ipynb`
+- **OMM**: `tool_use/vision_with_tools.ipynb`, `capabilities/classification/guide.ipynb`
+- **OMO**: `multimodal/best_practices_for_vision.ipynb`
+- **OMT**: `capabilities/classification/guide.ipynb`
+- **OMY**: `multimodal/getting_started_with_vision.ipynb`
+- **ONE**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt` (and 1 more)
+- **ONK**: `multimodal/best_practices_for_vision.ipynb`
+- **ONLY**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `patterns/agents/prompts/citations_agent.md`, `claude_agent_sdk/02_The_observability_agent.ipynb` (and 4 more)
+- **ONOSWY**: `multimodal/best_practices_for_vision.ipynb`
+- **ONT**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **OOBO**: `multimodal/how_to_transcribe_text.ipynb`
+- **OODA**: `patterns/agents/prompts/research_subagent.md`
+- **OOP**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **OOPO**: `capabilities/text_to_sql/guide.ipynb`
+- **OOPP**: `capabilities/text_to_sql/guide.ipynb`
+- **OOPW**: `capabilities/text_to_sql/guide.ipynb`
+- **OOR**: `multimodal/getting_started_with_vision.ipynb`
+- **OOVPG**: `capabilities/text_to_sql/guide.ipynb`
+- **OPERATING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **OPPORTUNITY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **OPTD**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **OPTIONS**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **OPUG**: `multimodal/how_to_transcribe_text.ipynb`
+- **OQA**: `multimodal/how_to_transcribe_text.ipynb`
+- **OQBLGH**: `capabilities/text_to_sql/guide.ipynb`
+- **OQF**: `multimodal/best_practices_for_vision.ipynb`
+- **OQO**: `capabilities/text_to_sql/guide.ipynb`
+- **ORCHESTRATOR**: `patterns/agents/orchestrator_workers.ipynb`
+- **ORCHESTRATOR_PROMPT**: `patterns/agents/orchestrator_workers.ipynb`
+- **ORDER**: `tool_use/memory_demo/sample_code/sql_query_builder.py`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`, `capabilities/summarization/data/sample-lease5.txt`
+- **ORGANIZATION**: `tool_use/extracting_structured_json.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **OSN**: `multimodal/how_to_transcribe_text.ipynb`
+- **OTB**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OTHER**: `LICENSE`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt` (and 1 more)
+- **OTHERWISE**: `LICENSE`
+- **OTJI**: `multimodal/how_to_transcribe_text.ipynb`
+- **OTVX**: `multimodal/best_practices_for_vision.ipynb`
+- **OTZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **OUT**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **OUTPUT**: `third_party/Deepgram/prerecorded_audio.ipynb`, `.claude/skills/cookbook-audit/validate_notebook.py`
+- **OUTPUT_DIR**: `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **OUTPUT_PATH**: `skills/.env.example`
+- **OUY**: `capabilities/text_to_sql/guide.ipynb`
+- **OVER**: `capabilities/text_to_sql/data/results.csv`
+- **OVWIREAH**: `capabilities/text_to_sql/guide.ipynb`
+- **OWASP**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OWN**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **OWNER**: `.github/workflows/notebook-quality.yml`
+- **OYCTY**: `multimodal/getting_started_with_vision.ipynb`
+- **OabbyhatCiff**: `capabilities/summarization/guide.ipynb`
+- **ObjectId**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **Observability Agent Architecture**: `claude_agent_sdk/observability_agent/architecture_diagram.md`
+- **ObserversTuple**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OcGmi**: `multimodal/getting_started_with_vision.ipynb`
+- **OcYd**: `capabilities/text_to_sql/guide.ipynb`
+- **OcrGe**: `multimodal/best_practices_for_vision.ipynb`
+- **OfHakeEaCb**: `tool_use/vision_with_tools.ipynb`
+- **OhoiCj**: `capabilities/text_to_sql/guide.ipynb`
+- **OlPf**: `capabilities/text_to_sql/guide.ipynb`
+- **OmOoeft**: `capabilities/text_to_sql/guide.ipynb`
+- **OmOwHo**: `capabilities/classification/guide.ipynb`
+- **OmYu**: `multimodal/best_practices_for_vision.ipynb`
+- **OmZh**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **OmtGo**: `multimodal/getting_started_with_vision.ipynb`
+- **OnDiskCorpus**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OnIh**: `multimodal/getting_started_with_vision.ipynb`
+- **OnPf**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **OnTs**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **One-Time Costs**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **OnlyOnceErrorHandler**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OnvJfnex**: `multimodal/how_to_transcribe_text.ipynb`
+- **OoPc**: `capabilities/text_to_sql/guide.ipynb`
+- **OoYhjQqHqNj**: `capabilities/text_to_sql/guide.ipynb`
+- **OomObserver**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OpUeuuNa**: `multimodal/best_practices_for_vision.ipynb`
+- **OpVq**: `tool_use/vision_with_tools.ipynb`
+- **OpXj**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **OpenGl**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OpenStreetMap**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **Operational Risks**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **OpfWnjx**: `multimodal/best_practices_for_vision.ipynb`
+- **Option A: Staggered Hiring**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **Option B: Contract vs Full-Time**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **Option C: Mixed Seniority**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **Optional**: `skills/file_utils.py`, `skills/skill_utils.py`
+- **Optional Sections**: `.claude/skills/cookbook-audit/SKILL.md`
+- **OpusClaude**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **OpusComing**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **OqOg**: `multimodal/how_to_transcribe_text.ipynb`
+- **Or use VSCode with Jupyter extension**: `skills/CLAUDE.md`
+- **OrVl**: `capabilities/text_to_sql/guide.ipynb`
+- **OrYcaapLg**: `multimodal/how_to_transcribe_text.ipynb`
+- **OrmMh**: `capabilities/text_to_sql/guide.ipynb`
+- **OsBwHo**: `capabilities/text_to_sql/guide.ipynb`
+- **OuBim**: `multimodal/best_practices_for_vision.ipynb`
+- **Output Format**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **Output Formats**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **Output Guidelines**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **Output Handling**: `.claude/skills/cookbook-audit/SKILL.md`
+- **OutputStream**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OverflowError**: `tool_use/calculator_tool.ipynb`
+- **Overriding the Python binary**: `capabilities/text_to_sql/evaluation/README.md`, `capabilities/summarization/evaluation/README.md`
+- **OviHf**: `multimodal/best_practices_for_vision.ipynb`
+- **OwgPffifbLmsrFne**: `capabilities/text_to_sql/guide.ipynb`
+- **OwnedMutPtr**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **OxPp**: `multimodal/best_practices_for_vision.ipynb`
+- **OxQuVy**: `capabilities/text_to_sql/guide.ipynb`
+- **OxtKjyDdmHj**: `capabilities/text_to_sql/guide.ipynb`
+- **OzDz**: `capabilities/text_to_sql/guide.ipynb`
+- **OzJo**: `multimodal/best_practices_for_vision.ipynb`
+- **OzfNupc**: `multimodal/best_practices_for_vision.ipynb`
+- **PAB**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PAGE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **PAID**: `capabilities/summarization/data/sample-lease7.txt`
+- **PAR**: `tool_use/vision_with_tools.ipynb`
+- **PARAGRAPHS**: `capabilities/summarization/data/sample-lease1.txt`
+- **PARCEL**: `capabilities/summarization/data/sample-lease3.txt`
+- **PARKING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **PARTICIPATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PARTICULAR**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **PARTIES**: `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **PARTITION**: `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **PARTY**: `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **PASS**: `patterns/agents/evaluator_optimizer.ipynb`, `capabilities/classification/guide.ipynb`, `capabilities/classification/data/results.csv`, `capabilities/text_to_sql/data/results.csv`, `capabilities/summarization/guide.ipynb` (and 1 more)
+- **PASSED**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **PATH**: `scripts/validate_all_notebooks.py`, `third_party/ElevenLabs/README.md`, `capabilities/text_to_sql/evaluation/README.md`, `capabilities/summarization/evaluation/README.md`
+- **PATIENT_RECORDS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PATIENT_SYMPTOMS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PAYMENTS**: `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt`
+- **PBHP**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PCM**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `third_party/ElevenLabs/README.md`
+- **PDF**: `multimodal/reading_charts_graphs_powerpoints.ipynb`, `multimodal/using_sub_agents.ipynb`, `misc/using_citations.ipynb`, `misc/pdf_upload_summarization.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb` (and 17 more)
+- **PDF Documents**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **PDH**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `multimodal/best_practices_for_vision.ipynb`
+- **PEG**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **PEP**: `.gitignore`
+- **PER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PERFORMANCE**: `misc/speculative_prompt_caching.ipynb`
+- **PERFORMED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PERMITTED**: `capabilities/summarization/data/multiple_subleases.py`
+- **PERSON**: `tool_use/extracting_structured_json.ipynb`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **PERSONAL**: `capabilities/summarization/data/sample-lease5.txt`
+- **PERSONALLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **PERSONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PFC**: `capabilities/classification/guide.ipynb`
+- **PFL**: `capabilities/text_to_sql/guide.ipynb`
+- **PGX**: `multimodal/best_practices_for_vision.ipynb`
+- **PHARMACEUTICALS**: `capabilities/summarization/data/sample-lease2.txt`
+- **PHASE_STATUS**: `skills/.claude/hooks/session-start.sh`
+- **PHH**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PHHH**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PHI**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PHILLIPS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **PHN**: `capabilities/text_to_sql/guide.ipynb`
+- **PHONY**: `Makefile`
+- **PHP**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PHY**: `multimodal/how_to_transcribe_text.ipynb`
+- **PHYSICAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **PII**: `tool_use/memory_cookbook.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PIL**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `multimodal/using_sub_agents.ipynb`
+- **PINECONE_API_KEY**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **PIPELINE**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **PIW**: `capabilities/text_to_sql/guide.ipynb`
+- **PJF**: `capabilities/text_to_sql/guide.ipynb`
+- **PJN**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PJP**: `multimodal/getting_started_with_vision.ipynb`, `multimodal/best_practices_for_vision.ipynb`
+- **PKP**: `multimodal/getting_started_with_vision.ipynb`
+- **PKX**: `multimodal/how_to_transcribe_text.ipynb`
+- **PLAN**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **PLAT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **PLATS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **PLAZA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **PLB**: `multimodal/best_practices_for_vision.ipynb`
+- **PLLNG**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PMD**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PMJL**: `multimodal/how_to_transcribe_text.ipynb`
+- **PMM**: `capabilities/text_to_sql/guide.ipynb`
+- **PMS**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PMY**: `multimodal/best_practices_for_vision.ipynb`
+- **PMZ**: `multimodal/best_practices_for_vision.ipynb`
+- **PNE**: `multimodal/best_practices_for_vision.ipynb`
+- **PNG**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `multimodal/using_sub_agents.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json` (and 3 more)
+- **PNN**: `multimodal/best_practices_for_vision.ipynb`
+- **PNP**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PNZC**: `multimodal/how_to_transcribe_text.ipynb`
+- **POINT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **POLICY**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/summarization/data/sample-lease3.txt`
+- **POO**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PORTION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **PORTIONS**: `capabilities/summarization/data/sample-lease3.txt`
+- **POSSESSION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **POST**: `third_party/VoyageAI/how_to_create_embeddings.md`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json` (and 2 more)
+- **PPD**: `capabilities/text_to_sql/guide.ipynb`
+- **PPE**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **PPO**: `capabilities/classification/data/results.csv`, `capabilities/classification/data/test.tsv`, `capabilities/classification/data/train.tsv`, `capabilities/classification/evaluation/dataset.csv`
+- **PPP**: `capabilities/text_to_sql/guide.ipynb`
+- **PPPH**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PPPL**: `multimodal/best_practices_for_vision.ipynb`
+- **PPPP**: `capabilities/summarization/guide.ipynb`
+- **PPPT**: `multimodal/best_practices_for_vision.ipynb`
+- **PQM**: `capabilities/text_to_sql/guide.ipynb`
+- **PRACTICAL**: `patterns/agents/orchestrator_workers.ipynb`
+- **PRACTICES**: `capabilities/summarization/data/sample-lease6.txt`
+- **PRAGMA**: `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **PREDICTION_TOLERANCE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PREFERENCES**: `misc/metaprompt.ipynb`
+- **PREJUDGMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PREMISES**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt` (and 4 more)
+- **PRESENT**: `capabilities/summarization/data/sample-lease5.txt`
+- **PRESIDENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **PRE_BUFFER_SIZE**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **PRIMARY**: `misc/how_to_make_sql_queries.ipynb`
+- **PRIME**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **PRIOR**: `capabilities/summarization/data/sample-lease1.txt`
+- **PRIORITIES**: `patterns/agents/basic_workflows.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PRIORITY**: `patterns/agents/basic_workflows.ipynb`
+- **PROCEED**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **PROCEEDING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **PROCEEDINGS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PROCEEDS**: `capabilities/summarization/data/sample-lease5.txt`
+- **PROCESS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PROCUREMENT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PROFESSIONAL**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **PROGRAM_DETAILS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PROJECTION**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **PROLONGATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **PROMISE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **PROMPTFOO_PYTHON**: `capabilities/text_to_sql/evaluation/README.md`, `capabilities/summarization/evaluation/README.md`
+- **PROMPT_TEMPLATE**: `misc/generate_test_cases.ipynb`
+- **PROPERTY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **PRORATED**: `capabilities/summarization/data/sample-lease7.txt`
+- **PROTECTED_FILES**: `skills/.claude/hooks/pre-write.sh`
+- **PROTECTION**: `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **PROTECTIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **PROTOCOL**: `tool_use/memory_demo/code_review_demo.py`
+- **PROVIDE**: `capabilities/summarization/data/sample-lease1.txt`
+- **PROVIDED**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PROVISION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PROVISIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **PR_NUMBER**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/notebook-quality.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml` (and 3 more)
+- **PSC**: `multimodal/best_practices_for_vision.ipynb`
+- **PSI**: `patterns/agents/orchestrator_workers.ipynb`
+- **PTSD**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **PTX**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PTY_READ_WRITE_TOKEN**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PUBLIC**: `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **PURGE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PURPOSE**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **PURPOSES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **PURSUANT**: `capabilities/summarization/data/sample-lease1.txt`
+- **PURSUE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **PUY**: `multimodal/best_practices_for_vision.ipynb`
+- **PVA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **PVC**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **PWL**: `multimodal/how_to_transcribe_text.ipynb`
+- **PWO**: `multimodal/how_to_transcribe_text.ipynb`
+- **PXQ**: `multimodal/best_practices_for_vision.ipynb`
+- **PXXX**: `capabilities/classification/guide.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **PZS**: `capabilities/text_to_sql/guide.ipynb`
+- **ParamValidator**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ParseError**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PartialEq**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PartialMatch**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Path**: `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`, `tool_use/memory_demo/code_review_demo.py`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `scripts/validate_all_notebooks.py` (and 4 more)
+- **PatternLayoutTest**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PayPal**: `finetuning/datasets/json_mode_dataset.jsonl`, `misc/generate_test_cases.ipynb`
+- **PbWkSzo**: `multimodal/best_practices_for_vision.ipynb`
+- **PbZx**: `multimodal/best_practices_for_vision.ipynb`
+- **PcTu**: `multimodal/how_to_transcribe_text.ipynb`
+- **PcpsAvq**: `capabilities/classification/guide.ipynb`
+- **PdNsukm**: `multimodal/best_practices_for_vision.ipynb`
+- **PdfReader**: `capabilities/summarization/guide.ipynb`
+- **PeFzyFx**: `multimodal/getting_started_with_vision.ipynb`
+- **PeHfUj**: `multimodal/how_to_transcribe_text.ipynb`
+- **PemuMqe**: `multimodal/how_to_transcribe_text.ipynb`
+- **PepperGenerator**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PepperGeneratorTest**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Performance Tips**: `skills/README.md`
+- **PerformanceSentiment**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PermissionsThe**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PetWorld**: `misc/using_citations.ipynb`, `misc/data/help_center_articles/4.txt`, `misc/data/help_center_articles/3.txt`, `misc/data/help_center_articles/6.txt`, `misc/data/help_center_articles/9.txt` (and 6 more)
+- **PfSu**: `multimodal/best_practices_for_vision.ipynb`
+- **PfnnlyWp**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PhRz**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PhxAe**: `multimodal/best_practices_for_vision.ipynb`
+- **PihUr**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PlNgDciejUb**: `capabilities/classification/guide.ipynb`
+- **Planned Hiring (10 Engineers)**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **PlayStation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **PmkUuUqMn**: `multimodal/how_to_transcribe_text.ipynb`
+- **PnBfrXdDs**: `multimodal/best_practices_for_vision.ipynb`
+- **PnDkzeqz**: `capabilities/text_to_sql/guide.ipynb`
+- **PnKd**: `multimodal/how_to_transcribe_text.ipynb`
+- **PnuBz**: `capabilities/text_to_sql/guide.ipynb`
+- **PnzZb**: `capabilities/text_to_sql/guide.ipynb`
+- **PollMode**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PolymorphicChecker**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PortAudio**: `third_party/ElevenLabs/README.md`
+- **PositivePriority**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PossiblyCurrentContext**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PostToolUse**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/.claude/settings.local.json`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **PotAgtviFp**: `multimodal/how_to_transcribe_text.ipynb`
+- **PowerPoint**: `skills/CLAUDE.md`, `skills/README.md`, `skills/custom_skills/applying-brand-guidelines/SKILL.md`, `skills/custom_skills/applying-brand-guidelines/apply_brand.py`, `skills/notebooks/01_skills_introduction.ipynb` (and 2 more)
+- **PowerPoint Presentations**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **PpUu**: `multimodal/how_to_transcribe_text.ipynb`
+- **PpZwsb**: `capabilities/text_to_sql/guide.ipynb`
+- **PpjzNp**: `tool_use/vision_with_tools.ipynb`
+- **PqGkxg**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PqlWrpq**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **PrXr**: `multimodal/getting_started_with_vision.ipynb`
+- **Pre-commit Hooks**: `CONTRIBUTING.md`
+- **Pre-requisities **: `capabilities/classification/evaluation/README.md`, `capabilities/text_to_sql/evaluation/README.md`, `capabilities/retrieval_augmented_generation/evaluation/README.md`, `capabilities/summarization/evaluation/README.md`
+- **PreToolUse**: `skills/.claude/settings.json`, `skills/.claude/hooks/pre-bash.sh`, `skills/.claude/hooks/pre-write.sh`
+- **PrerecordedOptions**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **Prerequisites**: `README.md`, `CONTRIBUTING.md`, `.claude/skills/cookbook-audit/style_guide.md`, `skills/README.md`
+- **Pricing**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **PricingSentiment**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PrintMedia**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **PrivateKeyDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **ProcessRequest**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Productivity Analysis**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **ProgressStyleModel**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **ProgressView**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **Prohibited Elements**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **Project Ideas**: `third_party/ElevenLabs/README.md`
+- **Project Overview**: `skills/CLAUDE.md`
+- **Project Structure**: `skills/README.md`
+- **Project-Specific Notes**: `skills/CLAUDE.md`
+- **ProjectedIterator**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PromptClear**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PromptDetailed**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PromptSpecific**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PromptTemplate**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **PromptUserAnalyze**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PromptUserPlease**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PromptUserWrite**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PrrryZt**: `capabilities/text_to_sql/guide.ipynb`
+- **PspQn**: `tool_use/vision_with_tools.ipynb`
+- **PsslJn**: `multimodal/how_to_transcribe_text.ipynb`
+- **PtUyb**: `multimodal/getting_started_with_vision.ipynb`
+- **PtztukTef**: `tool_use/vision_with_tools.ipynb`
+- **PuWfx**: `multimodal/best_practices_for_vision.ipynb`
+- **PublicKey**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **PublickeyVerify**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Pull Request**: `.github/pull_request_template.md`
+- **Pull Request Guidelines**: `CONTRIBUTING.md`
+- **PurchaseMax**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PurchaseWait**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **PvRketQl**: `multimodal/getting_started_with_vision.ipynb`
+- **PvzSp**: `tool_use/vision_with_tools.ipynb`
+- **PxHhitZye**: `tool_use/vision_with_tools.ipynb`
+- **PxWo**: `multimodal/best_practices_for_vision.ipynb`
+- **PxeSkvLjxmRp**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **PyBuilder**: `.gitignore`
+- **PyCharm**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **PyInstaller**: `.gitignore`
+- **PyMongo**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **PyPy**: `uv.lock`
+- **PyYz**: `multimodal/best_practices_for_vision.ipynb`
+- **PynJw**: `multimodal/how_to_transcribe_text.ipynb`
+- **PypiTokenDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **PyrHon**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **PythonProvider**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **PythonShell**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **PzWx**: `multimodal/how_to_transcribe_text.ipynb`
+- **PznmDplIpqmhYcc**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **Q2 2024 Financial Forecast Report**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **Q2 2024 Projections**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **QBDL**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **QCG**: `multimodal/how_to_transcribe_text.ipynb`
+- **QDA**: `multimodal/how_to_transcribe_text.ipynb`
+- **QDDA**: `capabilities/text_to_sql/guide.ipynb`
+- **QEU**: `multimodal/how_to_transcribe_text.ipynb`
+- **QFSO**: `capabilities/text_to_sql/guide.ipynb`
+- **QFZ**: `capabilities/text_to_sql/guide.ipynb`
+- **QHD**: `multimodal/how_to_transcribe_text.ipynb`
+- **QJR**: `multimodal/best_practices_for_vision.ipynb`
+- **QKCX**: `capabilities/text_to_sql/guide.ipynb`
+- **QKFY**: `multimodal/how_to_transcribe_text.ipynb`
+- **QKT**: `multimodal/how_to_transcribe_text.ipynb`
+- **QLD**: `multimodal/how_to_transcribe_text.ipynb`
+- **QLUCOA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **QOC**: `capabilities/text_to_sql/guide.ipynb`
+- **QOQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **QPP**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **QPPXUU**: `capabilities/text_to_sql/guide.ipynb`
+- **QPU**: `multimodal/best_practices_for_vision.ipynb`
+- **QQD**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **QSTZLOKP**: `misc/metaprompt.ipynb`
+- **QSZTN**: `capabilities/text_to_sql/guide.ipynb`
+- **QTC**: `capabilities/text_to_sql/guide.ipynb`
+- **QTQ**: `capabilities/text_to_sql/guide.ipynb`
+- **QTRM**: `multimodal/how_to_transcribe_text.ipynb`
+- **QUALITY**: `capabilities/summarization/data/sample-lease5.txt`
+- **QUESTION**: `multimodal/using_sub_agents.ipynb`, `misc/using_citations.ipynb`, `misc/generate_test_cases.ipynb`, `misc/metaprompt.ipynb`
+- **QUIET**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **QUUUDFN**: `multimodal/getting_started_with_vision.ipynb`
+- **QVT**: `capabilities/text_to_sql/guide.ipynb`
+- **QYYTN**: `multimodal/best_practices_for_vision.ipynb`
+- **QZP**: `multimodal/best_practices_for_vision.ipynb`
+- **QaYm**: `multimodal/best_practices_for_vision.ipynb`
+- **QbOj**: `multimodal/how_to_transcribe_text.ipynb`
+- **QcDqcav**: `capabilities/text_to_sql/guide.ipynb`
+- **QcsCcv**: `capabilities/text_to_sql/guide.ipynb`
+- **QdNwfNdhvzb**: `multimodal/best_practices_for_vision.ipynb`
+- **QfFfv**: `capabilities/text_to_sql/guide.ipynb`
+- **QfYct**: `capabilities/classification/guide.ipynb`
+- **QgKz**: `capabilities/text_to_sql/guide.ipynb`
+- **QgwTp**: `capabilities/text_to_sql/guide.ipynb`
+- **QhcUmx**: `tool_use/vision_with_tools.ipynb`
+- **QibdMn**: `multimodal/how_to_transcribe_text.ipynb`
+- **QjDvRy**: `multimodal/best_practices_for_vision.ipynb`
+- **QjvQzWj**: `multimodal/how_to_transcribe_text.ipynb`
+- **QliGf**: `multimodal/best_practices_for_vision.ipynb`
+- **QmJiIy**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **QmPluWua**: `multimodal/how_to_transcribe_text.ipynb`
+- **QnYj**: `multimodal/getting_started_with_vision.ipynb`
+- **QniAtRq**: `multimodal/best_practices_for_vision.ipynb`
+- **QnmZmm**: `multimodal/how_to_transcribe_text.ipynb`
+- **QrSk**: `multimodal/best_practices_for_vision.ipynb`
+- **QsCa**: `capabilities/text_to_sql/guide.ipynb`
+- **QsNx**: `multimodal/best_practices_for_vision.ipynb`
+- **QtCl**: `multimodal/best_practices_for_vision.ipynb`
+- **QtXp**: `multimodal/best_practices_for_vision.ipynb`
+- **QtoUd**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **Quality Checks**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **Quality Standards**: `CONTRIBUTING.md`, `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **QueryBuilder**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **QueryEngine**: `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/README.md`
+- **QueryEngineTool**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **QueryEngines**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **Quick Reference Card**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Quick Reference Checklist**: `.claude/skills/cookbook-audit/SKILL.md`
+- **Quick Start**: `CONTRIBUTING.md`, `skills/README.md`
+- **Quick Start Commands**: `skills/CLAUDE.md`
+- **QuickstartLearn**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **QuotedString**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **QusspUpMf**: `multimodal/best_practices_for_vision.ipynb`
+- **QvXmLeAy**: `multimodal/how_to_transcribe_text.ipynb`
+- **QwPt**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **QxYclGjm**: `multimodal/best_practices_for_vision.ipynb`
+- **QxbfSn**: `capabilities/text_to_sql/guide.ipynb`
+- **QzaEcuTksMc**: `capabilities/text_to_sql/guide.ipynb`
+- **QzpsHwg**: `multimodal/how_to_transcribe_text.ipynb`
+- **QzwWys**: `capabilities/text_to_sql/guide.ipynb`
+- **RACE**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/api_client_v1.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **RAG**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/VoyageAI/how_to_create_embeddings.md`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb` (and 29 more)
+- **RAM**: `patterns/agents/basic_workflows.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **RAMIFICATIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **RANGE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **RANJ**: `multimodal/how_to_transcribe_text.ipynb`
+- **RANKING**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **RAPID**: `multimodal/best_practices_for_vision.ipynb`
+- **RARP**: `capabilities/text_to_sql/guide.ipynb`
+- **RAS**: `multimodal/best_practices_for_vision.ipynb`
+- **RATIONALE**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`
+- **RBAC**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RCMP**: `capabilities/classification/guide.ipynb`
+- **RCT**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `skills/notebooks/01_skills_introduction.ipynb`
+- **RCW**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **RDVX**: `multimodal/how_to_transcribe_text.ipynb`
+- **REACH**: `patterns/agents/orchestrator_workers.ipynb`
+- **READ**: `capabilities/summarization/data/sample-lease1.txt`
+- **README**: `CONTRIBUTING.md`, `.github/workflows/links.yml`, `.github/workflows/claude-link-review.yml`, `claude_agent_sdk/pyproject.toml`, `capabilities/classification/README.md` (and 9 more)
+- **REAL**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **REALTY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **REASON**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **REASONABLE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **RECEIPT**: `skills/notebooks/01_skills_introduction.ipynb`
+- **RECEIVES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **RECITALS**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease9.txt` (and 2 more)
+- **RECOMMENDATION**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`
+- **RECOMMENDATIONS**: `patterns/agents/basic_workflows.ipynb`
+- **RECOMMENDED**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **RECORDED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **RECORDING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **RECOVER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **RECOVERY**: `capabilities/summarization/data/sample-lease5.txt`
+- **REDACTED**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **REFERENCE**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **REGARDING**: `capabilities/summarization/data/sample-lease1.txt`
+- **REGULATIONS**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **REJECT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RELATE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **RELATED**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **RELEASE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **RELIED**: `capabilities/summarization/data/sample-lease5.txt`
+- **RELOCATION**: `capabilities/summarization/data/sample-lease1.txt`
+- **REM**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **REMAIN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **REMAINING_BYTES_THRESHOLD**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **REMEDIES**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **REMOVAL**: `capabilities/summarization/data/sample-lease7.txt`
+- **RENEWAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **RENT**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease3.txt` (and 1 more)
+- **REPAIR**: `capabilities/summarization/data/sample-lease5.txt`
+- **REPAIRS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`
+- **REPORT**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `skills/custom_skills/applying-brand-guidelines/validate_brand.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **REPORTING**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **REPORT_HEADER**: `tool_evaluation/tool_evaluation.ipynb`
+- **REPRESENTATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **REPRESENTATIONS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **REPRESENTED**: `capabilities/summarization/data/sample-lease1.txt`
+- **REQUEST**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **REQUESTED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **REQUIRED**: `skills/CLAUDE.md`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **REQUIREMENTS**: `capabilities/summarization/data/sample-lease3.txt`
+- **RER**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **RESEARCH**: `patterns/agents/prompts/research_lead_agent.md`
+- **RESEARCH_PAPER**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RESERVED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **RESPECT**: `capabilities/summarization/data/sample-lease5.txt`
+- **RESPECTIVE**: `capabilities/summarization/data/multiple_subleases.py`
+- **RESPECTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **RESPONSE**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **RESTORED**: `capabilities/summarization/data/sample-lease1.txt`
+- **REST_OF_INSTRUCTIONS**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RESULT**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **RESULTING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **RESULTS**: `patterns/agents/orchestrator_workers.ipynb`
+- **RESULT_ACCURACY**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **RESULT_COST**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **RESULT_RESPONSE_TIME**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **RESULT_SPEED**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **RFB**: `multimodal/getting_started_with_vision.ipynb`
+- **RFC**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RFFZJ**: `multimodal/best_practices_for_vision.ipynb`
+- **RFO**: `capabilities/summarization/data/sample-lease3.txt`
+- **RGAW**: `capabilities/text_to_sql/guide.ipynb`
+- **RGB**: `finetuning/datasets/json_mode_dataset.jsonl`, `multimodal/using_sub_agents.ipynb`, `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`, `skills/custom_skills/applying-brand-guidelines/validate_brand.py`, `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **RHH**: `tool_use/vision_with_tools.ipynb`
+- **RHTN**: `capabilities/text_to_sql/guide.ipynb`
+- **RIDERS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **RIF**: `multimodal/how_to_transcribe_text.ipynb`
+- **RIGHT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`
+- **RIGHTS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **RIGUP**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **RIH**: `multimodal/best_practices_for_vision.ipynb`
+- **RISD**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **RISK**: `patterns/agents/basic_workflows.ipynb`, `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **RISKS**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`
+- **RLAIF**: `misc/using_citations.ipynb`
+- **RLHF**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 2 more)
+- **RLPT**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **RMC**: `misc/building_moderation_filter.ipynb`
+- **RMS**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **RNA**: `finetuning/datasets/json_mode_dataset.jsonl`, `multimodal/how_to_transcribe_text.ipynb`
+- **RNPH**: `capabilities/text_to_sql/guide.ipynb`
+- **RNR**: `multimodal/how_to_transcribe_text.ipynb`
+- **ROA**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **ROC**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **ROE**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/custom_skills/analyzing-financial-statements/SKILL.md`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **ROFO**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **ROFR**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **ROI**: `patterns/agents/basic_workflows.ipynb`, `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/commands/strategic-brief.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/commands/budget-impact.md` (and 2 more)
+- **ROLE_NAME**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ROS**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ROTZG**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ROUGE**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/summarization/guide.ipynb`, `capabilities/summarization/evaluation/README.md`, `capabilities/summarization/evaluation/custom_evals/rouge_eval.py`
+- **ROUND**: `capabilities/text_to_sql/data/results.csv`
+- **ROW_NUMBER**: `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **RPM**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RQVA**: `capabilities/text_to_sql/guide.ipynb`
+- **RQXUM**: `multimodal/best_practices_for_vision.ipynb`
+- **RSDT**: `multimodal/best_practices_for_vision.ipynb`
+- **RSF**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **RSIR**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **RTC**: `multimodal/how_to_transcribe_text.ipynb`
+- **RUAZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **RULE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **RULES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **RUN**: `claude_agent_sdk/observability_agent/docker/Dockerfile`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **RUNNING**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **RVN**: `capabilities/text_to_sql/guide.ipynb`
+- **RVNF**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **RWY**: `multimodal/getting_started_with_vision.ipynb`
+- **RYZLK**: `capabilities/text_to_sql/guide.ipynb`
+- **RZPE**: `capabilities/text_to_sql/guide.ipynb`
+- **RZRNXF**: `multimodal/best_practices_for_vision.ipynb`
+- **RaCb**: `capabilities/text_to_sql/guide.ipynb`
+- **RaNe**: `capabilities/text_to_sql/guide.ipynb`
+- **RangeFrom**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RangeFull**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RateLimitError**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **RatioInterpreter**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **RawDescriptionHelpFormatter**: `scripts/validate_all_notebooks.py`
+- **RbHzSogbrigmTjo**: `capabilities/text_to_sql/guide.ipynb`
+- **RbfrTf**: `multimodal/how_to_transcribe_text.ipynb`
+- **RdQt**: `capabilities/text_to_sql/guide.ipynb`
+- **ReAct**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **ReActAgent**: `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/README.md`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **Recap of what we did in this guide**: `.claude/skills/cookbook-audit/style_guide.md`
+- **Recent Decisions**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **Recommendations**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **RecommendationsUnderstand**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Recommended Approach:**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **ReferenceExplore**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RegistryErrorException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RegistryException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RegistryUnauthorizedException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RenderLine**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RenderRect**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RenderableCursor**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Report Format**: `.claude/commands/link-review.md`
+- **Report Header**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **RequestCounts**: `misc/batch_processing.ipynb`
+- **RequestException**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `observability/usage_cost_api.ipynb`
+- **RequestSentiment**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Research Agent Architecture**: `claude_agent_sdk/research_agent/architecture_diagram.md`
+- **Resources**: `skills/CLAUDE.md`, `skills/README.md`
+- **ResponseMetadata**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **ResponseResult**: `tool_use/memory_cookbook.ipynb`
+- **Restart Jupyter kernel after installation if upgrading!**: `skills/CLAUDE.md`
+- **ResultMessage**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **Retrieval Augmented Generation with Claude**: `capabilities/retrieval_augmented_generation/README.md`
+- **Retrieval Augmented Generation with Contextual Embeddings**: `capabilities/contextual-embeddings/README.md`
+- **Retrieval Evaluations**: `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **Revenue Impact Potential**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **Revenue Metrics**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **RfLd**: `multimodal/how_to_transcribe_text.ipynb`
+- **RgcLk**: `multimodal/how_to_transcribe_text.ipynb`
+- **RichHandler**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RigUp**: `capabilities/summarization/data/sample-lease6.txt`
+- **Risk Assessment**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **Risk Factors**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **Risk Management**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **RkvjQyf**: `multimodal/best_practices_for_vision.ipynb`
+- **RmtIo**: `multimodal/how_to_transcribe_text.ipynb`
+- **RnumIij**: `multimodal/how_to_transcribe_text.ipynb`
+- **RobotWorx**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **RoleContentUserDraft**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RougeScorer**: `capabilities/summarization/evaluation/custom_evals/rouge_eval.py`
+- **RouterQuery**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **RouterQueryEngine**: `third_party/LlamaIndex/README.md`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **RoutingAdvantages**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RoutingScaling**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RoutingSecurity**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **RsQceh**: `multimodal/best_practices_for_vision.ipynb`
+- **Run pre-commit on all files**: `CONTRIBUTING.md`
+- **Run the eval**: `capabilities/classification/evaluation/README.md`, `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **Run the same validations that CI will run**: `CONTRIBUTING.md`
+- **RunWith**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Running Notebooks**: `skills/CLAUDE.md`
+- **RuntimeError**: `tool_use/memory_cookbook.ipynb`
+- **RustyDucky**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **RvrOo**: `capabilities/text_to_sql/guide.ipynb`
+- **RwEtSg**: `capabilities/classification/guide.ipynb`
+- **RxRjWa**: `multimodal/best_practices_for_vision.ipynb`
+- **RxWxs**: `multimodal/best_practices_for_vision.ipynb`
+- **RzNyt**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **S3Adapter**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **SAFETY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **SAID**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **SAK**: `multimodal/best_practices_for_vision.ipynb`
+- **SAME**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **SAML**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SAMPLE**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **SAMPLE_RATE**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **SAN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **SANDILAND**: `capabilities/summarization/data/sample-lease7.txt`
+- **SAT**: `multimodal/getting_started_with_vision.ipynb`
+- **SATISFACTION**: `capabilities/summarization/data/sample-lease3.txt`
+- **SATISFIED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **SBERT**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SCENARIO**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **SCJ**: `tool_use/vision_with_tools.ipynb`
+- **SCNT**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **SCSF**: `capabilities/text_to_sql/guide.ipynb`
+- **SCVWDID**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **SDH**: `capabilities/text_to_sql/guide.ipynb`
+- **SDK**: `tool_use/tool_choice.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `tool_use/extracting_structured_json.ipynb` (and 33 more)
+- **SDK_VERSION**: `skills/.claude/hooks/session-start.sh`
+- **SDS**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **SEAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **SEATTLE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SEC**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `patterns/agents/prompts/research_lead_agent.md`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json` (and 2 more)
+- **SECRETS**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **SECTION**: `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **SECURITIES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **SECURITY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt` (and 2 more)
+- **SEE**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **SEKFV**: `multimodal/how_to_transcribe_text.ipynb`
+- **SELECT**: `tool_use/memory_demo/sample_code/sql_query_builder.py`, `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **SELECTED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **SELECTION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **SEMI**: `patterns/agents/prompts/research_lead_agent.md`
+- **SENDING**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **SENT**: `tool_use/tool_choice.ipynb`
+- **SEPARATELY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **SEPTEMBER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **SEQ**: `capabilities/summarization/data/sample-lease6.txt`
+- **SERVICE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SERVICES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **SESSION**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **SET**: `capabilities/summarization/data/sample-lease1.txt`
+- **SEXAEHIH**: `capabilities/text_to_sql/guide.ipynb`
+- **SFFWVRZ**: `multimodal/best_practices_for_vision.ipynb`
+- **SFKO**: `multimodal/best_practices_for_vision.ipynb`
+- **SHALL**: `LICENSE`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **SHARED**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **SHIP**: `capabilities/summarization/data/sample-lease3.txt`
+- **SHORELANDS**: `capabilities/summarization/data/sample-lease3.txt`
+- **SHOULD**: `tool_use/tool_choice.ipynb`
+- **SIGFPE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SIGHUP**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SIGNALS**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SIGNALS_PTR**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SIGNING**: `capabilities/summarization/data/sample-lease1.txt`
+- **SIGNS**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **SIGTRAP**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SIGURG**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SIGXCPU**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SINGLE**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **SJX**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **SJYI**: `multimodal/how_to_transcribe_text.ipynb`
+- **SKILL**: `skills/README.md`, `skills/skill_utils.py`, `skills/custom_skills/applying-brand-guidelines/validate_brand.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **SKILLS**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **SKILLS_DIR**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **SKILLS_STORAGE_PATH**: `skills/.env.example`
+- **SKQA**: `capabilities/text_to_sql/guide.ipynb`
+- **SLA**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **SLDDZ**: `capabilities/text_to_sql/guide.ipynb`
+- **SLIM**: `multimodal/best_practices_for_vision.ipynb`
+- **SMB**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SMS**: `tool_use/tool_choice.ipynb`
+- **SMY**: `multimodal/how_to_transcribe_text.ipynb`
+- **SNDA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **SNL**: `multimodal/how_to_transcribe_text.ipynb`
+- **SNU**: `multimodal/best_practices_for_vision.ipynb`
+- **SOC**: `coding/prompting_for_frontend_aesthetics.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`
+- **SOFTWARE**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SOLARPUNK_THEME_PROMPT**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **SOLELY**: `capabilities/summarization/data/sample-lease5.txt`
+- **SOON**: `capabilities/summarization/data/sample-lease1.txt`
+- **SOP**: `multimodal/how_to_transcribe_text.ipynb`
+- **SOTA**: `claude_agent_sdk/README.md`
+- **SOUND**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SOUNDEX_DICT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SOUTH**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SOUTHEASTERLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SOUTHERLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SOUTHWESTERLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SPACE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **SPECIAL**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **SPECIFICALLY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **SPECIFICATIONS**: `patterns/agents/orchestrator_workers.ipynb`, `capabilities/summarization/data/sample-lease1.txt`
+- **SPF**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **SPREADSHEET_DATA**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SPRINT**: `capabilities/summarization/data/sample-lease9.txt`
+- **SQG**: `multimodal/how_to_transcribe_text.ipynb`
+- **SQL**: `README.md`, `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/sql_query_builder.py`, `misc/how_to_make_sql_queries.ipynb`, `capabilities/README.md` (and 11 more)
+- **SQLITE_SOURCES**: `misc/speculative_prompt_caching.ipynb`
+- **SQOCH**: `multimodal/best_practices_for_vision.ipynb`
+- **SQR**: `multimodal/how_to_transcribe_text.ipynb`
+- **SRE**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **SSE**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SSO**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **STAFF**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **STALLS**: `capabilities/summarization/data/sample-lease3.txt`
+- **STANDARD_CONTRACT**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **STAR**: `capabilities/summarization/data/sample-lease3.txt`
+- **START**: `patterns/agents/evaluator_optimizer.ipynb`
+- **STARTER**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **STATE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **STATEMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **STATUTORY**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **STEM**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **STEP**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **STEPS**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/executive.md`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **STOP**: `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`
+- **STRATEGIC**: `patterns/agents/basic_workflows.ipynb`, `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **STRATEGY**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **STRATEGY_DOC**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **STRFTIME**: `capabilities/text_to_sql/data/results.csv`
+- **STRONG**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **STRONGLY**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **STT**: `capabilities/classification/guide.ipynb`
+- **SUB**: `capabilities/summarization/data/sample-lease5.txt`
+- **SUBJECT**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **SUBLANDLORD**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/sample-lease2.txt`, `capabilities/summarization/data/sample-lease9.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **SUBLEASE**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt` (and 7 more)
+- **SUBLEASED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt`
+- **SUBLESSEE**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease6.txt` (and 2 more)
+- **SUBLESSOR**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 2 more)
+- **SUBLETTING**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease2.txt` (and 2 more)
+- **SUBORDINATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **SUBROGATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **SUBSEQUENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **SUBSTITUTE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SUBTENANT**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease2.txt` (and 2 more)
+- **SUCCESS**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **SUCCESSOR**: `capabilities/summarization/data/sample-lease5.txt`
+- **SUCCESSORS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **SUCH**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt` (and 1 more)
+- **SUGGESTIONS**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **SUIT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **SUITE**: `capabilities/summarization/data/sample-lease7.txt`
+- **SUITEOFFICE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **SUITES**: `capabilities/summarization/data/sample-lease7.txt`
+- **SUM**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **SUMAS**: `capabilities/summarization/data/sample-lease3.txt`
+- **SUMMARY**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/summarization/data/sample-lease1.txt` (and 1 more)
+- **SUN**: `.github/workflows/links.yml`
+- **SUNNYVALE**: `capabilities/summarization/data/sample-lease4.txt`
+- **SUPERIOR**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SUPPLEMENTAL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **SUPPLIERS**: `patterns/agents/basic_workflows.ipynb`
+- **SURPRISE**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **SURRENDER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **SVG**: `capabilities/text_to_sql/guide.ipynb`
+- **SVV**: `tool_use/vision_with_tools.ipynb`
+- **SWB**: `capabilities/text_to_sql/guide.ipynb`
+- **SWI**: `multimodal/best_practices_for_vision.ipynb`
+- **SWL**: `multimodal/how_to_transcribe_text.ipynb`
+- **SWOT**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`
+- **SWQQR**: `multimodal/getting_started_with_vision.ipynb`
+- **SXQY**: `capabilities/text_to_sql/guide.ipynb`
+- **SXXILB**: `capabilities/text_to_sql/guide.ipynb`
+- **SYE**: `multimodal/best_practices_for_vision.ipynb`
+- **SYSTEMS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`
+- **SZYN**: `capabilities/text_to_sql/guide.ipynb`
+- **SaCgh**: `multimodal/how_to_transcribe_text.ipynb`
+- **SageMaker**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/end_to_end_dataset.csv`
+- **SageMath**: `.gitignore`
+- **Sample Data**: `skills/README.md`
+- **SaveBody**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SaveNoteResponse**: `tool_use/tool_use_with_pydantic.ipynb`
+- **SavePrefix**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Scenario Analysis**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **Scenario Planning Output**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **ScoreThe**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Scripts**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`, `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **Scripts Included**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **SeNk**: `capabilities/text_to_sql/guide.ipynb`
+- **SearchResult**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **SearchTool**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **SecretkeyExport**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Security**: `CONTRIBUTING.md`
+- **SelectionScrolling**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SendGridDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **Sensitivity Analysis**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **Sensitivity Analysis Output**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **SensitivityAnalyzer**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **SentenceTransformer**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SerializeCallControlInstruction**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SerializeConstInstruction**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SerializeVariableInstruction**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Series B Fundraising Timeline**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **ServerlessSpec**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **SessionStart**: `skills/.claude/settings.json`, `skills/.claude/hooks/session-start.sh`
+- **SettingsFixture**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Setup**: `.claude/skills/cookbook-audit/style_guide.md`
+- **Setup Anti-Patterns**: `.claude/skills/cookbook-audit/SKILL.md`
+- **SfTz**: `multimodal/best_practices_for_vision.ipynb`
+- **SgayEgwj**: `multimodal/best_practices_for_vision.ipynb`
+- **ShFepu**: `multimodal/best_practices_for_vision.ipynb`
+- **SharedCache**: `tool_use/memory_demo/code_review_demo.py`, `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **SheetsEnter**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SheetsInstall**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ShellUser**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SiRkz**: `multimodal/best_practices_for_vision.ipynb`
+- **SimpleDirectoryReader**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb` (and 1 more)
+- **SimpleLayout**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SimpleModel**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **SizQmbFr**: `multimodal/best_practices_for_vision.ipynb`
+- **SjFy**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **SjJy**: `multimodal/best_practices_for_vision.ipynb`
+- **SkFzIx**: `multimodal/getting_started_with_vision.ipynb`
+- **Skills Cookbook - Claude Code Guide**: `skills/CLAUDE.md`
+- **SkipString**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SkippedGoalVerifier**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **SkyScrapers**: `capabilities/summarization/data/multiple_subleases.py`
+- **SlNpg**: `multimodal/getting_started_with_vision.ipynb`
+- **SlWfd**: `multimodal/getting_started_with_vision.ipynb`
+- **SlackDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **SlashCommand**: `.github/workflows/claude-notebook-review.yml`
+- **Slide Footer**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **SmKq**: `capabilities/text_to_sql/guide.ipynb`
+- **SmaQkGq**: `multimodal/getting_started_with_vision.ipynb`
+- **SmartDev**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **SmartHome**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SmmAbiSx**: `multimodal/getting_started_with_vision.ipynb`
+- **SnZqu**: `capabilities/text_to_sql/guide.ipynb`
+- **SoAn**: `tool_use/vision_with_tools.ipynb`
+- **SoFi**: `tool_use/tool_choice.ipynb`
+- **SoLt**: `multimodal/best_practices_for_vision.ipynb`
+- **SoftlayerDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **SonnetClaude**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SpQogb**: `capabilities/summarization/guide.ipynb`
+- **SpUs**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **Specific Checks for Anthropic Content**: `.claude/commands/link-review.md`
+- **Specific Recommendations**: `.claude/skills/cookbook-audit/SKILL.md`
+- **SpeedThe**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SrGxXeAu**: `multimodal/best_practices_for_vision.ipynb`
+- **SrOt**: `multimodal/getting_started_with_vision.ipynb`
+- **SstbyNjyp**: `multimodal/getting_started_with_vision.ipynb`
+- **Standard Format**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **Standard Phrases**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **StateAbsorb**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StateDecryptDetached**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StateEncryptDetached**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StateMaxTagLen**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StateSign**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StateSqueezeTag**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StateUpdate**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StatusCheck**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **StdMapObserver**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StdState**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Step 1: Set Up Your Environment**: `third_party/ElevenLabs/README.md`
+- **Step 1: Use a skill to create a file**: `skills/README.md`
+- **Step 2: Extract file_id from the response**: `skills/README.md`
+- **Step 2: Work Through the Notebook**: `third_party/ElevenLabs/README.md`
+- **Step 3: Download the file using Files API**: `skills/README.md`
+- **Step 3: Try the Production Script**: `third_party/ElevenLabs/README.md`
+- **StockComp**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **StopWordsRemover**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StopWordsRemoverExample**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StratEx**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **Strategic Initiatives Impact**: `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md`
+- **Strategic Recommendation**: `claude_agent_sdk/chief_of_staff_agent/.claude/commands/strategic-brief.md`
+- **StreamExecutionEnvironment**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StreamHandler**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **StringView**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **StripeDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **Structural Requirements**: `.claude/skills/cookbook-audit/SKILL.md`
+- **Structure**: `.claude/skills/cookbook-audit/style_guide.md`
+- **StructureThe**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Style Guidelines**: `.claude/skills/cookbook-audit/SKILL.md`
+- **StyleView**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **SuSji**: `capabilities/text_to_sql/guide.ipynb`
+- **SubQuestionQueryEngine**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/README.md`
+- **SubSublessee**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`
+- **SubSubtenant**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease2.txt`
+- **Success Metrics:**: `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`
+- **SuccessResponse**: `tool_use/memory_cookbook.ipynb`
+- **Summarization with Claude**: `capabilities/summarization/README.md`
+- **SummarizationDistill**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SummarizationLearn**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **SummaryIndex**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **SummaryIndexedVectorDB**: `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`
+- **SummaryThe**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Support Articles**: `skills/README.md`
+- **SureBeam**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/sample-lease8-summary.txt`
+- **SvhrvWzia**: `multimodal/best_practices_for_vision.ipynb`
+- **SwymPz**: `tool_use/vision_with_tools.ipynb`
+- **SxNecl**: `capabilities/text_to_sql/guide.ipynb`
+- **SyntaxError**: `tool_use/calculator_tool.ipynb`
+- **SystemMessage**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **SzJx**: `capabilities/text_to_sql/guide.ipynb`
+- **SzbSpm**: `tool_use/vision_with_tools.ipynb`
+- **TABERNA**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease1.txt`
+- **TABLE**: `tool_use/memory_demo/sample_code/sql_query_builder.py`, `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt` (and 1 more)
+- **TABLEAU**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **TAFG**: `multimodal/how_to_transcribe_text.ipynb`
+- **TASK**: `misc/metaprompt.ipynb`
+- **TASK_TEMPLATE**: `tool_evaluation/tool_evaluation.ipynb`
+- **TAXES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **TBKEOUJ**: `multimodal/best_practices_for_vision.ipynb`
+- **TBP**: `capabilities/text_to_sql/guide.ipynb`
+- **TCMWW**: `multimodal/best_practices_for_vision.ipynb`
+- **TCT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TCVV**: `multimodal/getting_started_with_vision.ipynb`
+- **TDH**: `multimodal/best_practices_for_vision.ipynb`
+- **TECHNICAL**: `patterns/agents/orchestrator_workers.ipynb`
+- **TELEPHONE**: `capabilities/summarization/data/sample-lease7.txt`
+- **TENANT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/sample-lease6.txt` (and 1 more)
+- **TERM**: `patterns/agents/basic_workflows.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 3 more)
+- **TERMINATED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **TERMINATION**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **TERMS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **TESLA**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **TEST**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TEST_MODE**: `.env.example`
+- **TEXAS**: `capabilities/summarization/data/sample-lease6.txt`
+- **TEXT**: `tool_use/tool_choice.ipynb`, `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **TFA**: `capabilities/text_to_sql/guide.ipynb`
+- **TFEBV**: `multimodal/best_practices_for_vision.ipynb`
+- **TFL**: `tool_use/vision_with_tools.ipynb`
+- **TFM**: `capabilities/text_to_sql/guide.ipynb`
+- **TGHN**: `multimodal/best_practices_for_vision.ipynb`
+- **THAN**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **THAT**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **THE**: `LICENSE`, `multimodal/how_to_transcribe_text.ipynb`, `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt` (and 6 more)
+- **THEIR**: `capabilities/summarization/data/multiple_subleases.py`
+- **THEN**: `capabilities/text_to_sql/data/results.csv`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **THENCE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **THEREFORE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease6.txt` (and 2 more)
+- **THEREOF**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **THEREON**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **THERETO**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **THESE**: `misc/metaprompt.ipynb`
+- **THINKING**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **THINKING_BUDGET_TOKENS**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **THIS**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 3 more)
+- **THOSE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **THP**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **THREE**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **THROTTLED**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **THROUGH**: `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **THTNB**: `multimodal/best_practices_for_vision.ipynb`
+- **TIME**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **TIMELINE**: `patterns/agents/basic_workflows.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py`
+- **TIOCSCTTY**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TIOSCTTY**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TITAN**: `capabilities/summarization/data/sample-lease8.txt`
+- **TJA**: `multimodal/how_to_transcribe_text.ipynb`
+- **TJE**: `multimodal/best_practices_for_vision.ipynb`
+- **TLS**: `finetuning/datasets/json_mode_dataset.jsonl`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TMBRB**: `tool_use/vision_with_tools.ipynb`
+- **TNC**: `capabilities/text_to_sql/guide.ipynb`
+- **TOLFTYR**: `multimodal/best_practices_for_vision.ipynb`
+- **TOOL**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **TOOL_NAME**: `skills/.claude/hooks/pre-bash.sh`, `skills/.claude/hooks/pre-write.sh`
+- **TORT**: `LICENSE`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TOTAL**: `multimodal/reading_charts_graphs_powerpoints.ipynb`
+- **TOVWD**: `capabilities/text_to_sql/guide.ipynb`
+- **TOWNSHIP**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **TPD**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TPM**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TPP**: `capabilities/classification/guide.ipynb`
+- **TPQEDBW**: `multimodal/how_to_transcribe_text.ipynb`
+- **TQSH**: `multimodal/how_to_transcribe_text.ipynb`
+- **TQZ**: `multimodal/best_practices_for_vision.ipynb`
+- **TRADE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6.txt`
+- **TRANSCRIPT_FILE**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **TREATMENT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease9.txt`
+- **TRIAL**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **TROUBLESHOOTING**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **TRUE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **TRUST**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`
+- **TSLA**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **TSMC**: `patterns/agents/prompts/research_lead_agent.md`
+- **TSS**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **TST**: `tool_use/vision_with_tools.ipynb`
+- **TSV**: `capabilities/classification/guide.ipynb`
+- **TTCC_CONVERSION_PATTERN**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TTFT**: `misc/speculative_prompt_caching.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json` (and 8 more)
+- **TTL**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **TTPZ**: `multimodal/how_to_transcribe_text.ipynb`
+- **TTS**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **TTS_MODEL_ID**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **TTS_OUTPUT_FORMAT**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **TTT**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **TTY**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TUFF**: `tool_use/vision_with_tools.ipynb`
+- **TUK**: `capabilities/classification/guide.ipynb`
+- **TWELVE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **TWH**: `multimodal/how_to_transcribe_text.ipynb`
+- **TWO**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **TXL**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **TXQ**: `capabilities/text_to_sql/guide.ipynb`
+- **TYPE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **TYPH**: `capabilities/classification/guide.ipynb`
+- **TYPOGRAPHY_PROMPT**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **TZVA**: `capabilities/text_to_sql/guide.ipynb`
+- **Table of recipes**: `README.md`
+- **TableSec**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TagsUserAnalyze**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TagsUserYou**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TagsWith**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Talent Perspective (via recruiter)**: `claude_agent_sdk/chief_of_staff_agent/.claude/commands/strategic-brief.md`
+- **TarArchiveInputStream**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TarImage**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TaskDefining**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TazZx**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **TcJw**: `capabilities/text_to_sql/guide.ipynb`
+- **TdvTj**: `multimodal/how_to_transcribe_text.ipynb`
+- **Teaches bad habits**: `.claude/skills/cookbook-audit/style_guide.md`
+- **Teaches good habits**: `.claude/skills/cookbook-audit/style_guide.md`
+- **Team Structure**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **TeamSubject**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TechCorp**: `coding/prompting_for_frontend_aesthetics.ipynb`, `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **TechGiant**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TechHub**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/multiple_subleases.py`
+- **TechStart**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`, `claude_agent_sdk/chief_of_staff_agent/output_reports/Q2_2024_Financial_Forecast.md` (and 2 more)
+- **Technical Recommendations**: `claude_agent_sdk/chief_of_staff_agent/.claude/output-styles/technical.md`
+- **TelegramBotTokenDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **Template**: `.claude/skills/cookbook-audit/style_guide.md`
+- **TemplateExporter**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **TermDamage**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TermDimensions**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TestCase**: `tool_use/tests/test_memory_tool.py`
+- **TestCompany**: `misc/metaprompt.ipynb`
+- **TestMemoryToolHandler**: `tool_use/tests/test_memory_tool.py`
+- **Testing**: `CONTRIBUTING.md`, `.github/pull_request_template.md`
+- **Testing & Verification**: `skills/CLAUDE.md`
+- **Testing Checklist**: `skills/CLAUDE.md`
+- **Testing File Download**: `skills/CLAUDE.md`
+- **Text-to-SQL with Claude**: `capabilities/text_to_sql/README.md`
+- **TextBlock**: `tool_use/tool_choice.ipynb`, `third_party/Deepgram/prerecorded_audio.ipynb`, `misc/sampling_past_max_tokens.ipynb`, `misc/prompt_caching.ipynb`, `extended_thinking/extended_thinking.ipynb` (and 3 more)
+- **TgQw**: `multimodal/best_practices_for_vision.ipynb`
+- **ThEuntRznxr**: `multimodal/best_practices_for_vision.ipynb`
+- **ThOnjppSyj**: `multimodal/best_practices_for_vision.ipynb`
+- **The Evolution of Claude Agent SDK**: `claude_agent_sdk/README.md`
+- **The Notebook Validation Stack**: `CONTRIBUTING.md`
+- **Third-Party Integrations**: `README.md`
+- **This will automatically use the environment variable VOYAGE_API_KEY.**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **ThreadPoolExecutor**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `multimodal/using_sub_agents.ipynb`, `patterns/agents/basic_workflows.ipynb` (and 2 more)
+- **TickerInfo**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **TickerList**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **TickerNotFound**: `misc/metaprompt.ipynb`
+- **TierCredit**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TierRequests**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TikTok**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **TimeoutExpired**: `scripts/validate_all_notebooks.py`
+- **TjMgSfyfRmj**: `multimodal/how_to_transcribe_text.ipynb`
+- **TlzAag**: `capabilities/text_to_sql/guide.ipynb`
+- **TmnTx**: `multimodal/getting_started_with_vision.ipynb`
+- **TmvLq**: `multimodal/how_to_transcribe_text.ipynb`
+- **TnYrwPr**: `multimodal/best_practices_for_vision.ipynb`
+- **ToWinsize**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ToYddfe**: `capabilities/text_to_sql/guide.ipynb`
+- **TodoWrite**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py`
+- **TokensCost**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Tone of Voice**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **Tool Use and Integration**: `README.md`
+- **ToolLearn**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ToolMetadata**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **ToolSystem**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ToolUseBlock**: `tool_use/tool_choice.ipynb`
+- **ToolsBetaMessage**: `tool_use/tool_choice.ipynb`
+- **TpQmdx**: `capabilities/text_to_sql/guide.ipynb`
+- **TrItLdlmne**: `multimodal/best_practices_for_vision.ipynb`
+- **TrRz**: `capabilities/text_to_sql/guide.ipynb`
+- **TrackingCustomer**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TranslationSeamlessly**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Troubleshooting**: `third_party/ElevenLabs/README.md`, `skills/README.md`
+- **TrustworthyResistant**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **TryRecvError**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TsBs**: `tool_use/vision_with_tools.ipynb`
+- **TsfTa**: `multimodal/best_practices_for_vision.ipynb`
+- **TspubBk**: `tool_use/vision_with_tools.ipynb`
+- **TtDm**: `multimodal/how_to_transcribe_text.ipynb`
+- **TuiMonitor**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TupleSize**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Tutorial Series Overview**: `claude_agent_sdk/README.md`
+- **TvzkfOj**: `multimodal/best_practices_for_vision.ipynb`
+- **TwCe**: `capabilities/classification/guide.ipynb`
+- **TwPunjy**: `multimodal/best_practices_for_vision.ipynb`
+- **TwUq**: `capabilities/text_to_sql/guide.ipynb`
+- **TwilioKeyDetector**: `scripts/detect-secrets/.secrets.baseline`
+- **TwlXg**: `capabilities/text_to_sql/guide.ipynb`
+- **TxMe**: `capabilities/summarization/guide.ipynb`
+- **Type of Change**: `.github/pull_request_template.md`
+- **TypeAst**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TypeError**: `tool_use/calculator_tool.ipynb`, `observability/usage_cost_api.ipynb`, `patterns/agents/evaluator_optimizer.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json` (and 2 more)
+- **TypeInformation**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TypeParser**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **TypeScript**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json` (and 8 more)
+- **TypedDict**: `tool_use/memory_cookbook.ipynb`
+- **Typography**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **TzInfo**: `misc/batch_processing.ipynb`
+- **TzNe**: `capabilities/text_to_sql/guide.ipynb`
+- **TzfDn**: `multimodal/how_to_transcribe_text.ipynb`
+- **TznGa**: `multimodal/how_to_transcribe_text.ipynb`
+- **UAE**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **UAHZ**: `capabilities/text_to_sql/guide.ipynb`
+- **UAQQQQBB**: `multimodal/how_to_transcribe_text.ipynb`
+- **UBVOE**: `multimodal/how_to_transcribe_text.ipynb`
+- **UCD**: `tool_use/vision_with_tools.ipynb`
+- **UCL**: `tool_use/vision_with_tools.ipynb`
+- **UCP**: `capabilities/summarization/data/sample-lease4.txt`
+- **UCPS**: `multimodal/how_to_transcribe_text.ipynb`
+- **UEB**: `multimodal/how_to_transcribe_text.ipynb`
+- **UFO**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **UFSFH**: `multimodal/how_to_transcribe_text.ipynb`
+- **UHOF**: `capabilities/classification/guide.ipynb`
+- **UHS**: `tool_use/vision_with_tools.ipynb`
+- **UHZ**: `multimodal/getting_started_with_vision.ipynb`
+- **UID**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **UKHR**: `multimodal/best_practices_for_vision.ipynb`
+- **ULJU**: `multimodal/how_to_transcribe_text.ipynb`
+- **ULX**: `capabilities/text_to_sql/guide.ipynb`
+- **UNCOMMENT**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **UNDEF**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **UNDER**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **UNDERSTANDS**: `capabilities/summarization/data/sample-lease1.txt`
+- **UNESCO**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **UNH**: `skills/sample_data/portfolio_holdings.json`
+- **UNION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **UNKNOWN**: `capabilities/summarization/guide.ipynb`
+- **UNLAWFUL**: `capabilities/summarization/data/sample-lease7.txt`
+- **UNLESS**: `capabilities/summarization/data/sample-lease5.txt`
+- **UOFU**: `multimodal/how_to_transcribe_text.ipynb`
+- **UPANH**: `multimodal/how_to_transcribe_text.ipynb`
+- **UPON**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease3.txt`
+- **UPS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **UQI**: `capabilities/text_to_sql/guide.ipynb`
+- **URF**: `capabilities/text_to_sql/guide.ipynb`
+- **URI**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **URL**: `tool_use/memory_cookbook.ipynb`, `tool_use/tests/test_memory_tool.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `third_party/Deepgram/prerecorded_audio.ipynb`, `third_party/MongoDB/rag_using_mongodb.ipynb` (and 9 more)
+- **URY**: `capabilities/text_to_sql/guide.ipynb`
+- **USA**: `finetuning/datasets/json_mode_dataset.jsonl`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **USD**: `observability/usage_cost_api.ipynb`, `finetuning/datasets/json_mode_dataset.jsonl`, `misc/generate_test_cases.ipynb`, `misc/metaprompt.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json` (and 4 more)
+- **USE**: `LICENSE`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 3 more)
+- **USED**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **USER**: `third_party/ElevenLabs/README.md`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **USERS**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **USER_EXAMPLES**: `misc/generate_test_cases.ipynb`
+- **USER_PROMPT**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **USER_QUERY**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **USER_QUESTION**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **USER_TEXT**: `misc/building_moderation_filter.ipynb`
+- **USGS**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **USPTO**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **USS**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **UTC**: `misc/batch_processing.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **UTF**: `tool_use/memory_tool.py`, `coding/prompting_for_frontend_aesthetics.ipynb`
+- **UTILITIES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **UUA**: `capabilities/text_to_sql/guide.ipynb`
+- **UUID**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **UUWQ**: `multimodal/getting_started_with_vision.ipynb`
+- **UVV**: `multimodal/best_practices_for_vision.ipynb`
+- **UXC**: `multimodal/getting_started_with_vision.ipynb`
+- **UXL**: `multimodal/best_practices_for_vision.ipynb`
+- **UXLV**: `multimodal/best_practices_for_vision.ipynb`
+- **UXQ**: `multimodal/best_practices_for_vision.ipynb`
+- **UYP**: `capabilities/text_to_sql/guide.ipynb`
+- **UYU**: `multimodal/best_practices_for_vision.ipynb`
+- **UZJC**: `multimodal/best_practices_for_vision.ipynb`
+- **UZMBF**: `multimodal/how_to_transcribe_text.ipynb`
+- **UbIk**: `multimodal/getting_started_with_vision.ipynb`
+- **UbSvo**: `capabilities/text_to_sql/guide.ipynb`
+- **UcVdQty**: `multimodal/best_practices_for_vision.ipynb`
+- **UcujvOldm**: `multimodal/how_to_transcribe_text.ipynb`
+- **UdSulUqs**: `multimodal/how_to_transcribe_text.ipynb`
+- **UeKt**: `multimodal/how_to_transcribe_text.ipynb`
+- **UfNuNo**: `multimodal/how_to_transcribe_text.ipynb`
+- **UgGfyv**: `multimodal/how_to_transcribe_text.ipynb`
+- **UhOekZzAh**: `multimodal/how_to_transcribe_text.ipynb`
+- **UiConfig**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **UjIvQz**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **UjOmd**: `capabilities/text_to_sql/guide.ipynb`
+- **UjOml**: `capabilities/text_to_sql/guide.ipynb`
+- **UjoPb**: `multimodal/how_to_transcribe_text.ipynb`
+- **UjpIhZdzFjx**: `multimodal/getting_started_with_vision.ipynb`
+- **UnOc**: `multimodal/getting_started_with_vision.ipynb`
+- **UnblockedWriter**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **UnicodeDecodeError**: `tool_use/memory_tool.py`
+- **UnitedHealth**: `skills/sample_data/portfolio_holdings.json`
+- **UnitedStates**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **UnivariateFeatureSelector**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **UnivariateFeatureSelectorModel**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **UnivariateFeatureSelectorTest**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **UnpicklingError**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **UnsafeCell**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **UoxNq**: `multimodal/best_practices_for_vision.ipynb`
+- **Upcoming Decisions**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **Updates and Maintenance**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **UqIa**: `multimodal/best_practices_for_vision.ipynb`
+- **UrOxWf**: `capabilities/text_to_sql/guide.ipynb`
+- **UrbfeOtqu**: `capabilities/text_to_sql/guide.ipynb`
+- **UsEc**: `multimodal/how_to_transcribe_text.ipynb`
+- **Use file_utils.extract_file_ids() - handles beta response structure**: `skills/CLAUDE.md`
+- **UserDatabase**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **UserGuide**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **UserImage**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **UserMessage**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **UserWarning**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **UsesObservers**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Using the Hiring Impact Tool**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **UtvBcsb**: `capabilities/text_to_sql/guide.ipynb`
+- **UyzZi**: `multimodal/how_to_transcribe_text.ipynb`
+- **UzXsbyzn**: `multimodal/getting_started_with_vision.ipynb`
+- **UzYcsstw**: `capabilities/text_to_sql/guide.ipynb`
+- **VAA**: `capabilities/text_to_sql/guide.ipynb`
+- **VALIDATION**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **VALUE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **VALUES**: `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **VARIABLES**: `misc/metaprompt.ipynb`
+- **VBNNT**: `multimodal/getting_started_with_vision.ipynb`
+- **VCP**: `multimodal/how_to_transcribe_text.ipynb`
+- **VDJK**: `multimodal/how_to_transcribe_text.ipynb`
+- **VDP**: `capabilities/classification/guide.ipynb`
+- **VDRO**: `tool_use/vision_with_tools.ipynb`
+- **VENDOR**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **VERSION_CODENAME**: `claude_agent_sdk/observability_agent/docker/Dockerfile`
+- **VFA**: `multimodal/getting_started_with_vision.ipynb`
+- **VGQS**: `capabilities/classification/guide.ipynb`
+- **VHHHGEF**: `capabilities/text_to_sql/guide.ipynb`
+- **VICTORIA**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **VII**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **VIII**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease6.txt` (and 1 more)
+- **VIOLATION**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **VIOLATIONS**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **VIPQ**: `multimodal/getting_started_with_vision.ipynb`
+- **VIRTUAL_ENV**: `skills/.claude/hooks/session-start.sh`
+- **VKK**: `capabilities/text_to_sql/guide.ipynb`
+- **VKTU**: `multimodal/how_to_transcribe_text.ipynb`
+- **VNA**: `multimodal/best_practices_for_vision.ipynb`
+- **VNY**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **VOC**: `patterns/agents/orchestrator_workers.ipynb`
+- **VOICE_ID**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **VOLUME**: `capabilities/summarization/data/sample-lease3.txt`
+- **VOLUNTARILY**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **VOYAGE**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **VOYAGE_API_KEY**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/VoyageAI/how_to_create_embeddings.md`, `third_party/MongoDB/rag_using_mongodb.ipynb`, `capabilities/classification/guide.ipynb` (and 10 more)
+- **VPN**: `finetuning/datasets/json_mode_dataset.jsonl`, `third_party/ElevenLabs/README.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **VPUA**: `capabilities/text_to_sql/guide.ipynb`
+- **VREB**: `multimodal/getting_started_with_vision.ipynb`
+- **VSK**: `multimodal/getting_started_with_vision.ipynb`
+- **VSVX**: `multimodal/how_to_transcribe_text.ipynb`
+- **VSW**: `multimodal/getting_started_with_vision.ipynb`
+- **VULNERABILITY**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **VUT**: `multimodal/best_practices_for_vision.ipynb`
+- **VWDCF**: `multimodal/getting_started_with_vision.ipynb`
+- **VYA**: `capabilities/text_to_sql/guide.ipynb`
+- **VYPJVI**: `multimodal/best_practices_for_vision.ipynb`
+- **VZQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **VZSN**: `capabilities/text_to_sql/guide.ipynb`
+- **VabAfrAqDenms**: `capabilities/classification/guide.ipynb`
+- **VaeRj**: `multimodal/best_practices_for_vision.ipynb`
+- **ValidationResult**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **Valuation Principles**: `skills/custom_skills/creating-financial-models/SKILL.md`
+- **ValueError**: `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/memory_tool.py`, `tool_use/memory_demo/code_review_demo.py`, `observability/usage_cost_api.ipynb` (and 24 more)
+- **VbJs**: `multimodal/how_to_transcribe_text.ipynb`
+- **VbOu**: `capabilities/text_to_sql/guide.ipynb`
+- **VbZj**: `multimodal/how_to_transcribe_text.ipynb`
+- **VcZbazb**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **VccQaktmBky**: `multimodal/best_practices_for_vision.ipynb`
+- **VdHb**: `multimodal/how_to_transcribe_text.ipynb`
+- **VdJq**: `multimodal/getting_started_with_vision.ipynb`
+- **VectorDB**: `capabilities/classification/evaluation/vectordb.py`, `capabilities/classification/evaluation/prompts.py`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/prompts.py`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py` (and 2 more)
+- **VectorStoreIndex**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **VectorToTuple**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **VectorWithNorm**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **VerificationException**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **VerificationStateUpdate**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **VerificationStateVerify**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Verify environment and SDK version**: `skills/CLAUDE.md`
+- **Version History**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`
+- **VfHs**: `multimodal/best_practices_for_vision.ipynb`
+- **VgBajJlxmb**: `capabilities/text_to_sql/guide.ipynb`
+- **ViewStation**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease4.txt`
+- **VisionProcess**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Visual Standards**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **VisualBell**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **VnIkr**: `capabilities/text_to_sql/guide.ipynb`
+- **Voice & Tone**: `.claude/skills/cookbook-audit/SKILL.md`
+- **VooUiTex**: `capabilities/text_to_sql/guide.ipynb`
+- **Voyage HTTP API**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **Voyage Python Package**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **Voyage embeddings are normalized to length 1, therefore cosine similarity**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **Voyage embeddings are normalized to length 1, therefore dot-product**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **VoyageEmbeddings**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **VqaVo**: `multimodal/best_practices_for_vision.ipynb`
+- **VrFy**: `capabilities/text_to_sql/guide.ipynb`
+- **VrWrh**: `multimodal/best_practices_for_vision.ipynb`
+- **VrfhCxZfym**: `capabilities/classification/guide.ipynb`
+- **VrmJjBhWe**: `multimodal/best_practices_for_vision.ipynb`
+- **VtGun**: `multimodal/best_practices_for_vision.ipynb`
+- **VuNpx**: `multimodal/getting_started_with_vision.ipynb`
+- **VvAf**: `multimodal/how_to_transcribe_text.ipynb`
+- **VvGrFoRr**: `capabilities/text_to_sql/guide.ipynb`
+- **VvWk**: `multimodal/getting_started_with_vision.ipynb`
+- **VvxnOecGkcfvTj**: `capabilities/text_to_sql/guide.ipynb`
+- **VwEfbo**: `multimodal/how_to_transcribe_text.ipynb`
+- **VyOo**: `multimodal/best_practices_for_vision.ipynb`
+- **VyrxvjqdVqlMvlfzjn**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **VzXpd**: `multimodal/best_practices_for_vision.ipynb`
+- **VzbXc**: `capabilities/text_to_sql/guide.ipynb`
+- **VznSy**: `multimodal/best_practices_for_vision.ipynb`
+- **WACC**: `skills/custom_skills/creating-financial-models/SKILL.md`, `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **WAIVE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`
+- **WAIVED**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **WAIVER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **WAIVES**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease6.txt`
+- **WAM**: `multimodal/how_to_transcribe_text.ipynb`
+- **WARN**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **WARNING**: `tool_use/memory_tool.py`, `misc/using_citations.ipynb`, `patterns/agents/basic_workflows.ipynb`, `extended_thinking/extended_thinking.ipynb`, `skills/.claude/hooks/session-start.sh` (and 2 more)
+- **WARNINGS**: `.claude/skills/cookbook-audit/validate_notebook.py`, `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **WARRANT**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`
+- **WARRANTIES**: `LICENSE`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **WARRANTY**: `LICENSE`, `capabilities/summarization/data/sample-lease5.txt`
+- **WASHINGTON**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **WASTE**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **WAV**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **WAVE**: `capabilities/summarization/data/sample-lease3.txt`
+- **WAY**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **WBTB**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **WCQ**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **WEAK**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **WEG**: `multimodal/best_practices_for_vision.ipynb`
+- **WEST**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease3.txt`
+- **WEWI**: `multimodal/how_to_transcribe_text.ipynb`
+- **WGA**: `multimodal/how_to_transcribe_text.ipynb`
+- **WHATCOM**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease7.txt`
+- **WHATSOEVER**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`
+- **WHEN**: `capabilities/text_to_sql/data/results.csv`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **WHERAS**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **WHERE**: `tool_use/memory_demo/sample_code/sql_query_builder.py`, `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`, `capabilities/summarization/data/sample-lease1.txt` (and 3 more)
+- **WHEREAS**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 1 more)
+- **WHEREOF**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 5 more)
+- **WHEREUPON**: `capabilities/summarization/data/sample-lease1.txt`
+- **WHETHER**: `LICENSE`, `capabilities/summarization/data/sample-lease5.txt`
+- **WHICH**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **WHL**: `multimodal/best_practices_for_vision.ipynb`
+- **WHOLE**: `capabilities/summarization/data/sample-lease3.txt`
+- **WHOM**: `capabilities/summarization/data/sample-lease5.txt`
+- **WHQ**: `multimodal/how_to_transcribe_text.ipynb`
+- **WHY**: `tool_evaluation/tool_evaluation.ipynb`
+- **WIH**: `multimodal/how_to_transcribe_text.ipynb`
+- **WILL**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **WILLFUL**: `capabilities/summarization/data/sample-lease5.txt`
+- **WIP**: `skills/CLAUDE.md`
+- **WITH**: `LICENSE`, `claude_agent_sdk/chief_of_staff_agent/output_reports/hiring_decision.md`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/promptfooconfig.yaml` (and 5 more)
+- **WITHOUT**: `LICENSE`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt` (and 1 more)
+- **WITNESS**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease4.txt`, `capabilities/summarization/data/multiple_subleases.py` (and 5 more)
+- **WITNESSETH**: `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/multiple_subleases.py`, `capabilities/summarization/data/sample-lease6.txt`, `capabilities/summarization/data/sample-lease7.txt`
+- **WJO**: `multimodal/best_practices_for_vision.ipynb`
+- **WJQG**: `capabilities/text_to_sql/guide.ipynb`
+- **WKLT**: `multimodal/getting_started_with_vision.ipynb`
+- **WKT**: `multimodal/how_to_transcribe_text.ipynb`
+- **WKWABJ**: `capabilities/classification/guide.ipynb`
+- **WLNV**: `capabilities/text_to_sql/guide.ipynb`
+- **WMD**: `multimodal/getting_started_with_vision.ipynb`
+- **WMP**: `multimodal/getting_started_with_vision.ipynb`
+- **WNF**: `multimodal/getting_started_with_vision.ipynb`
+- **WNX**: `multimodal/best_practices_for_vision.ipynb`
+- **WNY**: `multimodal/best_practices_for_vision.ipynb`
+- **WOJHG**: `multimodal/how_to_transcribe_text.ipynb`
+- **WOLFRAM_APP_ID**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **WOM**: `multimodal/how_to_transcribe_text.ipynb`
+- **WORK**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`, `capabilities/summarization/data/sample-lease3.txt`
+- **WORKDIR**: `claude_agent_sdk/observability_agent/docker/Dockerfile`
+- **WORKER_PROMPT**: `patterns/agents/orchestrator_workers.ipynb`
+- **WPP**: `capabilities/text_to_sql/guide.ipynb`
+- **WQL**: `capabilities/text_to_sql/guide.ipynb`
+- **WQP**: `multimodal/how_to_transcribe_text.ipynb`
+- **WRI**: `multimodal/best_practices_for_vision.ipynb`
+- **WRINKLE**: `multimodal/best_practices_for_vision.ipynb`
+- **WRIT**: `capabilities/summarization/data/sample-lease1.txt`
+- **WRM**: `multimodal/getting_started_with_vision.ipynb`
+- **WRT**: `multimodal/how_to_transcribe_text.ipynb`
+- **WRUC**: `capabilities/text_to_sql/guide.ipynb`
+- **WRZ**: `capabilities/text_to_sql/guide.ipynb`
+- **WSDQ**: `capabilities/text_to_sql/guide.ipynb`
+- **WTERMSIG**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **WTI**: `multimodal/best_practices_for_vision.ipynb`
+- **WVG**: `capabilities/text_to_sql/guide.ipynb`
+- **WVQ**: `capabilities/text_to_sql/guide.ipynb`
+- **WVQJ**: `capabilities/text_to_sql/guide.ipynb`
+- **WVU**: `multimodal/best_practices_for_vision.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **WVW**: `multimodal/how_to_transcribe_text.ipynb`
+- **WWMHWSP**: `capabilities/text_to_sql/guide.ipynb`
+- **WWY**: `multimodal/how_to_transcribe_text.ipynb`, `multimodal/getting_started_with_vision.ipynb`
+- **WYZZ**: `capabilities/text_to_sql/guide.ipynb`
+- **WZN**: `capabilities/text_to_sql/guide.ipynb`
+- **WZUIX**: `multimodal/best_practices_for_vision.ipynb`
+- **WZV**: `capabilities/text_to_sql/guide.ipynb`
+- **WaUuco**: `multimodal/getting_started_with_vision.ipynb`
+- **WaggleDance**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **WaonxeOc**: `capabilities/classification/guide.ipynb`
+- **WasiCryptoExpect**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **WasmEdge**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **WdOjNer**: `multimodal/how_to_transcribe_text.ipynb`
+- **WdzMo**: `multimodal/best_practices_for_vision.ipynb`
+- **WeMx**: `capabilities/classification/guide.ipynb`
+- **WeNsSgYaGhrjooovYe**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **WePdsRi**: `multimodal/how_to_transcribe_text.ipynb`
+- **WebFetch**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `.claude/commands/notebook-review.md`
+- **WebScraper**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **WebSearch**: `claude_agent_sdk/README.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/research_agent/architecture_diagram.md` (and 8 more)
+- **WebSocket**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `third_party/ElevenLabs/README.md`, `claude_agent_sdk/research_agent/agent.py`
+- **WebSocket Connection Failures**: `third_party/ElevenLabs/README.md`
+- **WebSocketApp**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **WfSgx**: `multimodal/getting_started_with_vision.ipynb`
+- **WgCpt**: `multimodal/getting_started_with_vision.ipynb`
+- **WgGnd**: `multimodal/how_to_transcribe_text.ipynb`
+- **WgJy**: `multimodal/how_to_transcribe_text.ipynb`
+- **What Cookbooks Are NOT**: `.claude/skills/cookbook-audit/SKILL.md`
+- **What Makes a Good Cookbook**: `.claude/skills/cookbook-audit/SKILL.md`
+- **What You'll Learn**: `claude_agent_sdk/README.md`
+- **What are Skills?**: `skills/README.md`
+- **What's Included**: `third_party/ElevenLabs/README.md`
+- **WideLife**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **WikipediaSearchResult**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **WikipediaSearchTool**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **WindowSurface**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **WjHl**: `multimodal/best_practices_for_vision.ipynb`
+- **WjYcg**: `multimodal/how_to_transcribe_text.ipynb`
+- **WjwiJurl**: `multimodal/best_practices_for_vision.ipynb`
+- **WkzLc**: `multimodal/how_to_transcribe_text.ipynb`
+- **WmYccSyu**: `multimodal/best_practices_for_vision.ipynb`
+- **WmmRcck**: `multimodal/getting_started_with_vision.ipynb`
+- **WnJr**: `multimodal/best_practices_for_vision.ipynb`
+- **WnnLbEom**: `multimodal/best_practices_for_vision.ipynb`
+- **WoRyk**: `tool_use/vision_with_tools.ipynb`
+- **WolframAlpha**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **WordOfMouth**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **WorkbenchInstall**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Workflow**: `.claude/skills/cookbook-audit/SKILL.md`
+- **WorkflowAdditional**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **Working with Generated Files**: `skills/README.md`
+- **WorthPoint**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **WqKgGm**: `multimodal/best_practices_for_vision.ipynb`
+- **WqQmruxt**: `multimodal/getting_started_with_vision.ipynb`
+- **WqiWrj**: `multimodal/getting_started_with_vision.ipynb`
+- **WrDbqa**: `multimodal/getting_started_with_vision.ipynb`
+- **WrEt**: `multimodal/getting_started_with_vision.ipynb`
+- **WrQjQx**: `capabilities/text_to_sql/guide.ipynb`
+- **WriteBytes**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **Writing Quality**: `.claude/skills/cookbook-audit/SKILL.md`
+- **WrwDtkobnnXjrr**: `multimodal/best_practices_for_vision.ipynb`
+- **WsLe**: `multimodal/how_to_transcribe_text.ipynb`
+- **WtOvo**: `multimodal/best_practices_for_vision.ipynb`
+- **WuXh**: `multimodal/how_to_transcribe_text.ipynb`
+- **WuisdVh**: `multimodal/getting_started_with_vision.ipynb`
+- **WuvvUb**: `capabilities/text_to_sql/guide.ipynb`
+- **WwkzRh**: `multimodal/best_practices_for_vision.ipynb`
+- **WwwefoSw**: `multimodal/getting_started_with_vision.ipynb`
+- **WxArRrd**: `capabilities/text_to_sql/guide.ipynb`
+- **WyRfPpxn**: `multimodal/how_to_transcribe_text.ipynb`
+- **WyiAk**: `capabilities/text_to_sql/guide.ipynb`
+- **WzCf**: `capabilities/text_to_sql/guide.ipynb`
+- **WzfGg**: `multimodal/best_practices_for_vision.ipynb`
+- **XAO**: `multimodal/best_practices_for_vision.ipynb`
+- **XBAPY**: `multimodal/getting_started_with_vision.ipynb`
+- **XCF**: `capabilities/text_to_sql/guide.ipynb`
+- **XCLB**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **XCYT**: `multimodal/best_practices_for_vision.ipynb`
+- **XDDH**: `multimodal/how_to_transcribe_text.ipynb`
+- **XDG_RUNTIME_DIR**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **XFP**: `multimodal/best_practices_for_vision.ipynb`
+- **XFSMP**: `multimodal/how_to_transcribe_text.ipynb`
+- **XHS**: `multimodal/best_practices_for_vision.ipynb`
+- **XHU**: `multimodal/getting_started_with_vision.ipynb`
+- **XIBW**: `multimodal/how_to_transcribe_text.ipynb`
+- **XIF**: `capabilities/text_to_sql/guide.ipynb`
+- **XII**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **XIQE**: `multimodal/how_to_transcribe_text.ipynb`
+- **XJY**: `multimodal/best_practices_for_vision.ipynb`
+- **XKH**: `capabilities/text_to_sql/guide.ipynb`
+- **XKN**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **XML**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `multimodal/using_sub_agents.ipynb`, `misc/how_to_enable_json_mode.ipynb`, `misc/generate_test_cases.ipynb`, `misc/metaprompt.ipynb` (and 23 more)
+- **XMTG**: `capabilities/text_to_sql/guide.ipynb`
+- **XMU**: `multimodal/getting_started_with_vision.ipynb`
+- **XMZ**: `multimodal/best_practices_for_vision.ipynb`
+- **XOLB**: `multimodal/how_to_transcribe_text.ipynb`
+- **XOO**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **XPH**: `tool_use/vision_with_tools.ipynb`
+- **XQF**: `multimodal/getting_started_with_vision.ipynb`
+- **XSL**: `multimodal/how_to_transcribe_text.ipynb`
+- **XSN**: `tool_use/vision_with_tools.ipynb`
+- **XSO**: `multimodal/best_practices_for_vision.ipynb`
+- **XSU**: `capabilities/text_to_sql/guide.ipynb`
+- **XTZ**: `multimodal/best_practices_for_vision.ipynb`
+- **XVB**: `multimodal/getting_started_with_vision.ipynb`
+- **XVI**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **XVV**: `third_party/LlamaIndex/Multi_Modal.ipynb`, `capabilities/classification/guide.ipynb`
+- **XVWAS**: `multimodal/how_to_transcribe_text.ipynb`
+- **XWO**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **XXC**: `capabilities/classification/guide.ipynb`
+- **XXFSQ**: `capabilities/classification/guide.ipynb`
+- **XXPNNXVG**: `capabilities/text_to_sql/guide.ipynb`
+- **XXX**: `patterns/agents/basic_workflows.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json` (and 1 more)
+- **XXXX**: `patterns/agents/basic_workflows.ipynb`
+- **XYCA**: `multimodal/best_practices_for_vision.ipynb`
+- **XZM**: `multimodal/best_practices_for_vision.ipynb`
+- **XZNM**: `multimodal/best_practices_for_vision.ipynb`
+- **XaeYm**: `capabilities/text_to_sql/guide.ipynb`
+- **XbkPdTg**: `multimodal/getting_started_with_vision.ipynb`
+- **XbxfXv**: `capabilities/text_to_sql/guide.ipynb`
+- **XcDwswxy**: `multimodal/best_practices_for_vision.ipynb`
+- **XcEq**: `multimodal/getting_started_with_vision.ipynb`
+- **XcPuuwbKf**: `multimodal/best_practices_for_vision.ipynb`
+- **XdBdtEy**: `multimodal/best_practices_for_vision.ipynb`
+- **XeEn**: `multimodal/how_to_transcribe_text.ipynb`
+- **XfJu**: `multimodal/how_to_transcribe_text.ipynb`
+- **XiNw**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **XioAioAhkFoFo**: `capabilities/text_to_sql/guide.ipynb`
+- **XmIqk**: `multimodal/how_to_transcribe_text.ipynb`
+- **XmRf**: `capabilities/text_to_sql/guide.ipynb`
+- **XmTda**: `multimodal/best_practices_for_vision.ipynb`
+- **XmtHk**: `multimodal/best_practices_for_vision.ipynb`
+- **XnUr**: `capabilities/text_to_sql/guide.ipynb`
+- **XqCy**: `capabilities/text_to_sql/guide.ipynb`
+- **XrXr**: `capabilities/classification/guide.ipynb`
+- **XsBz**: `multimodal/getting_started_with_vision.ipynb`
+- **XsVc**: `multimodal/best_practices_for_vision.ipynb`
+- **XuccPxTv**: `multimodal/best_practices_for_vision.ipynb`
+- **XuoBw**: `tool_use/vision_with_tools.ipynb`
+- **XvLly**: `capabilities/classification/guide.ipynb`
+- **XvvfhQt**: `capabilities/text_to_sql/guide.ipynb`
+- **XwxMy**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **YAE**: `multimodal/best_practices_for_vision.ipynb`
+- **YAI**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **YALOSJ**: `multimodal/how_to_transcribe_text.ipynb`
+- **YALQ**: `multimodal/best_practices_for_vision.ipynb`
+- **YAML**: `skills/skill_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **YBA**: `multimodal/how_to_transcribe_text.ipynb`
+- **YCA**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **YCK**: `tool_use/vision_with_tools.ipynb`
+- **YCZ**: `capabilities/text_to_sql/guide.ipynb`
+- **YDP**: `capabilities/text_to_sql/guide.ipynb`
+- **YEAR**: `multimodal/reading_charts_graphs_powerpoints.ipynb`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`, `capabilities/summarization/data/results.csv` (and 2 more)
+- **YEO**: `tool_use/vision_with_tools.ipynb`
+- **YES**: `misc/metaprompt.ipynb`
+- **YFE**: `multimodal/how_to_transcribe_text.ipynb`
+- **YGNK**: `capabilities/text_to_sql/guide.ipynb`
+- **YID**: `capabilities/text_to_sql/guide.ipynb`
+- **YJO**: `capabilities/text_to_sql/guide.ipynb`
+- **YJQ**: `capabilities/text_to_sql/guide.ipynb`
+- **YKFY**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **YKPL**: `multimodal/how_to_transcribe_text.ipynb`
+- **YMCA**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **YNC**: `multimodal/best_practices_for_vision.ipynb`
+- **YOJ**: `multimodal/how_to_transcribe_text.ipynb`
+- **YOU**: `patterns/agents/prompts/research_lead_agent.md`
+- **YOUR**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb` (and 2 more)
+- **YOUR_ANTHROPIC_API_KEY**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `.claude/skills/cookbook-audit/style_guide.md`, `capabilities/text_to_sql/guide.ipynb`
+- **YOUR_API_KEY**: `capabilities/classification/evaluation/README.md`, `capabilities/text_to_sql/evaluation/README.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 2 more)
+- **YOUR_APP_ID**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **YOUR_AWS_SERVICE_ROLE_ARN**: `finetuning/finetuning_on_bedrock.ipynb`
+- **YOUR_BUCKET_NAME**: `finetuning/finetuning_on_bedrock.ipynb`
+- **YOUR_PINECONE_API_KEY**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **YOUR_PROVISIONED_THROUGHPUT_ARN**: `finetuning/finetuning_on_bedrock.ipynb`
+- **YOUR_VOYAGE_API_KEY**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **YOZL**: `multimodal/how_to_transcribe_text.ipynb`
+- **YPM**: `multimodal/best_practices_for_vision.ipynb`
+- **YQBOR**: `capabilities/text_to_sql/guide.ipynb`
+- **YQI**: `capabilities/text_to_sql/guide.ipynb`
+- **YQW**: `capabilities/text_to_sql/guide.ipynb`
+- **YSLQI**: `capabilities/text_to_sql/guide.ipynb`
+- **YTD**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **YWCC**: `multimodal/best_practices_for_vision.ipynb`
+- **YXO**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **YYNG**: `capabilities/text_to_sql/guide.ipynb`
+- **YYYY**: `skills/custom_skills/applying-brand-guidelines/REFERENCE.md`, `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **YZL**: `multimodal/best_practices_for_vision.ipynb`
+- **YZR**: `multimodal/getting_started_with_vision.ipynb`
+- **YcAxz**: `capabilities/classification/guide.ipynb`
+- **YdGi**: `multimodal/best_practices_for_vision.ipynb`
+- **YdpbhywEyaze**: `multimodal/best_practices_for_vision.ipynb`
+- **YgKs**: `multimodal/best_practices_for_vision.ipynb`
+- **YgWtAr**: `multimodal/best_practices_for_vision.ipynb`
+- **YgryFw**: `multimodal/best_practices_for_vision.ipynb`
+- **YhZw**: `multimodal/best_practices_for_vision.ipynb`
+- **YhoOfo**: `capabilities/text_to_sql/guide.ipynb`
+- **YiTk**: `multimodal/best_practices_for_vision.ipynb`
+- **YjsEdu**: `tool_use/vision_with_tools.ipynb`
+- **YjulJxl**: `multimodal/getting_started_with_vision.ipynb`
+- **YkCt**: `capabilities/text_to_sql/guide.ipynb`
+- **YnJa**: `capabilities/text_to_sql/guide.ipynb`
+- **YnKqx**: `multimodal/getting_started_with_vision.ipynb`
+- **YotkHvj**: `multimodal/how_to_transcribe_text.ipynb`
+- **YouTube**: `finetuning/datasets/json_mode_dataset.jsonl`, `misc/building_moderation_filter.ipynb`
+- **YouTuber**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **Your Responsibilities**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **YpPc**: `multimodal/getting_started_with_vision.ipynb`
+- **YqOew**: `multimodal/best_practices_for_vision.ipynb`
+- **YqUg**: `capabilities/text_to_sql/guide.ipynb`
+- **YqflCn**: `multimodal/getting_started_with_vision.ipynb`
+- **YrnCzx**: `multimodal/getting_started_with_vision.ipynb`
+- **YssBt**: `multimodal/best_practices_for_vision.ipynb`
+- **YtLxd**: `multimodal/how_to_transcribe_text.ipynb`
+- **YtwljQlYhQl**: `tool_use/vision_with_tools.ipynb`
+- **YulZz**: `multimodal/how_to_transcribe_text.ipynb`
+- **YvNn**: `multimodal/best_practices_for_vision.ipynb`
+- **YvadvpOuTxh**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **YvwRyad**: `tool_use/vision_with_tools.ipynb`
+- **YwYpd**: `multimodal/how_to_transcribe_text.ipynb`
+- **YxZtQw**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **YxxKxc**: `tool_use/vision_with_tools.ipynb`
+- **YyKioq**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **YyfDn**: `multimodal/how_to_transcribe_text.ipynb`
+- **YzsHecq**: `multimodal/best_practices_for_vision.ipynb`
+- **ZBB**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZET**: `multimodal/best_practices_for_vision.ipynb`
+- **ZEVBLU**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZFXN**: `multimodal/best_practices_for_vision.ipynb`
+- **ZGJM**: `multimodal/best_practices_for_vision.ipynb`
+- **ZIDG**: `capabilities/text_to_sql/guide.ipynb`
+- **ZKB**: `capabilities/text_to_sql/guide.ipynb`
+- **ZLU**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ZMAD**: `multimodal/best_practices_for_vision.ipynb`
+- **ZMN**: `capabilities/text_to_sql/guide.ipynb`
+- **ZMY**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZOE**: `multimodal/best_practices_for_vision.ipynb`
+- **ZTGX**: `capabilities/text_to_sql/guide.ipynb`
+- **ZUJ**: `multimodal/getting_started_with_vision.ipynb`
+- **ZUO**: `multimodal/best_practices_for_vision.ipynb`
+- **ZUP**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/classification/guide.ipynb`
+- **ZVAL**: `capabilities/text_to_sql/guide.ipynb`
+- **ZWC**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZXXZ**: `multimodal/best_practices_for_vision.ipynb`
+- **ZYHH**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ZYI**: `tool_use/vision_with_tools.ipynb`
+- **ZYJ**: `multimodal/best_practices_for_vision.ipynb`
+- **ZYMOGENETICS**: `capabilities/summarization/data/sample-lease5.txt`
+- **ZZM**: `multimodal/getting_started_with_vision.ipynb`
+- **ZdZu**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZddsOcdujs**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ZdgzLv**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZdyQf**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ZeIn**: `capabilities/text_to_sql/guide.ipynb`
+- **ZeroDivisionError**: `tool_use/calculator_tool.ipynb`
+- **ZfDr**: `capabilities/text_to_sql/guide.ipynb`
+- **ZhpppnSt**: `capabilities/text_to_sql/guide.ipynb`
+- **ZhwDa**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZiUdedwjsa**: `multimodal/best_practices_for_vision.ipynb`
+- **ZmZm**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **ZmyTvf**: `multimodal/best_practices_for_vision.ipynb`
+- **ZnDx**: `multimodal/getting_started_with_vision.ipynb`
+- **ZoRi**: `multimodal/best_practices_for_vision.ipynb`
+- **ZpsXl**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ZquDvJse**: `capabilities/text_to_sql/guide.ipynb`
+- **ZrJdBbtan**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ZrWt**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZsmXlyy**: `capabilities/classification/guide.ipynb`
+- **ZsnXl**: `multimodal/best_practices_for_vision.ipynb`
+- **ZsoClPwx**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZsuXupc**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZtPyn**: `capabilities/text_to_sql/guide.ipynb`
+- **ZtbHs**: `multimodal/best_practices_for_vision.ipynb`
+- **ZtjpCss**: `multimodal/best_practices_for_vision.ipynb`
+- **ZuggYqbu**: `multimodal/best_practices_for_vision.ipynb`
+- **ZvxBs**: `capabilities/text_to_sql/guide.ipynb`
+- **ZwZe**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ZxFw**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZxJz**: `multimodal/getting_started_with_vision.ipynb`
+- **ZyUr**: `multimodal/how_to_transcribe_text.ipynb`
+- **ZymoGenetics**: `capabilities/summarization/data/sample-lease5.txt`, `capabilities/summarization/data/sample-lease5-summary.txt`
+- **ZzEh**: `multimodal/getting_started_with_vision.ipynb`
+- **ZzcBm**: `multimodal/best_practices_for_vision.ipynb`
+- **ZzzZo**: `capabilities/text_to_sql/guide.ipynb`
+- **[Notebook 00: The One-Liner Research Agent](00_The_one_liner_research_agent.ipynb)**: `claude_agent_sdk/README.md`
+- **[Notebook 01: The Chief of Staff Agent](01_The_chief_of_staff_agent.ipynb)**: `claude_agent_sdk/README.md`
+- **[Notebook 02: The Observability Agent](02_The_observability_agent.ipynb)**: `claude_agent_sdk/README.md`
+- **_EXIT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **_TARGET_IMAGE**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__AFL_INIT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__FILE__**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__TBD_**: `capabilities/summarization/data/sample-lease1.txt`
+- **__TDB_**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **__WASI_SIGNAL_BUS**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__WASI_SIGNAL_CONT**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__WASI_SIGNAL_PWR**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__WASI_SIGNAL_STOP**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__WASI_SIGNAL_TSTP**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__WASI_SIGNAL_TTIN**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **__WASI_SIGNAL_XFSZ**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **___**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **________**: `capabilities/summarization/data/sample-lease8.txt`, `capabilities/summarization/data/results.csv`
+- **___________**: `multimodal/how_to_transcribe_text.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease1.txt`
+- **____________________**: `multimodal/how_to_transcribe_text.ipynb`
+- **_______________________**: `capabilities/summarization/data/multiple_subleases.py`
+- **________________________**: `capabilities/summarization/data/multiple_subleases.py`
+- **_________________________**: `capabilities/summarization/data/multiple_subleases.py`
+- **__________________________**: `multimodal/how_to_transcribe_text.ipynb`
+- **_______________________________________**: `capabilities/summarization/data/sample-lease8.txt`
+- **________________________________________**: `multimodal/how_to_transcribe_text.ipynb`
+- **_______________________________________________________________**: `multimodal/how_to_transcribe_text.ipynb`
+- **__init__**: `tool_use/memory_tool.py`, `tool_use/memory_demo/code_review_demo.py`, `tool_use/memory_demo/sample_code/cache_manager.py`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/sql_query_builder.py` (and 16 more)
+- **_assess_overall_health**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **_check_hardcoded_secrets_fallback**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **_create**: `tool_use/memory_tool.py`
+- **_create_system_prompt**: `tool_use/memory_demo/code_review_demo.py`
+- **_delete**: `tool_use/memory_tool.py`
+- **_embed_and_store**: `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`
+- **_execute_tool_use**: `tool_use/memory_demo/code_review_demo.py`
+- **_find_closest_brand_color**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **_generate_key_recommendations**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **_get_general_benchmarks**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **_get_recommendation**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **_insert**: `tool_use/memory_tool.py`
+- **_rename**: `tool_use/memory_tool.py`
+- **_rerank_results**: `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **_retrieve_advanced**: `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **_retrieve_base**: `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **_str_replace**: `tool_use/memory_tool.py`
+- **_validate_path**: `tool_use/memory_tool.py`
+- **_view**: `tool_use/memory_tool.py`
+- **abs_path**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **accounts_receivable**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **accuracy_concerns**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **acme_blue**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **acme_logo**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **acme_navy**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **action_items**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **active_caches**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **activity_handler**: `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/observability_agent/agent.py`
+- **actual_response**: `tool_evaluation/tool_evaluation.ipynb`
+- **actual_result**: `finetuning/datasets/json_mode_dataset.jsonl`, `capabilities/text_to_sql/evaluation/tests/test_employee_details.py`
+- **adaptation_strategies**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **add**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **add_ai_message**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **add_argument**: `scripts/validate_all_notebooks.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **add_document**: `capabilities/summarization/guide.ipynb`
+- **add_highlight_annot**: `misc/using_citations.ipynb`
+- **add_items**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **add_items_fixed**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **add_labels**: `capabilities/text_to_sql/guide.ipynb`
+- **add_tool**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **add_turn_assistant**: `misc/prompt_caching.ipynb`
+- **add_turn_user**: `misc/prompt_caching.ipynb`
+- **add_user_message**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **add_with_mode**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **additional_considerations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **additional_equipment**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **additional_info**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **additional_information**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **additional_resources**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **additional_tips**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **adult_men**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **aesthetic_appeal**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **aesthetic_qualities**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **agent_executor**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **agent_loop**: `tool_evaluation/tool_evaluation.ipynb`
+- **agent_scratchpad**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **agent_visualizer**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **agent_worker**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **aging_process**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **aiohttp**: `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **align_content**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **align_items**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **align_self**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **all_buckets**: `observability/usage_cost_api.ipynb`
+- **all_data**: `observability/usage_cost_api.ipynb`
+- **all_dataframes**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **all_raw_search_results**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **all_results**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **all_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **all_violations**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **all_warnings**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **alleged_mechanism**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **allocation_percent**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **allowed_tools**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py` (and 1 more)
+- **alternate_names**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **alternating_color**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **alternating_rows**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **alternative_medicine**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **always_use_solarpunk_theme**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **amount_usd**: `observability/usage_cost_api.ipynb`
+- **analyze_cost_data**: `observability/usage_cost_api.ipynb`
+- **analyze_trend**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **analyze_tweet_sentiment**: `tool_use/tool_choice.ipynb`
+- **analyze_usage_data**: `observability/usage_cost_api.ipynb`
+- **and cosine similarity are the same.**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **angel_number**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **angle_measure**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **animal_statement**: `misc/building_evals.ipynb`
+- **animal_statment**: `misc/building_evals.ipynb`
+- **annotated_types**: `uv.lock`
+- **annual_loaded_cost_per_engineer**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **annualized_return**: `skills/sample_data/portfolio_holdings.json`
+- **answer_formatting**: `patterns/agents/prompts/research_lead_agent.md`
+- **answer_prompt**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **answer_query_advanced**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **answer_query_base**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_end_to_end.yaml`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **answer_query_function**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **answer_query_level_three**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_end_to_end.yaml`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **answer_query_level_two**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_end_to_end.yaml`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **anthropic**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `capabilities/summarization/evaluation/custom_evals/llm_eval.py`
+- **anthropic_api_fundamentals**: `README.md`
+- **anthropic_api_key**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/notebook-quality.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml` (and 1 more)
+- **anthropic_client**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **anthropic_cookbook**: `pyproject.toml`
+- **anthropic_docs**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **anthropic_docs_rerank**: `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **anthropic_docs_summaries**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **anthropic_docs_summaries_rerank**: `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`
+- **anthropic_finetuning_cookbook**: `finetuning/finetuning_on_bedrock.ipynb`
+- **anthropic_mm_llm**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **anthropic_skill**: `skills/skill_utils.py`
+- **anthropic_summary_indexed_docs**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **anthropic_version**: `finetuning/finetuning_on_bedrock.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`
+- **api_error**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **api_key**: `CONTRIBUTING.md`, `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`, `observability/usage_cost_api.ipynb`, `scripts/validate_all_notebooks.py` (and 37 more)
+- **api_key_not_env**: `scripts/validate_all_notebooks.py`
+- **apparent_success**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **applied_edits**: `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **apply_brand**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **apply_brand_to_document**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **apply_watermark**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **approved_colors**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`, `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **approximate_area**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **apr_strings**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **areas_involved**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **areas_of_study**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **argparse**: `scripts/validate_all_notebooks.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **arguments_against**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **arguments_for**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ark_email_sample**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **arm_movements**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **articles_dir**: `misc/using_citations.ipynb`
+- **arxiv_search**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **as_completed**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `capabilities/classification/guide.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **as_mut**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **as_ptr**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **as_query_engine**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **as_raw_fd**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **asana_search_tasks**: `patterns/agents/prompts/research_lead_agent.md`
+- **asana_user_info**: `patterns/agents/prompts/research_lead_agent.md`
+- **ask_claude**: `misc/how_to_make_sql_queries.ipynb`
+- **assert_eq**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **asset_turnover**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **assistant_blocks**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **assistant_content**: `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **assistant_message**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **assistant_partial**: `misc/metaprompt.ipynb`
+- **assistant_reply**: `misc/prompt_caching.ipynb`
+- **assistant_response**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **assume_init**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **ast**: `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **asymmetric_common**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **async_lru**: `uv.lock`
+- **asyncio**: `tool_use/memory_demo/sample_code/api_client_v1.py`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/observability_agent/agent.py`
+- **athlete_name**: `misc/how_to_enable_json_mode.ipynb`
+- **athlete_name_dicts**: `misc/how_to_enable_json_mode.ipynb`
+- **athlete_sports**: `misc/how_to_enable_json_mode.ipynb`
+- **athlete_sports_dict**: `misc/how_to_enable_json_mode.ipynb`
+- **atmospheric_modification**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **attach_handler**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **audience_appeal**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **audio_array**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **audio_buffer**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **audio_bytes**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **audio_chunks**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **audio_data**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **audio_gen**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **audio_generator**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **audio_queue**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **audio_segment**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **augmented_response**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **authentication_error**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **author_association**: `.github/workflows/notebook-quality.yml`
+- **auto_fix**: `scripts/validate_all_notebooks.py`
+- **auto_fix_issues**: `scripts/validate_all_notebooks.py`
+- **average_advance**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **average_duration_s**: `tool_evaluation/tool_evaluation.ipynb`
+- **average_mrr**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_level_two.json`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_level_three.json`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_one.json`
+- **average_precision**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_level_two.json`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_level_three.json`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_one.json`
+- **average_recall**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_level_two.json`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_level_three.json`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_one.json`
+- **average_salary**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`
+- **average_score**: `capabilities/contextual-embeddings/guide.ipynb`
+- **average_tool_calls**: `tool_evaluation/tool_evaluation.ipynb`
+- **avg_cac**: `skills/sample_data/quarterly_metrics.json`
+- **avg_gross_margin**: `skills/sample_data/quarterly_metrics.json`
+- **avg_latencies**: `capabilities/text_to_sql/guide.ipynb`
+- **avg_ltv**: `skills/sample_data/quarterly_metrics.json`
+- **avg_margin**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **avg_mrr**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **avg_operating_margin**: `skills/sample_data/quarterly_metrics.json`
+- **avg_order_value**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **avg_precision**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **avg_recall**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **avg_rouge**: `capabilities/summarization/evaluation/custom_evals/rouge_eval.py`
+- **avg_salaries**: `capabilities/text_to_sql/data/results.csv`
+- **avg_salary**: `capabilities/text_to_sql/data/results.csv`
+- **avg_score**: `capabilities/summarization/evaluation/custom_evals/llm_eval.py`, `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **avutil_base**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **avutil_func**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **aws_access_key**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/end_to_end_dataset.csv`
+- **aws_region**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **aws_secret_key**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/end_to_end_dataset.csv`
+- **aws_session_token**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json` (and 1 more)
+- **background_color**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **background_save**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`
+- **bad_example**: `misc/metaprompt.ipynb`
+- **baking_soda_paste**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **balance_sheet**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **bar_color**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **bar_len**: `scripts/validate_all_notebooks.py`
+- **bar_length**: `scripts/validate_all_notebooks.py`
+- **bar_style**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **bar_test**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **base64**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **base_case**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **base_currency**: `skills/sample_data/portfolio_holdings.json`
+- **base_db**: `capabilities/contextual-embeddings/guide.ipynb`
+- **base_messages**: `extended_thinking/extended_thinking.ipynb`
+- **base_model**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **base_model_id**: `finetuning/finetuning_on_bedrock.ipynb`
+- **base_notes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **base_output**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **base_path**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`, `tool_use/memory_demo/code_review_demo.py`
+- **base_ref**: `.github/workflows/claude-model-check.yml`, `.github/workflows/links.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml`
+- **base_revenue**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **base_table**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **base_token_count**: `extended_thinking/extended_thinking.ipynb`
+- **base_uri**: `observability/usage_cost_api.ipynb`, `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb` (and 7 more)
+- **base_url**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`, `observability/usage_cost_api.ipynb`, `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **base_value**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **baseline_dashboard**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **baseline_path**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **baseline_paths**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **baseline_portfolio**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **baseline_saas**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **bash_code_execution_tool_result**: `skills/CLAUDE.md`, `skills/file_utils.py`
+- **basic_definition**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **basic_multishot_response**: `capabilities/summarization/guide.ipynb`
+- **basic_response**: `capabilities/summarization/guide.ipynb`
+- **basic_structure**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **basic_summarize**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/evaluation/promptfooconfig.yaml`, `capabilities/summarization/evaluation/prompts.py`
+- **basic_summarize_multishot**: `capabilities/summarization/guide.ipynb`
+- **basic_summarize_score**: `capabilities/summarization/guide.ipynb`
+- **basic_thinking_example**: `extended_thinking/extended_thinking.ipynb`
+- **basic_workflows**: `patterns/agents/README.md`
+- **batch_failed**: `scripts/validate_all_notebooks.py`
+- **batch_id**: `misc/batch_processing.ipynb`
+- **batch_num**: `scripts/validate_all_notebooks.py`
+- **batch_requests**: `misc/batch_processing.ipynb`
+- **batch_result**: `misc/batch_processing.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **batch_size**: `finetuning/finetuning_on_bedrock.ipynb`, `scripts/validate_all_notebooks.py`, `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `capabilities/classification/guide.ipynb` (and 4 more)
+- **batch_status**: `misc/batch_processing.ipynb`
+- **batch_tool**: `tool_use/parallel_tools.ipynb`
+- **batch_update**: `misc/batch_processing.ipynb`
+- **batch_update_status**: `misc/batch_processing.ipynb`
+- **batch_warned**: `scripts/validate_all_notebooks.py`
+- **bbox_to_anchor**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **becoming_a_falconer**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **bedrock_runtime**: `finetuning/finetuning_on_bedrock.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`
+- **beekeeping_equipment**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **behavioral_signs**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **benchmark_comparison**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **best_practices**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **best_practices_for_vision**: `README.md`
+- **best_provider**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **between_tags**: `misc/metaprompt.ipynb`
+- **binary_data**: `tool_use/vision_with_tools.ipynb`, `multimodal/how_to_transcribe_text.ipynb`, `multimodal/getting_started_with_vision.ipynb`, `multimodal/reading_charts_graphs_powerpoints.ipynb`, `multimodal/best_practices_for_vision.ipynb` (and 2 more)
+- **binary_prompt**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **binocular_vision**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **bleu_eval**: `capabilities/summarization/evaluation/tests.yaml`, `capabilities/summarization/evaluation/README.md`
+- **bleu_score**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **bleu_score_float**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **blown_glass**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **body_language**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **book_content**: `misc/prompt_caching.ipynb`
+- **book_url**: `misc/prompt_caching.ipynb`
+- **book_value**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **book_value_per_share**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **border_color**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **boto3**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`
+- **box_style**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **br_if**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **brain_processing**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **brand_guidelines**: `skills/README.md`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **brand_name**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **brand_pattern**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **brand_prestige**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **brand_skill_id**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **brand_skill_path**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **brand_v**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **brand_w**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **branded_config**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **branded_excel**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **branded_ppt**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **breach_of_contract**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **break_activities**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **break_even_arr**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **breakeven_analysis**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **bucket_cache_creation**: `observability/usage_cost_api.ipynb`
+- **bucket_cache_reads**: `observability/usage_cost_api.ipynb`
+- **bucket_cost**: `observability/usage_cost_api.ipynb`
+- **bucket_name**: `finetuning/finetuning_on_bedrock.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **bucket_output**: `observability/usage_cost_api.ipynb`
+- **bucket_uncached**: `observability/usage_cost_api.ipynb`
+- **bucket_web_searches**: `observability/usage_cost_api.ipynb`
+- **bucket_width**: `observability/usage_cost_api.ipynb`
+- **budget_impact**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **budget_template**: `skills/README.md`
+- **budget_tokens**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **buffer_data**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **buffer_lock**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **build_grader_prompt**: `misc/building_evals.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **build_input_prompt**: `misc/building_evals.ipynb`
+- **building_evals**: `README.md`
+- **building_moderation_filter**: `README.md`
+- **bullet_style**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **burn_rate**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **burn_rate_daily**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`
+- **bytes_available**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **bytes_input**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **bytes_needed**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **bytes_to_read**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **cache_control**: `misc/speculative_prompt_caching.ipynb`, `misc/prompt_caching.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **cache_creation**: `observability/usage_cost_api.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **cache_creation_input_tokens**: `misc/speculative_prompt_caching.ipynb`, `misc/prompt_caching.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **cache_creation_tokens**: `observability/usage_cost_api.ipynb`
+- **cache_efficiency**: `observability/usage_cost_api.ipynb`
+- **cache_enabled**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **cache_read**: `capabilities/contextual-embeddings/guide.ipynb`
+- **cache_read_input_tokens**: `observability/usage_cost_api.ipynb`, `misc/speculative_prompt_caching.ipynb`, `misc/prompt_caching.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **cache_read_tokens**: `observability/usage_cost_api.ipynb`
+- **cache_reads**: `observability/usage_cost_api.ipynb`
+- **cache_task**: `misc/speculative_prompt_caching.ipynb`
+- **cached_message**: `misc/speculative_prompt_caching.ipynb`
+- **cached_response**: `misc/prompt_caching.ipynb`
+- **cached_time**: `misc/prompt_caching.ipynb`
+- **calculate_all_ratios**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **calculate_beta**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **calculate_cash_needed**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **calculate_efficiency_ratios**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **calculate_enterprise_value**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **calculate_equity_value**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **calculate_fcf_cagr**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **calculate_hiring_impact**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **calculate_leverage_ratios**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **calculate_liquidity_ratios**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **calculate_metrics**: `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`
+- **calculate_mrr**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **calculate_profitability_date**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **calculate_profitability_ratios**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **calculate_ratios**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`
+- **calculate_ratios_from_data**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **calculate_score**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **calculate_terminal_value**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **calculate_valuation_ratios**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **calculate_value**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **calculate_wacc**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **calculator_tool**: `README.md`, `tool_evaluation/tool_evaluation.ipynb`
+- **call_claude_with_template**: `misc/generate_test_cases.ipynb`
+- **call_method**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **callback**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **camping_equipment**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cancel_initiated_at**: `misc/batch_processing.ipynb`
+- **cancel_order**: `tool_use/customer_service_agent.ipynb`
+- **capex_percent**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **capture_output**: `scripts/validate_all_notebooks.py`, `.claude/skills/cookbook-audit/validate_notebook.py`
+- **cash_and_equivalents**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **cash_flow**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **cash_position**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **cash_ratio**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **cash_required**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **cast_glass**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cast_lossless**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **category_analysis**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **category_ratios**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **causes_of_tsunamis**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cell_style**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **cell_type**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 55 more)
+- **central_concept**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **chain_of_thought**: `patterns/agents/evaluator_optimizer.ipynb`
+- **changed_files**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml`
+- **changed_notebooks**: `.github/workflows/notebook-diff-comment.yml`
+- **char_boundary**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **char_location**: `misc/using_citations.ipynb`
+- **characteristics_of_good_ventriloquist_dummy**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **charset_normalizer**: `uv.lock`
+- **chart_colors**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **chat_history**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **chat_memory**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **chat_with_claude**: `tool_use/calculator_tool.ipynb`, `third_party/WolframAlpha/using_llm_api.ipynb`
+- **chat_with_web_search**: `tool_use/tool_choice.ipynb`
+- **chatbot_interaction**: `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`
+- **check_code_explanations**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **check_conclusion**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **check_deprecated_patterns**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **check_hardcoded_secrets**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **check_introduction**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **check_model_constant**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **check_pip_install_output**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **check_variable_names**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **check_verbose_output**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **checkpoint_file**: `scripts/validate_all_notebooks.py`
+- **chief_of_staff**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/agent.py`
+- **chief_of_staff_agent**: `claude_agent_sdk/README.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/audit/report_history.json`
+- **child_process**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/summarization/data/results.csv`
+- **choosing_a_vpn**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **choosing_between_them**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **chunk_content**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **chunk_context**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **chunk_heading**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py` (and 2 more)
+- **chunk_id**: `capabilities/contextual-embeddings/guide.ipynb`
+- **chunk_id_to_score**: `capabilities/contextual-embeddings/guide.ipynb`
+- **chunk_ids**: `capabilities/contextual-embeddings/guide.ipynb`
+- **chunk_index**: `capabilities/contextual-embeddings/guide.ipynb`
+- **chunk_link**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`
+- **chunk_metadata**: `capabilities/contextual-embeddings/guide.ipynb`
+- **chunk_size**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb` (and 1 more)
+- **chunk_summaries**: `capabilities/summarization/guide.ipynb`
+- **chunk_text**: `capabilities/summarization/guide.ipynb`
+- **chunked_content**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **chunks_found**: `capabilities/contextual-embeddings/guide.ipynb`
+- **churn_rate**: `skills/sample_data/quarterly_metrics.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **churn_risk**: `claude_agent_sdk/chief_of_staff_agent/financial_data/revenue_forecast.json`
+- **citation_counter**: `misc/using_citations.ipynb`
+- **citation_dict**: `misc/using_citations.ipynb`
+- **citation_key**: `misc/using_citations.ipynb`
+- **citation_num**: `misc/using_citations.ipynb`
+- **citations_dict**: `misc/using_citations.ipynb`
+- **citations_list**: `misc/using_citations.ipynb`
+- **cited_text**: `misc/using_citations.ipynb`
+- **city_docs**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **civil_cases**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **claimed_effects**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **class**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **classical_expectation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **classification_process**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **classification_prompt**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **classification_report**: `capabilities/classification/guide.ipynb`
+- **classify_support_request**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **claude_agent_sdk**: `claude_agent_sdk/README.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/research_agent/agent.py` (and 2 more)
+- **claude_args**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/notebook-quality.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml`
+- **claude_full_response**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **claude_memory_features**: `tool_use/memory_cookbook.ipynb`
+- **claude_quickstart**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **clean_text**: `capabilities/summarization/guide.ipynb`
+- **cleaned_text**: `capabilities/summarization/guide.ipynb`
+- **cleaning_methods**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cleaning_old_coins**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cleanup_summary**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **clear_all_memory**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **clear_at_least**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **clear_winner**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **cleared_input_tokens**: `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **cleared_tool_uses**: `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **cleared_uses**: `tool_use/memory_demo/demo_helpers.py`
+- **client_with_skills_beta**: `skills/notebooks/01_skills_introduction.ipynb`
+- **close_msg**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **close_status_code**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **code_cells_checked**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **code_execution**: `skills/CLAUDE.md`, `skills/README.md`, `skills/skill_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb` (and 1 more)
+- **code_review_demo**: `tool_use/memory_cookbook.ipynb`
+- **code_to_review**: `tool_use/memory_cookbook.ipynb`
+- **codebase_chunks**: `capabilities/contextual-embeddings/guide.ipynb`
+- **codemirror_mode**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 50 more)
+- **cognitive_symptoms**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **col_name**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **col_update**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **col_val**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **col_values**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **col_variable**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **color_palette**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **color_scheme**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **color_upper**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **color_v**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **color_w**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **colors_used**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **combined_df**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **combined_df_json**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **combined_pcm**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **common_applications**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **common_examples**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **common_limitations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **common_misconceptions**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **common_mistakes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **common_misunderstanding**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **common_symbols**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **common_techniques**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **commonly_cited**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **companies_involved**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **company_name**: `misc/metaprompt.ipynb`, `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **comparison_to_simple_interest**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **complete_blocks**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **complete_response**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **complete_sentence**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **complete_task**: `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`
+- **completion_with_retrieval**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **complex_batch_id**: `misc/batch_processing.ipynb`
+- **composting_guide**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **computational_power**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **concurrency_patterns**: `tool_use/memory_cookbook.ipynb`
+- **confirmation_status**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **conflicting_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **confusion_matrix**: `capabilities/classification/guide.ipynb`
+- **consensus_mechanism**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **consent_and_notices**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6-summary.txt`, `capabilities/summarization/data/sample-lease9-summary.txt`, `capabilities/summarization/data/sample-lease5-summary.txt`, `capabilities/summarization/data/sample-lease4-summary.txt` (and 2 more)
+- **conspiracy_theories**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **constant model name is easier to change **: `.claude/skills/cookbook-audit/style_guide.md`
+- **construct_example_block**: `misc/generate_test_cases.ipynb`
+- **construct_examples**: `misc/generate_test_cases.ipynb`
+- **construct_variables_block**: `misc/generate_test_cases.ipynb`
+- **construct_variables_names**: `misc/generate_test_cases.ipynb`
+- **consumer_awareness**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **contains_phi**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **content_area**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **content_block**: `extended_thinking/extended_thinking.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **content_block_delta**: `extended_thinking/extended_thinking.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json` (and 9 more)
+- **content_block_location**: `misc/using_citations.ipynb`
+- **content_block_start**: `extended_thinking/extended_thinking.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json` (and 1 more)
+- **content_block_stop**: `extended_thinking/extended_thinking.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 2 more)
+- **content_body**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **content_length**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **content_lower**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **content_metadata**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **content_slide**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **content_type**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **context_cleared**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`
+- **context_edits**: `tool_use/memory_demo/code_review_demo.py`
+- **context_edits_applied**: `tool_use/memory_demo/code_review_demo.py`
+- **context_management**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **context_response**: `misc/using_citations.ipynb`
+- **context_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **context_window**: `extended_thinking/extended_thinking.ipynb`
+- **contextual_db**: `capabilities/contextual-embeddings/guide.ipynb`
+- **contextual_retrieval_prompt**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **contextual_vector_db**: `capabilities/contextual-embeddings/guide.ipynb`
+- **contextualized_content**: `capabilities/contextual-embeddings/guide.ipynb`
+- **contextualized_text**: `capabilities/contextual-embeddings/guide.ipynb`
+- **continue_conversation**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py` (and 1 more)
+- **contributing_factors**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **control_mechanisms**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **control_method**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **conversation_history**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `misc/prompt_caching.ipynb`
+- **conversational_memory**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **convert_intermediate_steps**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **convert_to_markdown**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **convert_tools**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **copperplate_script**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **correct_answer**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py` (and 2 more)
+- **correct_answers**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **correct_chunks**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/retrieval_dataset.csv`
+- **correct_indicator**: `tool_evaluation/tool_evaluation.ipynb`
+- **correct_links**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **cosine_similarities**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **cost_data**: `observability/usage_cost_api.ipynb`
+- **cost_minor_units**: `observability/usage_cost_api.ipynb`
+- **cost_of_debt**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **cost_of_equity**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **cost_of_goods_sold**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **cost_report**: `observability/usage_cost_api.ipynb`
+- **cost_response**: `observability/usage_cost_api.ipynb`
+- **cost_usd**: `observability/usage_cost_api.ipynb`
+- **cot_prompt**: `misc/building_moderation_filter.ipynb`
+- **count_tokens**: `third_party/VoyageAI/how_to_create_embeddings.md`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json` (and 2 more)
+- **cov_idx**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **create_answer_prompt**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **create_clipboards_from_external**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **create_complex_batch**: `misc/batch_processing.ipynb`
+- **create_data_table**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **create_decision_matrix**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **create_index**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **create_initial_message**: `misc/speculative_prompt_caching.ipynb`
+- **create_keyword_prompt**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **create_model_customization_job**: `finetuning/finetuning_on_bedrock.ipynb`
+- **create_sample_messages**: `extended_thinking/extended_thinking.ipynb`
+- **create_skill**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **create_skill_version**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **create_skills_message**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **create_task**: `misc/speculative_prompt_caching.ipynb`
+- **created_at**: `misc/batch_processing.ipynb`, `skills/CLAUDE.md`, `skills/file_utils.py`, `skills/README.md`, `skills/skill_utils.py` (and 2 more)
+- **criminal_cases**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **crit_name**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **critical_issues**: `scripts/validate_all_notebooks.py`
+- **critics_argue**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cultural_affiliation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cultural_beliefs**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cultural_factors**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cultural_impact**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cultural_notes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cultural_significance**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cultural_variations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **culture_fit**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **culture_score**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **current_accuracy**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **current_analysis**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **current_arr**: `claude_agent_sdk/chief_of_staff_agent/financial_data/revenue_forecast.json`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **current_assets**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **current_block_type**: `extended_thinking/extended_thinking.ipynb`
+- **current_burn_monthly**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **current_burn_multiple**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **current_content**: `extended_thinking/extended_thinking.ipynb`
+- **current_liabilities**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **current_params**: `observability/usage_cost_api.ipynb`
+- **current_portion_long_term_debt**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **current_price**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **current_ratio**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **current_runway_months**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **current_state**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **current_status**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **current_task**: `patterns/agents/orchestrator_workers.ipynb`
+- **current_understanding**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **cursor_column**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **cursor_dirty**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **cursor_end_offset**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **custom_content_response**: `misc/using_citations.ipynb`
+- **custom_evals**: `capabilities/summarization/evaluation/tests.yaml`, `capabilities/summarization/evaluation/README.md`
+- **custom_id**: `misc/batch_processing.ipynb`
+- **custom_model_name**: `finetuning/finetuning_on_bedrock.ipynb`
+- **custom_planning**: `misc/generate_test_cases.ipynb`
+- **custom_skills**: `skills/CLAUDE.md`, `skills/README.md`, `skills/skill_utils.py`, `skills/.env.example`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **customer_count**: `skills/sample_data/quarterly_metrics.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **customer_email**: `misc/metaprompt.ipynb`
+- **customer_id**: `tool_use/customer_service_agent.ipynb`
+- **customer_service_agent**: `README.md`
+- **d_avg**: `capabilities/text_to_sql/data/results.csv`
+- **daily_costs**: `observability/usage_cost_api.ipynb`
+- **daily_data**: `observability/usage_cost_api.ipynb`
+- **daily_usage**: `observability/usage_cost_api.ipynb`
+- **damage_rect**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **damage_tracker**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **damaged_lines**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **data_analysis**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **data_file**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **data_match**: `capabilities/text_to_sql/evaluation/tests/test_employee_details.py`
+- **data_path**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **data_processing_steps**: `patterns/agents/basic_workflows.ipynb`
+- **data_processor_code**: `tool_use/memory_cookbook.ipynb`
+- **data_sample**: `capabilities/text_to_sql/guide.ipynb`
+- **data_status**: `capabilities/text_to_sql/data/results.csv`
+- **dataclass**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **dataframe_to_dict_list**: `capabilities/classification/guide.ipynb`
+- **dataset_path**: `finetuning/finetuning_on_bedrock.ipynb`
+- **datetime**: `tool_use/memory_demo/sample_code/cache_manager.py`, `scripts/validate_all_notebooks.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **days_back**: `observability/usage_cost_api.ipynb`
+- **days_sales_outstanding**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **db_name**: `capabilities/contextual-embeddings/guide.ipynb`
+- **db_path**: `capabilities/classification/guide.ipynb`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/guide.ipynb` (and 2 more)
+- **db_rerank**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **db_summary**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **dcf_model**: `skills/custom_skills/creating-financial-models/SKILL.md`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **dcf_test_prompt**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **debt_service_coverage**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **debt_to_equity**: `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **debt_weight**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **debug_assert**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **decision_matrix**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **decode_chunk**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **decomposition_times**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **decryption_process**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **deepest_point**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **default_colors**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **default_filter**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **default_headers**: `multimodal/reading_charts_graphs_powerpoints.ipynb`, `misc/pdf_upload_summarization.ipynb`, `skills/CLAUDE.md`, `skills/README.md`, `skills/skill_utils.py` (and 2 more)
+- **default_shell_command**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **degrees_in_triangle**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **delegation_instructions**: `patterns/agents/prompts/research_lead_agent.md`
+- **delete_many**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **delete_skill**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **delete_user**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **delete_versions**: `skills/skill_utils.py`
+- **demo_helpers**: `tool_use/memory_cookbook.ipynb`
+- **demo_memory**: `.gitignore`, `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/.gitignore`
+- **demonstrate_common_errors**: `extended_thinking/extended_thinking.ipynb`
+- **department_avg_salary**: `capabilities/text_to_sql/data/results.csv`
+- **department_id**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **department_name**: `capabilities/text_to_sql/data/results.csv`
+- **deployment_models**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **deprecated_model**: `scripts/validate_all_notebooks.py`
+- **deprecated_models**: `scripts/validate_all_notebooks.py`
+- **deprecated_patterns**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **dept_averages**: `capabilities/text_to_sql/data/results.csv`
+- **dept_avg**: `capabilities/text_to_sql/data/results.csv`
+- **dept_avg_salary**: `capabilities/text_to_sql/data/results.csv`
+- **dept_avgs**: `capabilities/text_to_sql/data/results.csv`
+- **describe_index**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **describe_index_stats**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **description_tooltip**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **description_width**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **descriptions_batch**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **detect_secrets**: `scripts/detect-secrets/plugins.py`, `scripts/detect-secrets/.secrets.baseline`
+- **dictionary_column**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **diff_comment**: `.github/workflows/notebook-diff-comment.yml`
+- **diff_pct**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **difference_between_weather_and_climate**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **difference_from_cryptography**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **difference_type**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **digital_forensics**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **dir_path**: `tool_use/tests/test_memory_tool.py`
+- **directory_count**: `skills/skill_utils.py`
+- **disable_parallel_tool_use**: `tool_use/parallel_tools.ipynb`
+- **disallowed_tools**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`
+- **discount_factor**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **display_data**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb` (and 7 more)
+- **display_html**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **display_id**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **display_name**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 51 more)
+- **display_title**: `skills/skill_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **displayable_search_results**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **distilled_dashboard**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **distilled_portfolio**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **distilled_saas**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **dividend_yield**: `skills/sample_data/portfolio_holdings.json`
+- **doc_content**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`, `capabilities/summarization/guide.ipynb`
+- **doc_embds**: `third_party/VoyageAI/how_to_create_embeddings.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **doc_id**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `capabilities/summarization/guide.ipynb`
+- **doc_title**: `misc/using_citations.ipynb`
+- **doc_uuid**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **docs_evaluation_dataset**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **docstring_parser**: `uv.lock`
+- **document_config**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **document_content**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **document_context**: `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **document_title**: `misc/using_citations.ipynb`
+- **document_type**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **documented_by**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **download_all_files**: `skills/CLAUDE.md`, `skills/file_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **download_and_combine_parquet_files**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **download_file**: `misc/speculative_prompt_caching.ipynb`, `skills/file_utils.py`
+- **download_pdf**: `multimodal/using_sub_agents.ipynb`
+- **download_results**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **dowsing_rod_uses**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **drake_equation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **draw_ime_preview**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **draw_line_indicator**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **draw_render_timer**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **draw_search**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **drill_bit_type**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **dry_run**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **duration_ms**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **duration_seconds**: `tool_evaluation/tool_evaluation.ipynb`
+- **earnings_growth**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **earnings_growth_rate**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **ebitda_margin**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **edu_scores**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **efforts_to_prevent**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **elapsed_micros**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **elapsed_time**: `misc/prompt_caching.ipynb`
+- **elevenlabs**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **elevenlabs_client**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **eligible_depts**: `capabilities/text_to_sql/data/results.csv`
+- **email_response**: `misc/metaprompt.ipynb`
+- **embed_documents**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **embed_model**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **embed_query**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **emotional_symptoms**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **employee_count**: `capabilities/text_to_sql/data/results.csv`, `skills/sample_data/quarterly_metrics.json`
+- **employee_name**: `capabilities/text_to_sql/data/results.csv`
+- **employee_salary**: `capabilities/text_to_sql/data/results.csv`
+- **employees_data**: `capabilities/text_to_sql/guide.ipynb`
+- **empty_cell**: `scripts/validate_all_notebooks.py`
+- **encoded_query**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **encoding_format**: `third_party/VoyageAI/how_to_create_embeddings.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/end_to_end_dataset.csv`
+- **end_idx**: `skills/skill_utils.py`
+- **end_index**: `multimodal/using_sub_agents.ipynb`
+- **end_line**: `tool_use/memory_tool.py`
+- **end_page**: `misc/using_citations.ipynb`
+- **end_page_number**: `misc/using_citations.ipynb`
+- **end_quote_length**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **end_tag**: `multimodal/using_sub_agents.ipynb`
+- **end_time**: `observability/usage_cost_api.ipynb`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `misc/prompt_caching.ipynb`
+- **end_to_end_accuracy**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_level_two.json`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_level_three.json`, `capabilities/retrieval_augmented_generation/evaluation/json_results/evaluation_results_one.json`
+- **end_to_end_dataset**: `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_end_to_end.yaml`, `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **end_to_end_results**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **end_turn**: `tool_use/tool_choice.ipynb`, `tool_use/customer_service_agent.ipynb`, `third_party/WolframAlpha/using_llm_api.ipynb`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json` (and 2 more)
+- **ended_at**: `misc/batch_processing.ipynb`
+- **ending_arr**: `skills/sample_data/quarterly_metrics.json`
+- **ending_at**: `observability/usage_cost_api.ipynb`
+- **ending_customer_count**: `skills/sample_data/quarterly_metrics.json`
+- **ensure_ascii**: `scripts/validate_all_notebooks.py`
+- **enter_pressed_time**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **enterprise_value**: `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **env_file**: `claude_agent_sdk/observability_agent/docker/docker-compose.yml`
+- **epoch_count**: `finetuning/finetuning_on_bedrock.ipynb`
+- **equity_results**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **equity_value**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **equity_weight**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **equivalent_phrases**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **error_count**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **error_dict**: `scripts/validate_all_notebooks.py`
+- **error_issues**: `scripts/validate_all_notebooks.py`
+- **error_lines**: `scripts/validate_all_notebooks.py`
+- **error_msg**: `scripts/validate_all_notebooks.py`
+- **error_output**: `scripts/validate_all_notebooks.py`
+- **error_red**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **error_type**: `tool_use/memory_cookbook.ipynb`
+- **es_client**: `capabilities/contextual-embeddings/guide.ipynb`
+- **escaped_text**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **essential_components**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **essential_gear**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **essential_tools**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **estimated_duration**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **estimated_number**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **estimated_year**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ev_to_ebitda**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **eval_data**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **eval_dict**: `tool_evaluation/tool_evaluation.ipynb`
+- **eval_end_to_end**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/README.md`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/end_to_end_dataset.csv`
+- **eval_file**: `tool_evaluation/tool_evaluation.ipynb`
+- **eval_path**: `tool_evaluation/tool_evaluation.ipynb`
+- **eval_retrieval**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/README.md`, `capabilities/retrieval_augmented_generation/evaluation/promptfoo_datasets/retrieval_dataset.csv`
+- **evaluate_and_display**: `capabilities/contextual-embeddings/guide.ipynb`
+- **evaluate_binary**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **evaluate_cosine_similarity**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **evaluate_db**: `capabilities/contextual-embeddings/guide.ipynb`
+- **evaluate_db_advanced**: `capabilities/contextual-embeddings/guide.ipynb`
+- **evaluate_db_rerank**: `capabilities/contextual-embeddings/guide.ipynb`
+- **evaluate_end_to_end**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py`
+- **evaluate_exact_match**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **evaluate_input**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **evaluate_likert**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **evaluate_ordinal**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **evaluate_retrieval**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`, `capabilities/contextual-embeddings/guide.ipynb`
+- **evaluate_rouge_l**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **evaluate_single_task**: `tool_evaluation/tool_evaluation.ipynb`
+- **evaluate_source_quality**: `patterns/agents/prompts/research_subagent.md`
+- **evaluation_data**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **evaluation_results_detailed**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **evaluation_results_detailed_level_three**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **evaluation_results_detailed_level_two**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **evaluation_results_level_three**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **evaluation_results_level_two**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **evaluation_results_one**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **evaluation_set**: `capabilities/contextual-embeddings/guide.ipynb`
+- **evaluator_optimizer**: `patterns/agents/README.md`
+- **evaluator_prompt**: `patterns/agents/evaluator_optimizer.ipynb`
+- **event_name**: `.github/workflows/claude-model-check.yml`, `.github/workflows/links.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/notebook-quality.yml`, `.github/workflows/claude-link-review.yml` (and 1 more)
+- **event_proxy**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **event_rx**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **exact_text_with_citation**: `patterns/agents/prompts/citations_agent.md`
+- **example_call**: `misc/metaprompt.ipynb`
+- **example_guidelines**: `misc/building_moderation_filter.ipynb`
+- **example_usage**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **examples_block**: `misc/generate_test_cases.ipynb`
+- **examples_columns**: `capabilities/classification/guide.ipynb`
+- **examples_prompt**: `misc/building_moderation_filter.ipynb`
+- **exc_tb**: `tool_use/memory_cookbook.ipynb`
+- **exc_type**: `tool_use/memory_cookbook.ipynb`
+- **exc_val**: `tool_use/memory_cookbook.ipynb`
+- **excel_config**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **excel_pipeline_prompt**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **excel_response**: `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **excel_results**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **exclude_output**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **exclude_path**: `lychee.toml`
+- **exec_module**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **exec_result**: `scripts/validate_all_notebooks.py`
+- **execute**: `tool_use/memory_tool.py`, `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **execute_and_collect**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **execute_notebook**: `scripts/validate_all_notebooks.py`
+- **execute_result**: `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/vision_with_tools.ipynb`, `tool_use/calculator_tool.ipynb`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb` (and 10 more)
+- **execute_sql**: `capabilities/text_to_sql/evaluation/tests/utils.py`, `capabilities/text_to_sql/evaluation/tests/test_hierarchical_query.py`, `capabilities/text_to_sql/evaluation/tests/test_employee_details.py`, `capabilities/text_to_sql/evaluation/tests/test_average_salary.py`, `capabilities/text_to_sql/evaluation/tests/test_budget_allocation.py` (and 2 more)
+- **execute_sql_with_feedback**: `capabilities/text_to_sql/guide.ipynb`
+- **execute_tool**: `tool_use/memory_demo/demo_helpers.py`
+- **execution_count**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 52 more)
+- **execution_failure**: `scripts/validate_all_notebooks.py`
+- **execution_success**: `capabilities/text_to_sql/evaluation/tests/test_hierarchical_query.py`, `capabilities/text_to_sql/evaluation/tests/test_employee_details.py`, `capabilities/text_to_sql/evaluation/tests/test_average_salary.py`, `capabilities/text_to_sql/evaluation/tests/test_budget_allocation.py`, `capabilities/text_to_sql/evaluation/tests/test_employee_count.py` (and 1 more)
+- **executive_ppt_prompt**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **exist_ok**: `tool_use/memory_tool.py`, `coding/prompting_for_frontend_aesthetics.ipynb`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`, `.claude/skills/cookbook-audit/validate_notebook.py` (and 7 more)
+- **existing_indexes**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **existing_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **exit_code**: `.github/workflows/links.yml`
+- **exit_multiple**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **expected_count**: `capabilities/text_to_sql/evaluation/tests/test_employee_count.py`
+- **expected_response**: `tool_evaluation/tool_evaluation.ipynb`
+- **expected_result**: `capabilities/text_to_sql/evaluation/tests/test_employee_details.py`
+- **expected_value**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **experience_years**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **experiment_name**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **expires_at**: `misc/batch_processing.ipynb`
+- **explanation_match**: `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py`
+- **exponential_scaling**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **export_costs_to_csv**: `observability/usage_cost_api.ipynb`
+- **export_github_issue**: `scripts/validate_all_notebooks.py`
+- **export_usage_to_csv**: `observability/usage_cost_api.ipynb`
+- **ext_list**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `misc/how_to_enable_json_mode.ipynb`, `misc/metaprompt.ipynb`
+- **extinction_event**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **extra_bytes**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **extra_headers**: `capabilities/contextual-embeddings/guide.ipynb`, `skills/notebooks/01_skills_introduction.ipynb`
+- **extract_between_tags**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `misc/how_to_enable_json_mode.ipynb`, `misc/metaprompt.ipynb`
+- **extract_code_and_response**: `multimodal/using_sub_agents.ipynb`
+- **extract_file_id**: `skills/README.md`
+- **extract_file_ids**: `skills/CLAUDE.md`, `skills/file_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **extract_html**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **extract_info**: `multimodal/using_sub_agents.ipynb`
+- **extract_json**: `misc/how_to_enable_json_mode.ipynb`
+- **extract_prompt**: `misc/metaprompt.ipynb`
+- **extract_relevant_clauses**: `capabilities/summarization/guide.ipynb`
+- **extract_result**: `capabilities/summarization/guide.ipynb`
+- **extract_score**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **extract_sql**: `capabilities/text_to_sql/evaluation/tests/utils.py`, `capabilities/text_to_sql/evaluation/tests/test_hierarchical_query.py`, `capabilities/text_to_sql/evaluation/tests/test_simple_query.py`, `capabilities/text_to_sql/evaluation/tests/test_employee_details.py`, `capabilities/text_to_sql/evaluation/tests/test_average_salary.py` (and 3 more)
+- **extract_text**: `capabilities/summarization/guide.ipynb`
+- **extract_text_from_pdf**: `capabilities/summarization/guide.ipynb`
+- **extract_variables**: `misc/generate_test_cases.ipynb`, `misc/metaprompt.ipynb`
+- **extract_xml**: `patterns/agents/util.py`, `patterns/agents/orchestrator_workers.ipynb`, `patterns/agents/evaluator_optimizer.ipynb`, `patterns/agents/basic_workflows.ipynb`
+- **extracted_info**: `multimodal/using_sub_agents.ipynb`
+- **extracted_info_list**: `multimodal/using_sub_agents.ipynb`
+- **extracted_prompt_template**: `misc/metaprompt.ipynb`
+- **extracted_search_results**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **extracted_text**: `capabilities/summarization/guide.ipynb`
+- **extracted_variables**: `misc/generate_test_cases.ipynb`
+- **extracting_structured_json**: `tool_use/tool_choice.ipynb`
+- **extraction_equipment**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **eye_color**: `tool_use/extracting_structured_json.ipynb`
+- **facial_features**: `tool_use/extracting_structured_json.ipynb`, `finetuning/datasets/json_mode_dataset.jsonl`
+- **facial_hair**: `tool_use/extracting_structured_json.ipynb`
+- **factors_affecting_decomposition**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **factors_affecting_limitations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **factors_affecting_value**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **factual_status**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **failed_count**: `tool_use/memory_cookbook.ipynb`
+- **failed_queue**: `tool_use/memory_cookbook.ipynb`
+- **failed_urls**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **falconry_equipment**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **fallback_extensions**: `lychee.toml`
+- **famous_quote**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **faq_variations**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **fcf_series**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **feeding_tips**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **fetch_all**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **fetch_all_usage_data**: `observability/usage_cost_api.ipynb`
+- **fetch_article_content**: `misc/prompt_caching.ipynb`
+- **fetch_endpoint**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **fetch_url**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **file_args**: `.github/workflows/links.yml`
+- **file_content**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`, `skills/CLAUDE.md`, `skills/file_utils.py`, `skills/README.md`
+- **file_contents**: `misc/prompt_caching.ipynb`
+- **file_count**: `skills/skill_utils.py`
+- **file_exists**: `skills/file_utils.py`
+- **file_extension**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 51 more)
+- **file_id**: `skills/CLAUDE.md`, `skills/file_utils.py`, `skills/README.md`, `skills/notebooks/01_skills_introduction.ipynb`
+- **file_ids**: `skills/CLAUDE.md`, `skills/file_utils.py`, `skills/README.md`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **file_info**: `skills/file_utils.py`
+- **file_key**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **file_name**: `multimodal/using_sub_agents.ipynb`, `misc/pdf_upload_summarization.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **file_path**: `tool_use/memory_cookbook.ipynb`, `tool_use/tests/test_memory_tool.py`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`, `capabilities/retrieval_augmented_generation/guide.ipynb` (and 3 more)
+- **file_paths**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **file_size**: `skills/notebooks/01_skills_introduction.ipynb`
+- **file_text**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **file_utils**: `skills/CLAUDE.md`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **files_from_dir**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **filled_template**: `misc/generate_test_cases.ipynb`
+- **filter_map**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **filter_usage_example**: `observability/usage_cost_api.ipynb`
+- **filtered_usage**: `observability/usage_cost_api.ipynb`
+- **filters_used**: `scripts/detect-secrets/.secrets.baseline`
+- **final_answer**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **final_answer_tokens**: `extended_thinking/extended_thinking.ipynb`
+- **final_ebitda**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **final_fcf**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **final_html**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **final_model_response**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **final_output**: `misc/using_citations.ipynb`
+- **final_response**: `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `third_party/WolframAlpha/using_llm_api.ipynb`
+- **final_results**: `capabilities/contextual-embeddings/guide.ipynb`
+- **final_sql**: `capabilities/text_to_sql/data/results.csv`
+- **final_summary_prompt**: `capabilities/summarization/guide.ipynb`
+- **final_text**: `tool_use/memory_demo/code_review_demo.py`
+- **financial_analyzer**: `skills/README.md`, `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **financial_dashboard_prompt**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **financial_data**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/flow_diagram.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md` (and 1 more)
+- **financial_forecast**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **financial_investment**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **financial_pnl**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **financial_skill_id**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **financial_skill_path**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **financial_statements**: `skills/README.md`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **financing_cash_flow**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **find_all**: `tool_use/extracting_structured_json.ipynb`
+- **finetuning_example_results**: `finetuning/finetuning_on_bedrock.ipynb`
+- **first_aid**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **first_ascent**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **first_audio_chunk_time**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **first_audio_played**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **first_audio_time**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **first_cell**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **first_content**: `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/observability_agent/agent.py`
+- **first_names**: `capabilities/text_to_sql/guide.ipynb`
+- **first_observed**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **first_recorded_sighting**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **first_token_time**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `misc/speculative_prompt_caching.ipynb`
+- **first_value**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **fiscal_year**: `skills/sample_data/quarterly_metrics.json`
+- **fix_deprecated_models**: `scripts/validate_all_notebooks.py`
+- **fixable_notebooks**: `scripts/validate_all_notebooks.py`
+- **fixed_count**: `scripts/validate_all_notebooks.py`
+- **flat_map**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **flavor_profile**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **flex_flow**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **flow_diagram**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **folder_name**: `tool_use/memory_cookbook.ipynb`
+- **follow_redirects**: `misc/speculative_prompt_caching.ipynb`
+- **font_clean**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **font_metrics**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **font_patterns**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **font_size**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **font_v**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **font_w**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **food_security**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **for_heavy_duty**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **for_light_duty**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **forecast_financials**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **forecast_months**: `claude_agent_sdk/chief_of_staff_agent/financial_data/revenue_forecast.json`
+- **format_exc**: `tool_evaluation/tool_evaluation.ipynb`
+- **format_excel**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **format_financial_value**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **format_json_output**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **format_number**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **format_pdf**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **format_powerpoint**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **format_prompt_template_for_synth_evals**: `misc/generate_test_cases.ipynb`
+- **format_ratio**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **format_results**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **format_search**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **format_type**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **formatted_messages**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **formatted_response**: `misc/using_citations.ipynb`
+- **formatted_result**: `patterns/agents/basic_workflows.ipynb`
+- **formatted_search_results**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **formatted_text**: `misc/using_citations.ipynb`
+- **formatter_class**: `scripts/validate_all_notebooks.py`
+- **formatting_example**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **found_colors**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **found_constant**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **found_fonts**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **frame_rate**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **from_collection**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **from_defaults**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **from_documents**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **from_mut_ptr**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **from_ptr**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **from_raw_fd**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **from_ref**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **from_semantic**: `capabilities/contextual-embeddings/guide.ipynb`
+- **from_tools**: `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **front_split_off**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **frontend_aesthetics**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **fs_data**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **full_conversation**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **full_message**: `misc/speculative_prompt_caching.ipynb`
+- **full_model**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **full_name**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml`
+- **full_path**: `tool_use/memory_tool.py`
+- **full_prompt**: `patterns/agents/evaluator_optimizer.ipynb`
+- **full_response**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **function_call**: `misc/metaprompt.ipynb`
+- **function_description**: `misc/metaprompt.ipynb`
+- **function_name**: `misc/metaprompt.ipynb`
+- **function_result**: `misc/metaprompt.ipynb`
+- **fundamental_principles**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **furnace_equipment**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **future_prospects**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **future_to_index**: `capabilities/classification/guide.ipynb`
+- **gas_emissions**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **gases_monitored**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **general_answer**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **general_description**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **general_formatting**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **general_guidelines**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **general_statement**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **general_tips**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **generate_analysis**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **generate_dashboard**: `scripts/validate_all_notebooks.py`
+- **generate_haiku_prompt**: `multimodal/using_sub_agents.ipynb`
+- **generate_html_with_claude**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **generate_prompt**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **generate_prompt_with_cot**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **generate_prompt_with_examples**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **generate_prompt_with_rag**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **generate_prompt_with_self_improvement**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`
+- **generate_report**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **generate_response**: `tool_use/tool_use_with_pydantic.ipynb`
+- **generate_sql**: `capabilities/text_to_sql/guide.ipynb`
+- **generate_suggestions**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **generate_summaries**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/summarization/guide.ipynb`
+- **generate_summary**: `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **generated_answer**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py`
+- **generated_at**: `scripts/detect-secrets/.secrets.baseline`
+- **generated_response**: `multimodal/using_sub_agents.ipynb`
+- **generator_prompt**: `patterns/agents/evaluator_optimizer.ipynb`
+- **generic_utils**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **get**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **get_acme_corporation_guidelines**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **get_activity_text**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/observability_agent/agent.py`
+- **get_array_of_samples**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **get_assert**: `capabilities/text_to_sql/evaluation/tests/test_hierarchical_query.py`, `capabilities/text_to_sql/evaluation/tests/test_simple_query.py`, `capabilities/text_to_sql/evaluation/tests/test_employee_details.py`, `capabilities/text_to_sql/evaluation/tests/test_average_salary.py`, `capabilities/text_to_sql/evaluation/tests/test_budget_allocation.py` (and 8 more)
+- **get_cell_source**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **get_chart_palette**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **get_completion**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `multimodal/reading_charts_graphs_powerpoints.ipynb`, `misc/building_evals.ipynb`, `misc/pdf_upload_summarization.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json` (and 2 more)
+- **get_contents**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **get_current_stock_price**: `misc/metaprompt.ipynb`
+- **get_current_temp**: `misc/metaprompt.ipynb`
+- **get_customer_info**: `tool_use/tool_choice.ipynb`, `tool_use/customer_service_agent.ipynb`
+- **get_daily_costs**: `observability/usage_cost_api.ipynb`
+- **get_daily_usage**: `observability/usage_cost_api.ipynb`
+- **get_dist**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **get_embedding**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **get_exit_code**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **get_features_col**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **get_file_info**: `skills/file_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`
+- **get_final_message**: `misc/speculative_prompt_caching.ipynb`
+- **get_height**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **get_input_cols**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **get_knowledge**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **get_llm_text**: `capabilities/summarization/guide.ipynb`
+- **get_location**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **get_model_customization_job**: `finetuning/finetuning_on_bedrock.ipynb`
+- **get_mongo_client**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **get_object**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **get_order_details**: `tool_use/customer_service_agent.ipynb`
+- **get_origin**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **get_pixmap**: `multimodal/using_sub_agents.ipynb`
+- **get_prompts**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **get_pw_entry**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **get_recommendation**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **get_schema_info**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **get_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **get_skill_version**: `skills/skill_utils.py`
+- **get_sort_key**: `misc/using_citations.ipynb`
+- **get_sqlite_sources**: `misc/speculative_prompt_caching.ipynb`
+- **get_statistics**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **get_stats**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **get_stock_price**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **get_summary**: `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **get_test_data**: `misc/generate_test_cases.ipynb`
+- **get_text**: `misc/prompt_caching.ipynb`
+- **get_ticker_symbol**: `misc/metaprompt.ipynb`
+- **get_time**: `tool_use/parallel_tools.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **get_tokenizer**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **get_transcript**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **get_transform**: `capabilities/classification/evaluation/transform.py`
+- **get_turns**: `misc/prompt_caching.ipynb`
+- **get_usage_by_model**: `observability/usage_cost_api.ipynb`
+- **get_user_by_name**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **get_user_by_name_safe**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **get_users_by_role**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **get_weather**: `tool_use/parallel_tools.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **get_width**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **get_x**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **getting_started_with_vision**: `README.md`
+- **git_mcp**: `claude_agent_sdk/02_The_observability_agent.ipynb`
+- **github_mcp**: `claude_agent_sdk/02_The_observability_agent.ipynb`
+- **github_token**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/notebook-quality.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml`
+- **glassblowing_tools**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **global_goals**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **global_reach**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **global_spread**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **glyph_cache**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **golden_age**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **golden_answer**: `misc/building_evals.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **golden_chunk**: `capabilities/contextual-embeddings/guide.ipynb`
+- **golden_chunk_uuids**: `capabilities/contextual-embeddings/guide.ipynb`
+- **golden_chunks**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **golden_content**: `capabilities/contextual-embeddings/guide.ipynb`
+- **golden_contents**: `capabilities/contextual-embeddings/guide.ipynb`
+- **golden_doc**: `capabilities/contextual-embeddings/guide.ipynb`
+- **golden_documents**: `capabilities/contextual-embeddings/guide.ipynb`
+- **good_example**: `misc/metaprompt.ipynb`
+- **google_drive_search**: `patterns/agents/prompts/research_subagent.md`
+- **government_stance**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **grade_completion**: `misc/building_evals.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **grader_response**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **green_materials**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **grid_area**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_auto_columns**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_auto_flow**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_auto_rows**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_column**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_gap**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_height**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **grid_row**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_template_areas**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_template_columns**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **grid_template_rows**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **gross_margin**: `skills/sample_data/quarterly_metrics.json`, `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/notebooks/03_skills_custom_development.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **gross_profit**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **ground_truth**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/evaluation/tests.yaml`, `capabilities/summarization/evaluation/custom_evals/rouge_eval.py`, `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **ground_truth_tokens**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **group_by**: `observability/usage_cost_api.ipynb`
+- **growth_rate**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **growth_rate_monthly**: `claude_agent_sdk/chief_of_staff_agent/financial_data/revenue_forecast.json`
+- **gt_intent**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **guided_legal_summary**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/evaluation/promptfooconfig.yaml`, `capabilities/summarization/evaluation/prompts.py`
+- **guided_legal_summary_score**: `capabilities/summarization/guide.ipynb`
+- **guided_sublease_summary**: `capabilities/summarization/guide.ipynb`
+- **hacker_noon_tech_news**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **haiku_prompt**: `multimodal/using_sub_agents.ipynb`
+- **handle_update**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **handle_user_query**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **hard_cheese**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **hardcoded_api_key**: `scripts/validate_all_notebooks.py`
+- **harmlessness_screen**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **has_capture**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **has_changes**: `.github/workflows/notebook-diff-comment.yml`, `.github/workflows/links.yml`
+- **has_deprecated**: `scripts/validate_all_notebooks.py`
+- **has_files**: `.github/workflows/claude-model-check.yml`, `.github/workflows/links.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`, `.github/workflows/lint-format.yml`
+- **has_format_issues**: `.github/workflows/lint-format.yml`
+- **has_highlighted_hint**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **has_issues**: `scripts/validate_notebooks.py`, `.github/workflows/notebook-quality.yml`
+- **has_lint_issues**: `.github/workflows/lint-format.yml`
+- **has_model_refs**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **has_more**: `observability/usage_cost_api.ipynb`
+- **has_pip_install**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **has_prerequisites**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **has_reference**: `skills/skill_utils.py`
+- **has_scripts**: `skills/skill_utils.py`
+- **has_startup_exp**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **hash_id**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **head_control**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **head_turning**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **header_style**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **health_benefits**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **healthcare_benchmarks**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **healthcare_test_prompt**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **help_center_articles**: `misc/using_citations.ipynb`
+- **hex_pattern**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **hf_token**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **hf_xet**: `uv.lock`
+- **hide_when_typing**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **high_cost_cities**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **high_delta**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **high_intensity_interval**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **high_output**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **high_school**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **high_value**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **highest_air_temperature**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **highest_recorded**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **highlighted_at**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **hire_date**: `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **hiring_costs**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **hiring_decision**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/audit/report_history.json`
+- **hiring_impact**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/flow_diagram.md`, `claude_agent_sdk/chief_of_staff_agent/audit/script_usage_log.json`, `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **historical_context**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **historical_data**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **historical_financials**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **historical_importance**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **historical_significance**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **historical_timeline**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **historical_values**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **history_file**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`
+- **history_of_origami**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **history_of_puppetry**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **history_of_ventriloquism**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **hit_count**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **hit_rate**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **hive_components**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **homer_results**: `misc/pdf_upload_summarization.ipynb`
+- **hottest_place**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **how_it_works**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **how_they_work**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **how_to_create_embeddings**: `README.md`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **how_to_enable_json_mode**: `README.md`, `tool_use/extracting_structured_json.ipynb`
+- **how_to_make_sql_queries**: `README.md`
+- **how_to_transcribe_text**: `README.md`
+- **html_content**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **html_outputs**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **huggingface_hub**: `uv.lock`, `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **hurricane_formation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **hydrologic_monitoring**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **i_end**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **i_priority**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **id_credentials_temp**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **identify_risks**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **ids_batch**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **ignore_index**: `third_party/MongoDB/rag_using_mongodb.ipynb`, `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **illustrated_responses**: `README.md`
+- **image_data**: `multimodal/using_sub_agents.ipynb`
+- **image_documents**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **image_file**: `tool_use/vision_with_tools.ipynb`, `multimodal/how_to_transcribe_text.ipynb`, `multimodal/getting_started_with_vision.ipynb`, `multimodal/best_practices_for_vision.ipynb`, `misc/batch_processing.ipynb`
+- **image_path**: `tool_use/vision_with_tools.ipynb`, `multimodal/how_to_transcribe_text.ipynb`, `multimodal/best_practices_for_vision.ipynb`, `misc/batch_processing.ipynb`
+- **image_url_documents**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **image_urls**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **ime_popup_point**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **img_response**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **impact_location**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **impact_on_cartography**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **impact_on_job_market**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **impact_pct**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **impact_results**: `patterns/agents/basic_workflows.ipynb`
+- **implementation_methods**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **implementation_name**: `uv.lock`
+- **implementation_steps**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **important_dates**: `capabilities/summarization/data/results.csv`
+- **important_dates_or_deadlines**: `capabilities/summarization/data/results.csv`
+- **important_guidelines**: `patterns/agents/prompts/research_lead_agent.md`
+- **important_note**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **important_notes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **important_sections**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **in_demand_skills**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **in_progress**: `misc/batch_processing.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py`
+- **include_anthropic_skills**: `skills/skill_utils.py`
+- **include_fragments**: `lychee.toml`
+- **include_logo**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **include_metadata**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **include_methods**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **income_statement**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **incomplete_response**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **index_documents**: `capabilities/contextual-embeddings/guide.ipynb`
+- **index_fullness**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **index_id**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **index_info**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **index_mut**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **index_name**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **index_settings**: `capabilities/contextual-embeddings/guide.ipynb`
+- **indices_str**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **indices_validator**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **individual_factors**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **industry_examples**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **inference_adapter**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **info_issues**: `scripts/validate_all_notebooks.py`
+- **information_provided**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **initial_k**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **initial_message**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `misc/speculative_prompt_caching.ipynb`
+- **initial_moons_discovered**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **initial_purpose**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **initial_results**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **inner_size**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **input_bucket**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **input_data**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **input_file**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **input_files**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **input_json_delta**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json` (and 1 more)
+- **input_key**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **input_query**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **input_schema**: `tool_use/tool_choice.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/vision_with_tools.ipynb` (and 8 more)
+- **input_tokens**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`, `misc/speculative_prompt_caching.ipynb` (and 10 more)
+- **input_tokens_cache_create**: `misc/prompt_caching.ipynb`
+- **input_tokens_cache_read**: `misc/prompt_caching.ipynb`
+- **input_type**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/VoyageAI/how_to_create_embeddings.md`, `third_party/MongoDB/rag_using_mongodb.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json` (and 4 more)
+- **input_variables**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **insert_line**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **insert_many**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **insert_pos**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **insert_text**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **instrument_details**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **intent_match**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **interactive_menu**: `scripts/validate_all_notebooks.py`
+- **interest_coverage**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **interest_expense**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **interesting_fact**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **intermediate_steps**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **interpret_file_path**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **interpret_ratio**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **interpret_ratios**: `skills/custom_skills/analyzing-financial-statements/SKILL.md`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **intro_text**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **introduction_method**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **invalid_json**: `scripts/validate_all_notebooks.py`
+- **invalid_request_error**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **inventory_turnover**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **investing_cash_flow**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **investment_deck_prompt**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **investment_potential**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **investment_response**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **investment_results**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **investor_considerations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **invoke_model**: `finetuning/finetuning_on_bedrock.ipynb`
+- **invoke_model_with_response_stream**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **involved_parties**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **io**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **ipynb_checkpoints**: `lychee.toml`, `.gitignore`, `scripts/validate_all_notebooks.py`, `claude_agent_sdk/.gitignore`, `skills/.gitignore`
+- **ipython_config**: `.gitignore`
+- **ipython_pygments_lexers**: `uv.lock`
+- **is the same as dot-product.**: `third_party/VoyageAI/how_to_create_embeddings.md`
+- **is_absolute**: `scripts/validate_all_notebooks.py`
+- **is_correct**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py`
+- **is_correct_match**: `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py`
+- **is_currency**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **is_dangerous**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **is_dir**: `tool_use/memory_tool.py`, `skills/skill_utils.py`
+- **is_error**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **is_file**: `tool_use/memory_tool.py`, `skills/skill_utils.py`
+- **is_from_semantic**: `capabilities/contextual-embeddings/guide.ipynb`
+- **is_ignored_due_to_verification_policies**: `scripts/detect-secrets/.secrets.baseline`
+- **is_indirect_reference**: `scripts/detect-secrets/.secrets.baseline`
+- **is_likely_id_string**: `scripts/detect-secrets/.secrets.baseline`
+- **is_line_allowlisted**: `scripts/detect-secrets/.secrets.baseline`
+- **is_lock_file**: `scripts/detect-secrets/.secrets.baseline`
+- **is_not_alphanumeric_string**: `scripts/detect-secrets/.secrets.baseline`
+- **is_potential_uuid**: `scripts/detect-secrets/.secrets.baseline`
+- **is_prefixed_with_dollar_sign**: `scripts/detect-secrets/.secrets.baseline`
+- **is_public**: `tool_use/tool_use_with_pydantic.ipynb`
+- **is_sequential_string**: `scripts/detect-secrets/.secrets.baseline`
+- **is_swagger_file**: `scripts/detect-secrets/.secrets.baseline`
+- **is_templated_secret**: `scripts/detect-secrets/.secrets.baseline`
+- **is_wide**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **issue_type**: `scripts/validate_all_notebooks.py`
+- **issues_by_type**: `scripts/validate_all_notebooks.py`
+- **iterator_traits**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **jada_pinkett_smith**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **java_model**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **java_params**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **job_name**: `finetuning/finetuning_on_bedrock.ipynb`
+- **joined_summaries**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **joint_lubrication**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **journal_ref**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **json**: `tool_use/memory_demo/sample_code/data_processor_v1.py`, `scripts/validate_all_notebooks.py`, `scripts/validate_notebooks.py`, `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py` (and 20 more)
+- **json_classification**: `tool_use/extracting_structured_json.ipynb`
+- **json_data**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **json_end**: `misc/how_to_enable_json_mode.ipynb`
+- **json_entities**: `tool_use/extracting_structured_json.ipynb`
+- **json_mode_dataset**: `finetuning/finetuning_on_bedrock.ipynb`
+- **json_results**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **json_sentiment**: `tool_use/extracting_structured_json.ipynb`
+- **json_start**: `misc/how_to_enable_json_mode.ipynb`
+- **json_string**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **json_summary**: `tool_use/extracting_structured_json.ipynb`
+- **jsonl_data**: `capabilities/contextual-embeddings/guide.ipynb`
+- **jsonl_path**: `capabilities/contextual-embeddings/guide.ipynb`
+- **jsonschema_specifications**: `uv.lock`
+- **jupyter_client**: `uv.lock`
+- **jupyter_console**: `uv.lock`
+- **jupyter_core**: `uv.lock`
+- **jupyter_events**: `uv.lock`
+- **jupyter_lsp**: `uv.lock`
+- **jupyter_server**: `uv.lock`
+- **jupyter_server_terminals**: `uv.lock`
+- **jupyterlab_pygments**: `uv.lock`
+- **jupyterlab_server**: `uv.lock`
+- **jupyterlab_widgets**: `uv.lock`
+- **justify_content**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **justify_items**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **k_values**: `capabilities/contextual-embeddings/guide.ipynb`
+- **karmic_view**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **kb_entry**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **kernel_name**: `CONTRIBUTING.md`, `.github/workflows/notebook-quality.yml`
+- **key_applications**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_aspects**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_assumptions**: `claude_agent_sdk/chief_of_staff_agent/financial_data/revenue_forecast.json`
+- **key_benefits**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_changes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_characteristics**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_colors**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **key_components**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_concepts**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_developments**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_differences**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_differentiators**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **key_factors**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_features**: `finetuning/datasets/json_mode_dataset.jsonl`, `patterns/agents/orchestrator_workers.ipynb`
+- **key_phrase**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **key_points**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **key_techniques**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **keyword_exclude**: `scripts/detect-secrets/.secrets.baseline`
+- **keyword_json**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **keywords_list**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **kindergarten_abstract**: `misc/pdf_upload_summarization.ipynb`
+- **knowledge_base_context**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **known_for**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **kpi_dashboard**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **lambda_function**: `capabilities/contextual-embeddings/guide.ipynb`
+- **lambda_handler**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **langchain_anthropic**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **langchain_community**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **langchain_core**: `uv.lock`, `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **langchain_text_splitters**: `uv.lock`
+- **language_info**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 51 more)
+- **large_dataset**: `observability/usage_cost_api.ipynb`
+- **large_dataset_example**: `observability/usage_cost_api.ipynb`
+- **large_number**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **largest_island**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **largest_moons**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **last_base**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **last_content_block**: `tool_use/tool_choice.ipynb`, `tool_use/vision_with_tools.ipynb`
+- **last_full_run**: `scripts/validate_all_notebooks.py`
+- **last_known_relationship**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **last_markdown**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **last_modified**: `scripts/validate_all_notebooks.py`
+- **last_opt**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **last_pess**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **last_tool_call**: `tool_use/parallel_tools.ipynb`
+- **last_updated**: `finetuning/datasets/json_mode_dataset.jsonl`, `skills/sample_data/portfolio_holdings.json`
+- **last_validated**: `scripts/validate_all_notebooks.py`
+- **last_value**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **latest_quarter**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **latest_version**: `skills/skill_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **learning_rate_multiplier**: `finetuning/finetuning_on_bedrock.ipynb`
+- **left_brain**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **left_vs_right_brain**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **legal_considerations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **legal_implications**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **legal_query**: `capabilities/summarization/guide.ipynb`
+- **legal_summary**: `capabilities/summarization/guide.ipynb`
+- **len_without_is_empty**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **level_three_db**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **level_two_db**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **libafl_qemu**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **library_default**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **light_gray**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **limited_qubits**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **line_height**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **line_spacing**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **linguistic_features**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **lint_output**: `.github/workflows/lint-format.yml`
+- **list_custom_skills**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **list_indexes**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **list_skill_versions**: `skills/skill_utils.py`
+- **list_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **literal_eval**: `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **llama_index**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/README.md` (and 2 more)
+- **llm_call**: `patterns/agents/util.py`, `patterns/agents/orchestrator_workers.ipynb`, `patterns/agents/evaluator_optimizer.ipynb`, `patterns/agents/basic_workflows.ipynb`
+- **llm_eval**: `capabilities/summarization/evaluation/tests.yaml`, `capabilities/summarization/evaluation/README.md`, `capabilities/summarization/evaluation/custom_evals/llm_eval.py`
+- **llm_program**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **llm_ready_text**: `capabilities/summarization/guide.ipynb`
+- **llm_selectors**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **load_data**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Modal.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb` (and 12 more)
+- **load_dataset**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **load_db**: `capabilities/classification/guide.ipynb`, `capabilities/classification/data/results.csv`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/classification/evaluation/prompts.py`, `capabilities/text_to_sql/guide.ipynb` (and 6 more)
+- **load_dotenv**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`, `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `claude_agent_sdk/02_The_observability_agent.ipynb` (and 11 more)
+- **load_guidelines_from_json**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **load_image_urls**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **load_jsonl**: `capabilities/contextual-embeddings/guide.ipynb`
+- **load_page**: `multimodal/using_sub_agents.ipynb`
+- **load_state**: `scripts/validate_all_notebooks.py`
+- **local_cache**: `.gitignore`
+- **local_settings**: `.gitignore`
+- **location_impact**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **log**: `scripts/detect-secrets/plugins.py`
+- **log_data**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **log_file**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **log_script_usage**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **logging**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **login_command**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **logo_path**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **logo_position**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **logo_usage_rules**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **long_content**: `extended_thinking/extended_thinking.ipynb`
+- **long_summary**: `capabilities/summarization/guide.ipynb`
+- **long_term**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **low_delta**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **low_latency_stt_claude_tts**: `third_party/ElevenLabs/README.md`
+- **low_output**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **low_value**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **lyft_docs**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **lyft_engine**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **lyft_index**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **m_priv**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **magnetic_field**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **main**: `tool_use/memory_demo/code_review_demo.py`, `tool_use/memory_demo/sample_code/api_client_v1.py`, `scripts/validate_all_notebooks.py`, `scripts/validate_notebooks.py`, `third_party/ElevenLabs/stream_voice_assistant_websocket.py` (and 6 more)
+- **main_claim**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **main_differences**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **main_principles**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **maintenance_items**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **major_branches**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **major_providers**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **make_a_wish**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **make_cached_api_call**: `misc/prompt_caching.ipynb`
+- **make_current**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **make_non_cached_api_call**: `misc/prompt_caching.ipynb`
+- **make_query_and_print_result**: `tool_use/parallel_tools.ipynb`
+- **make_tuple**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **marionette_manipulation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **markdown_output**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **market_cap**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **market_data**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **market_demand**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **market_premium**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **market_returns**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **market_value**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **market_variance**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **master_fd**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **materials_needed**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **materials_studied**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **matplotlib_code**: `multimodal/using_sub_agents.ipynb`
+- **matplotlib_inline**: `uv.lock`
+- **max_attempts**: `capabilities/text_to_sql/guide.ipynb`
+- **max_cache_age**: `lychee.toml`
+- **max_cost**: `capabilities/text_to_sql/guide.ipynb`
+- **max_documents**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **max_height**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **max_latency**: `capabilities/text_to_sql/guide.ipynb`
+- **max_pages**: `observability/usage_cost_api.ipynb`
+- **max_redirects**: `lychee.toml`
+- **max_retries**: `lychee.toml`
+- **max_search**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **max_searches_to_try**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **max_size**: `multimodal/using_sub_agents.ipynb`
+- **max_tokens**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 65 more)
+- **max_tokens_to_sample**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **max_turns**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`
+- **max_val**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **max_width**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb` (and 2 more)
+- **max_workers**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `patterns/agents/basic_workflows.ipynb`, `capabilities/classification/guide.ipynb` (and 1 more)
+- **maximum_tool_call_limit**: `patterns/agents/prompts/research_subagent.md`
+- **mcp_server_git**: `claude_agent_sdk/02_The_observability_agent.ipynb`
+- **mcp_servers**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/observability_agent/agent.py`
+- **measurement_method**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **mechanical_aspects**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **media_type**: `tool_use/vision_with_tools.ipynb`, `multimodal/getting_started_with_vision.ipynb`, `multimodal/reading_charts_graphs_powerpoints.ipynb`, `multimodal/using_sub_agents.ipynb`, `misc/batch_processing.ipynb` (and 5 more)
+- **memory_demo**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **memory_handler**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **memory_key**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **memory_list**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **memory_root**: `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **memory_storage**: `.gitignore`, `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/memory_demo/.gitignore`, `tool_use/memory_demo/code_review_demo.py`
+- **memory_storage_path**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **memory_str**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **memory_tool**: `tool_use/memory_cookbook.ipynb`, `tool_use/tests/test_memory_tool.py`, `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **merge_configs**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **merge_configs_fixed**: `tool_use/memory_demo/sample_code/cache_manager.py`
+- **message_batch**: `misc/batch_processing.ipynb`
+- **message_delta**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json` (and 2 more)
+- **message_list**: `tool_use/vision_with_tools.ipynb`, `multimodal/how_to_transcribe_text.ipynb`, `multimodal/getting_started_with_vision.ipynb`
+- **message_start**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json` (and 1 more)
+- **message_stop**: `extended_thinking/extended_thinking.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 2 more)
+- **message_text**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **messages_executive**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **messages_technical**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **metadata_batch**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **metaprompt_response**: `misc/metaprompt.ipynb`
+- **method_name**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/summarization/data/results.csv`
+- **method_to_call**: `capabilities/summarization/data/results.csv`
+- **methods_to_achieve**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **methods_to_increase_focus_and_concentration**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **methods_used**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **middle_ages**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **middle_notes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **miles_per_second**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **mime_type**: `skills/CLAUDE.md`, `skills/file_utils.py`
+- **min_height**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **min_level**: `scripts/detect-secrets/.secrets.baseline`
+- **min_search**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **min_val**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **min_width**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **miss_count**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **model_cache**: `.gitignore`
+- **model_constant_pattern**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **model_data**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **model_data_table**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **model_dump**: `tool_use/tool_use_with_pydantic.ipynb`
+- **model_id**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`
+- **model_matches**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **model_module**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **model_module_version**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **model_name**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb` (and 2 more)
+- **model_output**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **model_pattern**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **model_rows**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **model_update_func**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **model_usage**: `observability/usage_cost_api.ipynb`
+- **modeling_skill_id**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **modeling_skill_path**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **moderate_text**: `misc/building_moderation_filter.ipynb`
+- **moderately_active**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **modern_applications**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **modern_confirmation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **modern_legend_start**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **modern_puppetry**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **module_args**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **module_type**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **mongo_client**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **mongo_uri**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **monitor_batch**: `misc/batch_processing.ipynb`
+- **monocular_cues**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **monthly_burn**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`
+- **monthly_cost_per_engineer**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **monthly_revenue**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **months_to_profitability**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **moon_sign**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **moosewood_methods**: `misc/pdf_upload_summarization.ipynb`
+- **mouth_shape**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **msg_type**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **muddy_shoe**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **mul_add**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **multi_match**: `capabilities/contextual-embeddings/guide.ipynb`
+- **multi_modal_llm**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **multi_modal_llms**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **multiple_subleases**: `capabilities/summarization/guide.ipynb`
+- **multiple_tool_calls_with_thinking**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **multiply_tool**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **must_use**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **my_api_key**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **my_contextual_db**: `capabilities/contextual-embeddings/guide.ipynb`
+- **my_cost_data**: `observability/usage_cost_api.ipynb`
+- **my_skill**: `skills/README.md`
+- **my_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **my_usage_data**: `observability/usage_cost_api.ipynb`
+- **mypy_cache**: `.gitignore`
+- **n_search_results_to_use**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **n_workers**: `patterns/agents/basic_workflows.ipynb`
+- **named_scores**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **nanswer_str**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **nassistant_message**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **nb_mtime**: `scripts/validate_all_notebooks.py`
+- **nb_stat**: `scripts/validate_all_notebooks.py`
+- **nbconvert_exporter**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 50 more)
+- **nbformat_minor**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 54 more)
+- **nclaude_quickstart**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ncontext_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ncustom_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **ndb_rerank**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **ndb_summary**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **ndoc_embds**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nearest_major_cities**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **negative_score**: `tool_use/tool_choice.ipynb`, `tool_use/extracting_structured_json.ipynb`
+- **nencoding_format**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nest_asyncio**: `uv.lock`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **net_burn**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **net_debt**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **net_income**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **net_income_growth**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **net_margin**: `skills/sample_data/quarterly_metrics.json`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **net_operating_income**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **net_sales**: `multimodal/using_sub_agents.ipynb`
+- **neurological_basis**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **neutral_gray**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **neutral_score**: `tool_use/tool_choice.ipynb`, `tool_use/extracting_structured_json.ipynb`
+- **neval_data**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **new_burn_monthly**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **new_content**: `tool_use/memory_tool.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **new_context**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **new_customers**: `claude_agent_sdk/chief_of_staff_agent/financial_data/revenue_forecast.json`, `skills/sample_data/quarterly_metrics.json`
+- **new_full_path**: `tool_use/memory_tool.py`
+- **new_line**: `scripts/validate_all_notebooks.py`
+- **new_model**: `scripts/validate_all_notebooks.py`
+- **new_path**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **new_possibilities**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **new_runway_months**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **new_source**: `scripts/validate_all_notebooks.py`
+- **new_str**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **new_string**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`
+- **new_with_keys**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **news_data**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **next_child_event**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **next_page**: `observability/usage_cost_api.ipynb`
+- **nfaq_variations**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nfield_names**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **nine_dogs**: `multimodal/best_practices_for_vision.ipynb`
+- **ninput_type**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nis_error**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nis_public**: `tool_use/tool_use_with_pydantic.ipynb`
+- **nltk**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **nltk_bleu_eval**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **nmacro_rules**: `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **nmessage_start**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **node_modules**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **non_cached_response**: `misc/prompt_caching.ipynb`
+- **non_cached_time**: `misc/prompt_caching.ipynb`
+- **non_code_response**: `multimodal/using_sub_agents.ipynb`
+- **non_streaming_response_time**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **nop_clipboard**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **norm_latencies**: `capabilities/text_to_sql/guide.ipynb`
+- **norm_tokens**: `capabilities/text_to_sql/guide.ipynb`
+- **normal_body_temperature**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **normalized_score**: `capabilities/summarization/evaluation/custom_evals/llm_eval.py`
+- **not_found_error**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **notable_aircraft_tested**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_elections**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_elements**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_examples**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_experiments**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_extinct_languages**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_features**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_figure**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_modern_performers**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_organizations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_past_relationships**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notable_performers**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **notebook_abs**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **notebook_path**: `scripts/validate_all_notebooks.py`, `.claude/skills/cookbook-audit/validate_notebook.py`
+- **notebook_shim**: `uv.lock`
+- **notebook_skill_ids**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **notebook_skill_names**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **notebook_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **notebook_validation_checkpoint**: `.gitignore`, `scripts/validate_all_notebooks.py`
+- **notebook_validation_state**: `.gitignore`, `scripts/validate_all_notebooks.py`
+- **notice_period_days**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **noutput_values**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **npatient_queries**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nprivacy_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nproject_id**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nquery_embd**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nrelevance_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nretrieved_id**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **nsearch_query**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **nskill_name**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **ntone_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ntool_choice**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ntool_result**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ntool_use**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ntool_use_id**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **ntotal_tokens**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **num_beams**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **num_chunks**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **num_chunks_to_recall**: `capabilities/contextual-embeddings/guide.ipynb`
+- **num_engineers**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **num_items**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **num_methods**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **num_rows**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **num_series**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **num_slides**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **num_tool_calls**: `tool_evaluation/tool_evaluation.ipynb`
+- **num_turns**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **number_of_moons**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **number_of_prompts**: `capabilities/classification/guide.ipynb`
+- **number_of_providers**: `capabilities/classification/guide.ipynb`
+- **numbered_lines**: `tool_use/memory_tool.py`
+- **numeric_values**: `capabilities/summarization/evaluation/custom_evals/llm_eval.py`
+- **numpy**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`, `capabilities/summarization/evaluation/custom_evals/rouge_eval.py` (and 3 more)
+- **nuser_message**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **nutrition_label**: `tool_use/vision_with_tools.ipynb`
+- **nutrition_plan**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **nutrition_tool**: `tool_use/vision_with_tools.ipynb`
+- **nwc_change**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **nwc_percent**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **object_fit**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **object_position**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **observability_agent**: `claude_agent_sdk/README.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/observability_agent/docker/Dockerfile`, `claude_agent_sdk/observability_agent/docker/docker-compose.yml`
+- **observe_stderr**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **observe_stdout**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **observers_mut**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **observes_stderr**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **observes_stdout**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **old_full_path**: `tool_use/memory_tool.py`
+- **old_model**: `scripts/validate_all_notebooks.py`
+- **old_path**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **old_str**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **oldest_known_fossil**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **olive_green**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **on_close**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **on_error**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **on_message**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **on_open**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **on_remove**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **one_way_sensitivity**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **ongoing_research**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ongoing_training**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **open_in_browser**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **operating_cash_flow**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **operating_income**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **operating_margin**: `skills/sample_data/quarterly_metrics.json`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **option_scores**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **optional_components**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **optional_system_message**: `finetuning/finetuning_on_bedrock.ipynb`
+- **optional_tools**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **options_dict**: `claude_agent_sdk/chief_of_staff_agent/agent.py`
+- **orchestrator_input**: `patterns/agents/orchestrator_workers.ipynb`
+- **orchestrator_prompt**: `patterns/agents/orchestrator_workers.ipynb`
+- **orchestrator_response**: `patterns/agents/orchestrator_workers.ipynb`
+- **orchestrator_workers**: `patterns/agents/README.md`
+- **order_by**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **order_id**: `tool_use/customer_service_agent.ipynb`
+- **ordinal_prompt**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **org_chart**: `multimodal/how_to_transcribe_text.ipynb`
+- **organic_materials**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **orig_growth**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **orig_margin**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **orig_nbformat**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `misc/pdf_upload_summarization.ipynb`
+- **orig_wacc**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **origin_date**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **origin_location**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **original_content**: `capabilities/contextual-embeddings/guide.ipynb`
+- **original_data**: `capabilities/contextual-embeddings/guide.ipynb`
+- **original_document_content**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **original_index**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **original_jsonl_path**: `capabilities/contextual-embeddings/guide.ipynb`
+- **original_purpose**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **original_result**: `capabilities/contextual-embeddings/guide.ipynb`
+- **original_task**: `patterns/agents/orchestrator_workers.ipynb`
+- **original_uuid**: `capabilities/contextual-embeddings/guide.ipynb`
+- **os**: `tool_use/memory_demo/code_review_demo.py`, `scripts/validate_all_notebooks.py`, `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `patterns/agents/util.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py` (and 11 more)
+- **os_name**: `uv.lock`
+- **other_early_fossils**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **other_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **other_strong_insects**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **other_uses**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **output_change**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **output_cls**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **output_dir**: `skills/file_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **output_file**: `observability/usage_cost_api.ipynb`, `.claude/skills/cookbook-audit/validate_notebook.py`, `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **output_files**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **output_format**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **output_func**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **output_json**: `misc/how_to_enable_json_mode.ipynb`, `skills/file_utils.py`
+- **output_key**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **output_name**: `.github/workflows/notebook-quality.yml`
+- **output_parsers**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **output_path**: `finetuning/finetuning_on_bedrock.ipynb`, `skills/file_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **output_pdf_path**: `misc/using_citations.ipynb`
+- **output_reports**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/audit/report_history.json`
+- **output_str**: `skills/file_utils.py`
+- **output_style**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/agent.py`
+- **output_tokens**: `tool_use/tool_choice.ipynb`, `observability/usage_cost_api.ipynb`, `misc/speculative_prompt_caching.ipynb`, `misc/prompt_caching.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py` (and 7 more)
+- **output_type**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 48 more)
+- **overall_average**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **overall_effect**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **overall_health**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **overall_score**: `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **overall_std**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **overflow_x**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **overflow_y**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **overloaded_error**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 7 more)
+- **overwrite_notice**: `skills/file_utils.py`
+- **padded_bytes**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **page_content**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `misc/read_web_pages_with_haiku.ipynb`
+- **page_count**: `observability/usage_cost_api.ipynb`, `multimodal/using_sub_agents.ipynb`
+- **page_data**: `observability/usage_cost_api.ipynb`
+- **page_location**: `misc/using_citations.ipynb`
+- **page_narration**: `multimodal/reading_charts_graphs_powerpoints.ipynb`
+- **page_num**: `multimodal/using_sub_agents.ipynb`, `misc/using_citations.ipynb`
+- **page_number**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **pandas**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **paper_invention**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **paragraph_spacing**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **parallel_threads**: `capabilities/contextual-embeddings/guide.ipynb`
+- **parquet_bytes**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **parquet_file_url**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **parquet_file_urls**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **parquet_files**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **parse_args**: `scripts/validate_all_notebooks.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **parse_evaluation_file**: `tool_evaluation/tool_evaluation.ipynb`
+- **parse_s3_path**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **parse_sections_regex**: `capabilities/summarization/guide.ipynb`
+- **parse_tasks**: `patterns/agents/orchestrator_workers.ipynb`
+- **parsed_sections**: `capabilities/summarization/guide.ipynb`
+- **partial_blocks**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **partial_completion**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **partial_json**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/retrieval_augmented_generation/evaluation/docs_evaluation_dataset.json` (and 1 more)
+- **partial_variables**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **parties_involved**: `capabilities/summarization/data/sample-lease6-summary.txt`, `capabilities/summarization/data/sample-lease9-summary.txt`, `capabilities/summarization/data/sample-lease5-summary.txt`, `capabilities/summarization/data/sample-lease4-summary.txt`, `capabilities/summarization/data/sample-lease7-summary.txt` (and 1 more)
+- **pass_at_n**: `capabilities/contextual-embeddings/guide.ipynb`
+- **pass_filenames**: `.pre-commit-config.yaml`
+- **pass_rate**: `capabilities/contextual-embeddings/guide.ipynb`, `capabilities/summarization/guide.ipynb`
+- **pass_rates**: `capabilities/text_to_sql/guide.ipynb`
+- **patient_queries**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **patient_records**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **patient_symptoms**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **paul_graham**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **paul_graham_essay**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **pb_ratio**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **pct_change**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`, `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **pct_increase**: `capabilities/text_to_sql/data/results.csv`
+- **pdf_citations**: `misc/using_citations.ipynb`
+- **pdf_data**: `misc/using_citations.ipynb`
+- **pdf_file**: `multimodal/reading_charts_graphs_powerpoints.ipynb`, `misc/pdf_upload_summarization.ipynb`
+- **pdf_path**: `multimodal/using_sub_agents.ipynb`, `misc/using_citations.ipynb`, `capabilities/summarization/guide.ipynb`
+- **pdf_paths**: `multimodal/using_sub_agents.ipynb`
+- **pdf_pipeline_prompt**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **pdf_response**: `misc/using_citations.ipynb`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **pdf_results**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **pdf_upload_summarization**: `README.md`
+- **pdf_urls**: `multimodal/using_sub_agents.ipynb`
+- **pe_ratio**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **peg_ratio**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **percent_of_total_etf**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **percentage_above_average**: `capabilities/text_to_sql/data/results.csv`
+- **percentage_above_avg**: `capabilities/text_to_sql/data/results.csv`
+- **percentage_cached**: `misc/prompt_caching.ipynb`
+- **percentage_increase**: `capabilities/text_to_sql/data/results.csv`
+- **perf_counter**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **perform_comprehensive_analysis**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **performance_metrics**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **permission_error**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **permission_mode**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/observability_agent/agent.py`
+- **persistent_logging**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **philosophical_perspectives**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **physical_attributes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **physical_symptoms**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **pickle**: `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`
+- **pipeline_tokens**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **planning_match**: `misc/generate_test_cases.ipynb`
+- **planning_text**: `misc/generate_test_cases.ipynb`
+- **platform_machine**: `uv.lock`
+- **platform_python_implementation**: `uv.lock`
+- **player_base**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **plot_confusion_matrix**: `capabilities/classification/guide.ipynb`
+- **plot_performance**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **plugins_path**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **plugins_used**: `scripts/detect-secrets/.secrets.baseline`
+- **political_status**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **polling_interval**: `misc/batch_processing.ipynb`
+- **poor_names**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **popular_beliefs**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **popular_brands**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **popular_companies**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **popular_geocaching_apps**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **popular_projects**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **popularized_by**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **portfolio_data**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **portfolio_df**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **portfolio_excel_prompt**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **portfolio_holdings**: `skills/README.md`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **portfolio_id**: `skills/sample_data/portfolio_holdings.json`
+- **portfolio_name**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **portfolio_response**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **portfolio_results**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **positive_score**: `tool_use/tool_choice.ipynb`, `tool_use/extracting_structured_json.ipynb`
+- **possible_explanations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **post_exec**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **post_exec_all**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **post_exec_child_all**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **post_titles**: `misc/building_moderation_filter.ipynb`
+- **posthumous_recognition**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **potential_benefits**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **potential_causes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **potential_developments**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **potential_drawbacks**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **potential_impacts**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **potential_risks**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **ppt_config**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **ppt_pipeline_prompt**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **ppt_response**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **ppt_results**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **pptx_response**: `skills/notebooks/01_skills_introduction.ipynb`
+- **pr_number**: `.github/workflows/claude-model-check.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`
+- **pre_commit**: `uv.lock`
+- **pre_exec**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **pre_exec_child_all**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **pre_present_notify**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **predict_table**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **predicted_label**: `capabilities/classification/guide.ipynb`
+- **prediction_methods**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **prepare_for_llm**: `capabilities/summarization/guide.ipynb`
+- **prerecorded_audio**: `third_party/Deepgram/README.md`
+- **presentation_config**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **pretty_print**: `misc/metaprompt.ipynb`
+- **prev_cell_type**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **prev_nwc**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **prev_pct**: `scripts/validate_all_notebooks.py`
+- **prev_revenue**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **prevention_tips**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **preview_data**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **preview_json**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **primary_category**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **primary_cause**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **primary_colors**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **primary_factors**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **primary_functions**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **primary_purpose**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **primary_tool**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **print_activity**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py` (and 2 more)
+- **print_all_characteristics**: `tool_use/extracting_structured_json.ipynb`
+- **print_classification**: `tool_use/extracting_structured_json.ipynb`
+- **print_context_management_info**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`
+- **print_download_summary**: `skills/file_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **print_entities**: `tool_use/extracting_structured_json.ipynb`
+- **print_events**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **print_exc**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **print_final_result**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py`
+- **print_nutrition_info**: `tool_use/vision_with_tools.ipynb`
+- **print_query_statistics**: `misc/speculative_prompt_caching.ipynb`
+- **print_report**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **print_sentiment_scores**: `tool_use/tool_choice.ipynb`, `tool_use/extracting_structured_json.ipynb`
+- **print_skill_summary**: `skills/skill_utils.py`
+- **print_summary**: `tool_use/extracting_structured_json.ipynb`
+- **print_thinking_response**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **print_transcript**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **privacy_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **probability_weights**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **process_batch**: `tool_use/memory_demo/sample_code/cache_manager.py`, `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **process_chunk**: `capabilities/contextual-embeddings/guide.ipynb`
+- **process_file**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **process_pdf**: `multimodal/using_sub_agents.ipynb`
+- **process_raw_search_results**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **process_results**: `misc/batch_processing.ipynb`
+- **process_tool_call**: `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `third_party/WolframAlpha/using_llm_api.ipynb`
+- **process_tool_with_maybe_batch**: `tool_use/parallel_tools.ipynb`
+- **processed_batches**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **processed_count**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **processed_search_results**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **processing_status**: `misc/batch_processing.ipynb`
+- **processing_unit**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **product_releases**: `skills/sample_data/quarterly_metrics.json`
+- **production_method**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **production_methods**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **profile_default**: `.gitignore`
+- **prohibited_words**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **project_cash_flows**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **project_id**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **project_root**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **projected_arr**: `claude_agent_sdk/chief_of_staff_agent/financial_data/revenue_forecast.json`
+- **projection_years**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **projects_claude**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`
+- **prometheus_client**: `uv.lock`
+- **prometheus_paper_ca**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **prometheus_paper_card**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **prompt_caching**: `README.md`
+- **prompt_dict**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **prompt_elem**: `tool_evaluation/tool_evaluation.ipynb`
+- **prompt_template**: `misc/building_moderation_filter.ipynb`, `misc/generate_test_cases.ipynb`
+- **prompt_template_str**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **prompt_toolkit**: `uv.lock`
+- **prompt_with_variables**: `misc/metaprompt.ipynb`
+- **promptfoo_datasets**: `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_end_to_end.yaml`, `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_retrieval.yaml`
+- **promptfoo_results**: `capabilities/classification/guide.ipynb`
+- **promptfooconfig_end_to_end**: `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **promptfooconfig_retrieval**: `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **property_damage**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **property_details**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6-summary.txt`, `capabilities/summarization/data/sample-lease9-summary.txt`, `capabilities/summarization/data/sample-lease5-summary.txt`, `capabilities/summarization/data/sample-lease4-summary.txt` (and 2 more)
+- **proposed_explanations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **protective_gear**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **provider_retrieval**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_retrieval.yaml`
+- **provisioned_throughput_arn**: `finetuning/finetuning_on_bedrock.ipynb`
+- **ps_ratio**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **psychological_aspects**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **pty_resize_handle**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **public_interest**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **published_at**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **pull_request**: `.github/workflows/notebook-diff-comment.yml`, `.github/workflows/claude-model-check.yml`, `.github/workflows/links.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/notebook-quality.yml` (and 2 more)
+- **purchase_date**: `skills/sample_data/portfolio_holdings.json`
+- **purchase_price**: `skills/sample_data/portfolio_holdings.json`
+- **pure_eval**: `uv.lock`
+- **push_back**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **put_object**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **pv_fcf**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **pv_fcf_detail**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **pv_terminal**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **pydantic_core**: `uv.lock`
+- **pygments_lexer**: `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb` (and 49 more)
+- **pytest_cache**: `Makefile`, `.gitignore`
+- **python_dateutil**: `uv.lock`
+- **python_full_version**: `uv.lock`
+- **python_json_logger**: `uv.lock`
+- **qualified_depts**: `capabilities/text_to_sql/data/results.csv`
+- **quantum_computers_differences**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **quantum_entanglement**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **quarterly_burn**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`
+- **quarterly_metrics**: `skills/README.md`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **query_cache**: `capabilities/classification/guide.ipynb`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py` (and 1 more)
+- **query_contains_phi**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **query_devices**: `third_party/ElevenLabs/README.md`
+- **query_embd**: `third_party/VoyageAI/how_to_create_embeddings.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **query_embed**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **query_embedding**: `third_party/MongoDB/rag_using_mongodb.ipynb`, `capabilities/classification/guide.ipynb`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py` (and 1 more)
+- **query_engine**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **query_engine_tools**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **query_item**: `capabilities/contextual-embeddings/guide.ipynb`
+- **query_result**: `capabilities/text_to_sql/guide.ipynb`
+- **query_score**: `capabilities/contextual-embeddings/guide.ipynb`
+- **query_type**: `misc/speculative_prompt_caching.ipynb`
+- **query_word**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **question_embed**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **quick_assets**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **quick_ratio**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **rag_chain_of_thought_classify**: `capabilities/classification/guide.ipynb`, `capabilities/classification/data/results.csv`, `capabilities/classification/evaluation/promptfooconfig.yaml`, `capabilities/classification/evaluation/prompts.py`
+- **rag_classify**: `capabilities/classification/guide.ipynb`, `capabilities/classification/data/results.csv`, `capabilities/classification/evaluation/promptfooconfig.yaml`, `capabilities/classification/evaluation/prompts.py`
+- **rag_string**: `capabilities/classification/guide.ipynb`, `capabilities/classification/data/results.csv`, `capabilities/classification/evaluation/prompts.py`
+- **rag_using_pinecone**: `README.md`, `third_party/VoyageAI/how_to_create_embeddings.md`
+- **raise_for_status**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `observability/usage_cost_api.ipynb`, `misc/speculative_prompt_caching.ipynb`
+- **random_classifier**: `capabilities/classification/guide.ipynb`
+- **range_pct**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **rank_candidates**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **rank_documents**: `capabilities/summarization/guide.ipynb`
+- **rank_i**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **ranked_chunk_ids**: `capabilities/contextual-embeddings/guide.ipynb`
+- **ranked_indices**: `capabilities/summarization/guide.ipynb`
+- **ranked_results**: `capabilities/summarization/guide.ipynb`
+- **ranked_score**: `capabilities/summarization/guide.ipynb`
+- **ranked_scores**: `capabilities/summarization/guide.ipynb`
+- **rate_limit_error**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`, `capabilities/summarization/data/results.csv`
+- **ratio_analysis**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **ratio_name**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **raw_response**: `misc/using_citations.ipynb`
+- **raw_search**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **raw_search_results**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **raw_window_handle**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **re**: `scripts/detect-secrets/plugins.py`, `patterns/agents/util.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`, `.claude/skills/cookbook-audit/validate_notebook.py`, `capabilities/text_to_sql/evaluation/tests/utils.py` (and 3 more)
+- **read_csv**: `capabilities/classification/guide.ipynb`, `capabilities/summarization/guide.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **read_from_s3**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **read_mem**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **read_parquet**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **read_position**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **read_sql_query**: `capabilities/text_to_sql/guide.ipynb`
+- **read_text**: `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`, `skills/skill_utils.py`
+- **read_units**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **read_web_pages_with_haiku**: `README.md`
+- **reading_charts_graphs_powerpoints**: `README.md`
+- **reality_checks**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **reasoning_and_intent**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **reasoning_match**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **reasons_for_inaccuracy**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **receivables_turnover**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **receive_response**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py` (and 1 more)
+- **recommended_exercises**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **recommended_mix**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **recommended_types**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **record_audio**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **record_count**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **record_summary**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **redacted_blocks**: `extended_thinking/extended_thinking.ipynb`
+- **redacted_thinking**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **redacted_thinking_example**: `extended_thinking/extended_thinking.ipynb`
+- **redundant**: `.claude/skills/cookbook-audit/style_guide.md`
+- **reference_tokens**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **referenced_widgets**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **region_name**: `finetuning/finetuning_on_bedrock.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`
+- **regional_performance**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **rel_path**: `scripts/validate_all_notebooks.py`
+- **related_concepts**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **relationship_type**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **relative_path**: `tool_use/memory_tool.py`
+- **relative_to**: `tool_use/memory_tool.py`, `scripts/validate_all_notebooks.py`
+- **relevance_score**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`, `capabilities/contextual-embeddings/guide.ipynb`
+- **relevance_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **relevance_to_cartography**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **relevant_clauses**: `capabilities/summarization/guide.ipynb`
+- **relevant_indices**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **relevant_schema**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **religious_context**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **reloaded_model**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **remove_empty_tags**: `misc/metaprompt.ipynb`
+- **repo_name**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **report_generator**: `skills/README.md`
+- **report_history**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`
+- **report_lines**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **request_body**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`
+- **request_counts**: `misc/batch_processing.ipynb`
+- **request_frame**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **request_inner_size**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **request_params**: `tool_use/memory_demo/demo_helpers.py`
+- **requests**: `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **requests_toolbelt**: `uv.lock`
+- **require_https**: `lychee.toml`
+- **required_argument**: `misc/metaprompt.ipynb`
+- **required_elements**: `capabilities/text_to_sql/evaluation/tests/test_simple_query.py`
+- **required_metrics**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **requires_full_damage**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **rerank_response**: `capabilities/contextual-embeddings/guide.ipynb`
+- **rerank_results**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **reranked_results**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/prompts.py`
+- **research_agent**: `claude_agent_sdk/README.md`, `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`
+- **research_guidelines**: `patterns/agents/prompts/research_subagent.md`
+- **research_process**: `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`
+- **research_support**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **reset**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **response_elem**: `tool_evaluation/tool_evaluation.ipynb`
+- **response_mode**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **response_stream**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/lambda_function.py`
+- **response_text**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/eval_end_to_end.py` (and 1 more)
+- **rest_between_sets**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **result_df**: `capabilities/summarization/guide.ipynb`
+- **result_msg**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **result_pivot**: `capabilities/summarization/guide.ipynb`
+- **result_preview**: `tool_use/memory_demo/demo_helpers.py`
+- **result_valid**: `capabilities/text_to_sql/evaluation/tests/test_hierarchical_query.py`, `capabilities/text_to_sql/evaluation/tests/test_average_salary.py`, `capabilities/text_to_sql/evaluation/tests/test_budget_allocation.py`, `capabilities/text_to_sql/evaluation/tests/test_above_average_salary.py`
+- **results_count**: `tool_use/memory_cookbook.ipynb`
+- **results_folder**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **results_list**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **results_queue**: `tool_use/memory_cookbook.ipynb`
+- **results_str**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **results_url**: `misc/batch_processing.ipynb`
+- **retrieval_augmented_generation**: `README.md`, `capabilities/README.md`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/contextual-embeddings/guide.ipynb`
+- **retrieval_dataset**: `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_retrieval.yaml`, `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **retrieval_function**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **retrieval_mrr**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_one.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_level_two.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_level_three.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed.csv`
+- **retrieval_precision**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_one.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_level_two.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_level_three.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed.csv`
+- **retrieval_prompt**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **retrieval_recall**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_one.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_level_two.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed_level_three.csv`, `capabilities/retrieval_augmented_generation/evaluation/csvs/evaluation_results_detailed.csv`
+- **retrieval_response**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **retrieval_results**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/README.md`
+- **retrieve_advanced**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **retrieve_base**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_retrieval.yaml`, `capabilities/contextual-embeddings/guide.ipynb`
+- **retrieve_level_three**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_retrieval.yaml`
+- **retrieve_level_two**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/retrieval_results.json`, `capabilities/retrieval_augmented_generation/evaluation/provider_retrieval.py`, `capabilities/retrieval_augmented_generation/evaluation/promptfooconfig_retrieval.yaml` (and 1 more)
+- **retrieve_metadata**: `skills/CLAUDE.md`, `skills/file_utils.py`, `skills/README.md`
+- **retrieved_chunks**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **retrieved_content**: `capabilities/contextual-embeddings/guide.ipynb`
+- **retrieved_docs**: `capabilities/contextual-embeddings/guide.ipynb`
+- **retrieved_id**: `third_party/VoyageAI/how_to_create_embeddings.md`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **retrieved_links**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **retry_wait_time**: `lychee.toml`
+- **return_exceptions**: `tool_use/memory_cookbook.ipynb`
+- **return_messages**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **revenue_by_quarter**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **revenue_forecast**: `claude_agent_sdk/chief_of_staff_agent/.claude/agents/financial-analyst.md`
+- **revenue_growth**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **review_and_cleanup_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **review_code**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **review_progress**: `tool_use/memory_cookbook.ipynb`
+- **rgb_pattern**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **rise_to_power**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **risk_factors**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **risk_free_rate**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **rollercoaster_guidelines**: `misc/building_moderation_filter.ipynb`
+- **rouge_eval**: `capabilities/summarization/evaluation/tests.yaml`, `capabilities/summarization/evaluation/README.md`, `capabilities/summarization/evaluation/custom_evals/rouge_eval.py`
+- **rouge_score**: `capabilities/summarization/evaluation/custom_evals/rouge_eval.py`
+- **rouge_scorer**: `capabilities/summarization/evaluation/custom_evals/rouge_eval.py`
+- **route_key**: `patterns/agents/basic_workflows.ipynb`
+- **route_response**: `patterns/agents/basic_workflows.ipynb`
+- **route_ticket**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **router_query_engine**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **row_name**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **row_update**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **row_val**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **row_values**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **row_variable**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **rpds_py**: `uv.lock`
+- **ruff_cache**: `Makefile`, `.gitignore`
+- **run_all_checks**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **run_blocking_subagent**: `patterns/agents/prompts/research_lead_agent.md`
+- **run_conversation_loop**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`
+- **run_conversation_turn**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`
+- **run_evaluation**: `tool_evaluation/tool_evaluation.ipynb`
+- **run_forever**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **run_progressive_validation**: `scripts/validate_all_notebooks.py`
+- **run_session_1**: `tool_use/memory_demo/code_review_demo.py`
+- **run_session_2**: `tool_use/memory_demo/code_review_demo.py`
+- **run_session_3**: `tool_use/memory_demo/code_review_demo.py`
+- **run_sql**: `capabilities/text_to_sql/guide.ipynb`
+- **run_validation**: `scripts/validate_all_notebooks.py`
+- **runner_up**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **runway_impact**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **runway_months**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **runway_reduction_months**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **safe_divide**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **safety_tips**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **salary_by_year**: `capabilities/text_to_sql/data/results.csv`
+- **salary_expectation**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **salary_fit**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **salary_per_engineer**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **salary_ratio**: `capabilities/text_to_sql/guide.ipynb`
+- **sample_code**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **sample_data**: `misc/how_to_make_sql_queries.ipynb`, `skills/CLAUDE.md`, `skills/README.md`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`, `skills/notebooks/02_skills_financial_applications.ipynb` (and 2 more)
+- **sample_dataset**: `finetuning/finetuning_on_bedrock.ipynb`
+- **sample_one_token**: `misc/speculative_prompt_caching.ipynb`
+- **sample_rate**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **samples_to_write**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **saturating_sub**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **save_db**: `capabilities/classification/guide.ipynb`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`, `capabilities/contextual-embeddings/guide.ipynb`
+- **save_html**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **save_note**: `tool_use/tool_use_with_pydantic.ipynb`
+- **save_note_response**: `tool_use/tool_use_with_pydantic.ipynb`
+- **save_state**: `scripts/validate_all_notebooks.py`
+- **saved_tokens**: `tool_use/memory_demo/demo_helpers.py`
+- **savings_percentage**: `capabilities/contextual-embeddings/guide.ipynb`
+- **scenario_analysis**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **scenario_name**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **schema_data**: `capabilities/text_to_sql/evaluation/prompts.py`
+- **schema_info**: `capabilities/text_to_sql/evaluation/prompts.py`
+- **schema_str**: `misc/how_to_make_sql_queries.ipynb`
+- **scientific_explanation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **scientific_explanations**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **scientific_perspective**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **scientific_research**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **scientific_status**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **score_candidate**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **score_cols**: `capabilities/summarization/guide.ipynb`
+- **score_data**: `capabilities/summarization/guide.ipynb`
+- **score_map**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **scrape_urls**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **script_executions**: `claude_agent_sdk/chief_of_staff_agent/audit/script_usage_log.json`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **script_file**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **script_files**: `skills/skill_utils.py`
+- **script_match**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **script_module**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **script_path**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **script_usage_log**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **search**: `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`
+- **search_for**: `misc/using_citations.ipynb`
+- **search_label**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **search_quality**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **search_quality_reflection**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **search_query**: `third_party/WolframAlpha/using_llm_api.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **search_regex**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **search_result**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/MongoDB/rag_using_mongodb.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **search_results**: `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **search_results_to_string**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **search_term**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **search_tool**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **search_users**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **second_largest**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **second_text**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **second_thinking**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **secondary_colors**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **secondary_factors**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **secret_lines**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **secret_type**: `scripts/detect-secrets/plugins.py`, `.claude/skills/cookbook-audit/validate_notebook.py`
+- **sector_allocation**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **selected_prompt**: `patterns/agents/basic_workflows.ipynb`
+- **selected_voice**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **selection_range**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **selector_prompt**: `patterns/agents/basic_workflows.ipynb`
+- **self_driving_cars**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **semantic_count**: `capabilities/contextual-embeddings/guide.ipynb`
+- **semantic_percentage**: `capabilities/contextual-embeddings/guide.ipynb`
+- **semantic_results**: `capabilities/contextual-embeddings/guide.ipynb`
+- **semantic_weight**: `capabilities/contextual-embeddings/guide.ipynb`
+- **send_query**: `claude_agent_sdk/02_The_observability_agent.ipynb`, `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/research_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/agent.py` (and 1 more)
+- **send_text_to_user**: `tool_use/tool_choice.ipynb`
+- **sensitivity_analysis**: `skills/custom_skills/creating-financial-models/SKILL.md`, `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **sensitivity_results**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **sentence_audio**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **sentence_bleu**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **sentence_buffer**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **sentence_pattern**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **sentence_streaming_time_to_first_audio**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **sentence_transformers**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **sequence_of_events**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **server_tool_use**: `observability/usage_cost_api.ipynb`
+- **server_tools**: `observability/usage_cost_api.ipynb`
+- **service_name**: `finetuning/finetuning_on_bedrock.ipynb`, `capabilities/contextual-embeddings/contextual-rag-lambda-function/inference_adapter.py`
+- **service_tier**: `observability/usage_cost_api.ipynb`
+- **service_tiers**: `observability/usage_cost_api.ipynb`
+- **session_id**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **session_token**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **set**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **setUp**: `tool_use/tests/test_memory_tool.py`
+- **set_assumptions**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **set_colors**: `misc/using_citations.ipynb`
+- **set_field_names**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_font**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_has_shadow**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_historical_financials**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **set_hook**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_len**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_nonblocking**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_output_cols**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_simple_fullscreen**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_style**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **set_title**: `capabilities/text_to_sql/guide.ipynb`
+- **set_viewport**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **set_xticklabels**: `capabilities/classification/guide.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **set_xticks**: `capabilities/classification/guide.ipynb`, `capabilities/text_to_sql/guide.ipynb`
+- **set_ylabel**: `capabilities/text_to_sql/guide.ipynb`
+- **set_yticklabels**: `capabilities/classification/guide.ipynb`
+- **set_yticks**: `capabilities/classification/guide.ipynb`
+- **share_price**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **shareholders_equity**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **shares_outstanding**: `skills/custom_skills/creating-financial-models/dcf_model.py`, `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **shares_traded**: `third_party/LlamaIndex/Multi_Modal.ipynb`
+- **sharpe_ratio**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **show_date**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **show_slide_number**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **show_token_usage**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **shutil**: `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **signs_of_ready_compost**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **signs_someone_likes_you**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **similarity_boost**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **similarity_score**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **similarity_threshold**: `capabilities/classification/guide.ipynb`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/prompts.py`, `capabilities/retrieval_augmented_generation/guide.ipynb` (and 1 more)
+- **similarity_top_k**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **simple_calculation**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/audit/script_usage_log.json`, `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`
+- **simple_calculation.py**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`
+- **simple_classify**: `capabilities/classification/guide.ipynb`, `capabilities/classification/data/results.csv`, `capabilities/classification/evaluation/promptfooconfig.yaml`, `capabilities/classification/evaluation/prompts.py`
+- **simulate_conversation**: `misc/prompt_caching.ipynb`
+- **situate_context**: `capabilities/contextual-embeddings/guide.ipynb`
+- **size_bytes**: `tool_use/memory_demo/sample_code/data_processor_v1.py`, `skills/CLAUDE.md`, `skills/file_utils.py`, `skills/README.md`
+- **size_diff**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **size_kb**: `skills/file_utils.py`
+- **size_range**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **size_relation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **skill_dir**: `.claude/skills/cookbook-audit/validate_notebook.py`, `skills/skill_utils.py`
+- **skill_id**: `skills/CLAUDE.md`, `skills/README.md`, `skills/skill_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb` (and 1 more)
+- **skill_info**: `skills/skill_utils.py`
+- **skill_level**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **skill_md**: `skills/skill_utils.py`
+- **skill_path**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **skill_titles_to_create**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **skill_utils**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **skills_cookbook_plan**: `skills/CLAUDE.md`, `skills/.claude/settings.json`, `skills/.claude/hooks/session-start.sh`
+- **skills_required**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **skills_response**: `skills/skill_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **skills_to_cleanup**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **skincare_routine_order**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **skip_code_blocks**: `lychee.toml`
+- **skipped_edits**: `tool_use/memory_demo/demo_helpers.py`
+- **skull_length**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **slack_search**: `patterns/agents/prompts/research_lead_agent.md`
+- **slack_user_profile**: `patterns/agents/prompts/research_lead_agent.md`
+- **smart_format**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **sms_chatbot**: `tool_use/tool_choice.ipynb`
+- **snake_case**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **social_media_indicators**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **soft_cheese**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **soil_development**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **sort_values**: `capabilities/classification/guide.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **sorted_chunk_ids**: `capabilities/contextual-embeddings/guide.ipynb`
+- **sorted_citations**: `misc/using_citations.ipynb`
+- **sorted_sentences**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **sounddevice**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **soundex_keys**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **source_files**: `misc/speculative_prompt_caching.ipynb`
+- **source_information**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **spacing_after**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **special_provisions**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6-summary.txt`, `capabilities/summarization/data/sample-lease9-summary.txt`, `capabilities/summarization/data/sample-lease5-summary.txt`, `capabilities/summarization/data/sample-lease4-summary.txt` (and 2 more)
+- **special_tokens_map**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **specialized_applications**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **specific_functions**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **speculative_prompt_caching_demo**: `misc/speculative_prompt_caching.ipynb`
+- **speculative_total**: `misc/speculative_prompt_caching.ipynb`
+- **speculative_ttft**: `misc/speculative_prompt_caching.ipynb`
+- **speech_to_text**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **speed_of_light**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **sql_code**: `tool_use/memory_cookbook.ipynb`
+- **sql_query**: `misc/how_to_make_sql_queries.ipynb`
+- **sql_query_builder**: `tool_use/memory_cookbook.ipynb`
+- **sql_utils**: `capabilities/text_to_sql/evaluation/tests/utils.py`
+- **sqlite3**: `capabilities/text_to_sql/evaluation/prompts.py`, `capabilities/text_to_sql/evaluation/tests/utils.py`
+- **sqlite_master**: `capabilities/text_to_sql/evaluation/prompts.py`
+- **st_mtime**: `scripts/validate_all_notebooks.py`
+- **st_size**: `tool_use/memory_demo/sample_code/data_processor_v1.py`, `skills/skill_utils.py`
+- **stack_data**: `uv.lock`
+- **stack_overflow**: `multimodal/how_to_transcribe_text.ipynb`
+- **standard_contract**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **standard_deviation**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **standard_prompt_caching_demo**: `misc/speculative_prompt_caching.ipynb`
+- **standard_total**: `misc/speculative_prompt_caching.ipynb`
+- **standard_ttft**: `misc/speculative_prompt_caching.ipynb`
+- **start_block_index**: `misc/using_citations.ipynb`
+- **start_char_index**: `misc/using_citations.ipynb`
+- **start_index**: `multimodal/using_sub_agents.ipynb`
+- **start_line**: `tool_use/memory_tool.py`
+- **start_new_session**: `tool_use/memory_demo/code_review_demo.py`
+- **start_num**: `tool_use/memory_tool.py`
+- **start_page**: `misc/using_citations.ipynb`
+- **start_page_number**: `misc/using_citations.ipynb`
+- **start_playback**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **start_tag**: `multimodal/using_sub_agents.ipynb`
+- **start_time**: `observability/usage_cost_api.ipynb`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `misc/speculative_prompt_caching.ipynb`, `misc/prompt_caching.ipynb`, `coding/prompting_for_frontend_aesthetics.ipynb` (and 1 more)
+- **starting_at**: `observability/usage_cost_api.ipynb`
+- **starting_prompt**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **startup_experience**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **state_file**: `scripts/validate_all_notebooks.py`
+- **status_code**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `observability/usage_cost_api.ipynb`, `third_party/Deepgram/prerecorded_audio.ipynb`, `third_party/MongoDB/rag_using_mongodb.ipynb` (and 3 more)
+- **steps_to_start**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **stock_returns**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **stop_reason**: `tool_use/tool_choice.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/vision_with_tools.ipynb`, `tool_use/calculator_tool.ipynb` (and 19 more)
+- **stop_seq**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **stop_sequence**: `tool_use/tool_choice.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **stop_sequences**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`, `capabilities/classification/guide.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json` (and 6 more)
+- **store_true**: `scripts/validate_all_notebooks.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **str_replace**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **strategy_doc**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **stream_claude_and_synthesize_ws**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **stream_cls**: `capabilities/summarization/data/results.csv`
+- **stream_voice_assistant_websocket**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `third_party/ElevenLabs/README.md`
+- **streaming_time_to_first_token**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **streaming_tts_time_to_first_chunk**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **streaming_with_thinking**: `extended_thinking/extended_thinking.ipynb`
+- **strength_fact**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **strength_metric**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **strongest_insect**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **studies_and_tests**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **style_guide**: `.claude/skills/cookbook-audit/SKILL.md`
+- **sub_categories**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **sub_indent**: `tool_use/memory_cookbook.ipynb`
+- **sub_question_query_engine**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`
+- **sub_range**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **subagent_count_guidelines**: `patterns/agents/prompts/research_lead_agent.md`
+- **subagent_type**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **sublease_summary**: `capabilities/summarization/guide.ipynb`
+- **subprocess**: `scripts/validate_all_notebooks.py`, `.claude/skills/cookbook-audit/validate_notebook.py`
+- **subtitle_color**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **success_count**: `skills/file_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **success_green**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **success_rate**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/data_processor_v1.py`, `tool_use/memory_demo/sample_code/api_client_v1.py`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`
+- **suitable_for**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **summarize_long_document**: `capabilities/summarization/guide.ipynb`, `capabilities/summarization/data/results.csv`, `capabilities/summarization/evaluation/promptfooconfig.yaml`, `capabilities/summarization/evaluation/prompts.py`
+- **summarize_long_document_score**: `capabilities/summarization/guide.ipynb`
+- **summarized_doc**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **summarized_docs**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **summary_index**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **summary_indexed_vector_db**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`
+- **summary_parts**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **summary_query_engine**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **summary_stats**: `capabilities/summarization/guide.ipynb`
+- **summary_tool**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **sun_sign**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **support_routes**: `patterns/agents/basic_workflows.ipynb`
+- **support_tickets**: `skills/sample_data/quarterly_metrics.json`
+- **supporters_argue**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **supporting_platforms**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **swap_buffers**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **swap_damage**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **sync_backdoor**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **synth_eval_prompt_ready**: `misc/generate_test_cases.ipynb`
+- **synth_test_data_prompt_template_with_example**: `misc/generate_test_cases.ipynb`
+- **synth_test_data_prompt_template_without_example**: `misc/generate_test_cases.ipynb`
+- **synthesized_text**: `patterns/agents/prompts/citations_agent.md`
+- **synthetic_materials**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **sys**: `tool_use/memory_demo/code_review_demo.py`, `scripts/validate_notebooks.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`, `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py` (and 2 more)
+- **sys_platform**: `uv.lock`
+- **syscall_numbers**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **system_clock**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **system_message**: `misc/prompt_caching.ipynb`
+- **system_prompt**: `tool_use/tool_choice.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `coding/prompting_for_frontend_aesthetics.ipynb`, `patterns/agents/util.py`, `patterns/agents/orchestrator_workers.ipynb` (and 5 more)
+- **table_info**: `misc/how_to_make_sql_queries.ipynb`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **table_name**: `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **table_setting_guide**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **table_style**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **talent_scorer**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/chief_of_staff_agent/agent.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/agents/recruiter.md`
+- **target_audience**: `patterns/agents/orchestrator_workers.ipynb`
+- **target_bytes**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **target_os**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **target_reg**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **target_salary**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **target_tone**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **target_value**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **task_description**: `patterns/agents/orchestrator_workers.ipynb`
+- **task_index**: `tool_evaluation/tool_evaluation.ipynb`
+- **task_info**: `patterns/agents/orchestrator_workers.ipynb`
+- **task_queues**: `capabilities/retrieval_augmented_generation/data/retrieval_results.json`
+- **task_type**: `patterns/agents/orchestrator_workers.ipynb`
+- **tasks_xml**: `patterns/agents/orchestrator_workers.ipynb`
+- **tax_rate**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **team_growth**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **tearDown**: `tool_use/tests/test_memory_tool.py`
+- **tech_match**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **tech_news**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **tech_skills_match**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **tech_stack**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **technical_skills**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **technique_name**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **technological_impact**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **technology_requirements**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **teeth_size**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **temp_dir**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **temp_md**: `.github/workflows/links.yml`
+- **temperature_regulation**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **tempfile**: `tool_use/tests/test_memory_tool.py`
+- **term_and_rent**: `capabilities/summarization/data/results.csv`, `capabilities/summarization/data/sample-lease6-summary.txt`, `capabilities/summarization/data/sample-lease9-summary.txt`, `capabilities/summarization/data/sample-lease5-summary.txt`, `capabilities/summarization/data/sample-lease4-summary.txt` (and 2 more)
+- **terminal_discount**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **terminal_fcf**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **terminal_growth**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **terminal_method**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **terminal_percent**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **terminal_value**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **test_above_average_salary**: `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **test_ascii_shift**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_average_salary**: `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **test_binary**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_braille**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_brandon**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_budget_allocation**: `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **test_caesar**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_clear_all_memory**: `tool_use/tests/test_memory_tool.py`
+- **test_connection**: `observability/usage_cost_api.ipynb`
+- **test_content**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **test_create_file**: `tool_use/tests/test_memory_tool.py`
+- **test_create_file_in_subdirectory**: `tool_use/tests/test_memory_tool.py`
+- **test_create_overwrites_existing_file**: `tool_use/tests/test_memory_tool.py`
+- **test_create_requires_file_extension**: `tool_use/tests/test_memory_tool.py`
+- **test_db**: `misc/how_to_make_sql_queries.ipynb`
+- **test_delete_cannot_delete_root**: `tool_use/tests/test_memory_tool.py`
+- **test_delete_directory**: `tool_use/tests/test_memory_tool.py`
+- **test_delete_file**: `tool_use/tests/test_memory_tool.py`
+- **test_delete_nonexistent_path**: `tool_use/tests/test_memory_tool.py`
+- **test_df**: `capabilities/classification/guide.ipynb`
+- **test_dir**: `tool_use/tests/test_memory_tool.py`
+- **test_dna**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_dtmf**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_employee_count**: `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **test_employee_details**: `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **test_galactic**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_hexadecimal**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_hierarchical_query**: `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **test_insert_at_beginning**: `tool_use/tests/test_memory_tool.py`
+- **test_insert_at_end**: `tool_use/tests/test_memory_tool.py`
+- **test_insert_in_middle**: `tool_use/tests/test_memory_tool.py`
+- **test_insert_invalid_line**: `tool_use/tests/test_memory_tool.py`
+- **test_json_problem**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_label**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_main**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **test_missing_required_parameters**: `tool_use/tests/test_memory_tool.py`
+- **test_morse_code**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_multi_tap**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_output**: `CONTRIBUTING.md`, `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_outputs**: `.gitignore`, `.github/workflows/notebook-quality.yml`
+- **test_param**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_path_validation_allows_valid_paths**: `tool_use/tests/test_memory_tool.py`
+- **test_path_validation_prevents_traversal_dotdot**: `tool_use/tests/test_memory_tool.py`
+- **test_path_validation_prevents_traversal_encoded**: `tool_use/tests/test_memory_tool.py`
+- **test_path_validation_requires_memories_prefix**: `tool_use/tests/test_memory_tool.py`
+- **test_prompt**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **test_rename_destination_exists**: `tool_use/tests/test_memory_tool.py`
+- **test_rename_file**: `tool_use/tests/test_memory_tool.py`
+- **test_rename_source_not_found**: `tool_use/tests/test_memory_tool.py`
+- **test_rename_to_subdirectory**: `tool_use/tests/test_memory_tool.py`
+- **test_response**: `skills/notebooks/01_skills_introduction.ipynb`
+- **test_simple_query**: `capabilities/text_to_sql/evaluation/promptfooconfig.yaml`
+- **test_skill**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **test_str_replace_file_not_found**: `tool_use/tests/test_memory_tool.py`
+- **test_str_replace_multiple_occurrences**: `tool_use/tests/test_memory_tool.py`
+- **test_str_replace_string_not_found**: `tool_use/tests/test_memory_tool.py`
+- **test_str_replace_success**: `tool_use/tests/test_memory_tool.py`
+- **test_univariatefeatureselector**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **test_unknown_command**: `tool_use/tests/test_memory_tool.py`
+- **test_uuencode**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **test_values**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **test_view_directory_with_files**: `tool_use/tests/test_memory_tool.py`
+- **test_view_empty_directory**: `tool_use/tests/test_memory_tool.py`
+- **test_view_file_with_line_numbers**: `tool_use/tests/test_memory_tool.py`
+- **test_view_file_with_range**: `tool_use/tests/test_memory_tool.py`
+- **test_view_nonexistent_path**: `tool_use/tests/test_memory_tool.py`
+- **test_weight**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **text_blocks**: `extended_thinking/extended_thinking.ipynb`
+- **text_color**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **text_delta**: `extended_thinking/extended_thinking.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json` (and 2 more)
+- **text_instances**: `misc/using_citations.ipynb`
+- **text_stream**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`, `misc/speculative_prompt_caching.ipynb`, `coding/prompting_for_frontend_aesthetics.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb` (and 5 more)
+- **text_to_embed**: `capabilities/contextual-embeddings/guide.ipynb`
+- **text_to_find**: `misc/using_citations.ipynb`
+- **text_to_speech**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **text_to_sql**: `capabilities/README.md`
+- **texts_to_embed**: `capabilities/contextual-embeddings/guide.ipynb`
+- **textwrap**: `capabilities/classification/evaluation/prompts.py`
+- **think_about_source_quality**: `patterns/agents/prompts/research_subagent.md`
+- **thinking_block_preservation_example**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **thinking_blocks**: `extended_thinking/extended_thinking_with_tool_use.ipynb`, `extended_thinking/extended_thinking.ipynb`
+- **thinking_budgets**: `extended_thinking/extended_thinking.ipynb`
+- **thinking_delta**: `extended_thinking/extended_thinking.ipynb`
+- **thinking_tokens**: `extended_thinking/extended_thinking.ipynb`
+- **third_party**: `README.md`, `third_party/ElevenLabs/README.md`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `third_party/VoyageAI/how_to_create_embeddings.md`
+- **thought_process**: `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/prompts.py`
+- **thread_safety**: `tool_use/memory_cookbook.ipynb`
+- **threading**: `tool_use/memory_demo/sample_code/data_processor_v1.py`, `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **ticket_contents**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **tight_layout**: `capabilities/classification/guide.ipynb`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/summarization/guide.ipynb`
+- **time**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **time_frame**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **time_period**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **time_taken**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **time_to_finish**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **time_to_first_audio**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **time_to_impact**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **time_to_market**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **time_tool**: `tool_use/parallel_tools.ipynb`
+- **title_area**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **title_bar**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **title_color**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **title_line**: `misc/using_citations.ipynb`
+- **title_slide**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **to_append**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **to_csv**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **to_data_stream**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **to_dict**: `third_party/MongoDB/rag_using_mongodb.ipynb`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **to_json**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **to_le_bytes**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **to_pandas**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **to_str**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **to_string**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **to_upsert**: `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **token_budget**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **token_counting_example**: `extended_thinking/extended_thinking.ipynb`
+- **token_counts**: `capabilities/contextual-embeddings/guide.ipynb`
+- **token_lock**: `capabilities/contextual-embeddings/guide.ipynb`
+- **tokenizer_config**: `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`, `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`, `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **tone_keywords**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **tone_matches**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **tone_prompt**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **tone_scores**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **tone_v**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **tone_w**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **tool_block**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **tool_calls**: `tool_evaluation/tool_evaluation.ipynb`
+- **tool_choice**: `tool_use/tool_choice.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/extracting_structured_json.ipynb`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json` (and 4 more)
+- **tool_desc**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **tool_description**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **tool_duration**: `tool_evaluation/tool_evaluation.ipynb`
+- **tool_id**: `claude_agent_sdk/utils/agent_visualizer.py`
+- **tool_input**: `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `third_party/Pinecone/claude_3_rag_agent.ipynb` (and 3 more)
+- **tool_inputs**: `tool_use/tool_choice.ipynb`, `tool_use/vision_with_tools.ipynb`
+- **tool_metrics**: `tool_evaluation/tool_evaluation.ipynb`
+- **tool_name**: `tool_use/tool_choice.ipynb`, `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/vision_with_tools.ipynb` (and 7 more)
+- **tool_names**: `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **tool_output**: `tool_use/extracting_structured_json.ipynb`
+- **tool_response**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`, `tool_evaluation/tool_evaluation.ipynb`
+- **tool_result**: `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `tool_use/memory_demo/demo_helpers.py` (and 13 more)
+- **tool_results**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/demo_helpers.py`, `tool_use/memory_demo/code_review_demo.py`
+- **tool_start_ts**: `tool_evaluation/tool_evaluation.ipynb`
+- **tool_usage_log**: `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`
+- **tool_use**: `README.md`, `.gitignore`, `tool_use/tool_choice.ipynb`, `tool_use/memory_cookbook.ipynb`, `tool_use/parallel_tools.ipynb` (and 23 more)
+- **tool_use_block**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **tool_use_blocks**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **tool_use_id**: `tool_use/parallel_tools.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `tool_use/memory_demo/demo_helpers.py` (and 8 more)
+- **tool_use_with_thinking**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **tool_used**: `claude_agent_sdk/chief_of_staff_agent/audit/script_usage_log.json`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/script-usage-logger.py`
+- **tool_uses**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/code_review_demo.py`
+- **top_doc_id**: `capabilities/summarization/guide.ipynb`
+- **top_examples**: `capabilities/classification/guide.ipynb`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`
+- **top_holdings**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **top_indices**: `capabilities/classification/guide.ipynb`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py` (and 1 more)
+- **top_k**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`, `extended_thinking/extended_thinking.ipynb`, `capabilities/summarization/guide.ipynb`
+- **top_n**: `capabilities/contextual-embeddings/guide.ipynb`
+- **top_notes**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **top_p**: `extended_thinking/extended_thinking.ipynb`
+- **top_products**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **top_results**: `capabilities/contextual-embeddings/guide.ipynb`
+- **tornado_analysis**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **tornado_data**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **total_assets**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **total_batches**: `scripts/validate_all_notebooks.py`
+- **total_burn**: `claude_agent_sdk/chief_of_staff_agent/scripts/financial_forecast.py`
+- **total_cache_creation**: `observability/usage_cost_api.ipynb`
+- **total_cache_reads**: `observability/usage_cost_api.ipynb`
+- **total_carbs**: `tool_use/vision_with_tools.ipynb`
+- **total_chunks**: `capabilities/contextual-embeddings/guide.ipynb`
+- **total_cost_minor_units**: `observability/usage_cost_api.ipynb`
+- **total_cost_usd**: `observability/usage_cost_api.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py`
+- **total_debt**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **total_debt_service**: `skills/custom_skills/analyzing-financial-statements/calculate_ratios.py`
+- **total_duration**: `tool_evaluation/tool_evaluation.ipynb`
+- **total_fat**: `tool_use/vision_with_tools.ipynb`
+- **total_files**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **total_improvement**: `misc/speculative_prompt_caching.ipynb`
+- **total_input_tokens**: `tool_use/memory_demo/code_review_demo.py`, `observability/usage_cost_api.ipynb`, `misc/prompt_caching.ipynb`
+- **total_lines**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **total_mb**: `skills/file_utils.py`
+- **total_monthly_increase**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **total_new_customers**: `skills/sample_data/quarterly_metrics.json`
+- **total_output**: `observability/usage_cost_api.ipynb`
+- **total_processed**: `tool_use/memory_demo/sample_code/data_processor_v1.py`
+- **total_pv_fcf**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **total_queries**: `capabilities/contextual-embeddings/guide.ipynb`
+- **total_questions**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **total_responses**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/api_client_v1.py`
+- **total_results**: `tool_use/memory_cookbook.ipynb`, `tool_use/memory_demo/sample_code/web_scraper_v1.py`, `capabilities/contextual-embeddings/guide.ipynb`
+- **total_return**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **total_return_percent**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **total_revenue**: `skills/sample_data/quarterly_metrics.json`
+- **total_runway**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`
+- **total_runway_dollars**: `claude_agent_sdk/chief_of_staff_agent/CLAUDE.md`, `claude_agent_sdk/chief_of_staff_agent/scripts/simple_calculation.py`
+- **total_score**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`, `capabilities/contextual-embeddings/guide.ipynb`
+- **total_semantic_count**: `capabilities/contextual-embeddings/guide.ipynb`
+- **total_size**: `skills/file_utils.py`, `skills/skill_utils.py`
+- **total_size_mb**: `skills/skill_utils.py`
+- **total_skills**: `skills/notebooks/03_skills_custom_development.ipynb`
+- **total_time**: `misc/speculative_prompt_caching.ipynb`
+- **total_tokens**: `observability/usage_cost_api.ipynb`, `third_party/VoyageAI/how_to_create_embeddings.md`, `claude_agent_sdk/utils/agent_visualizer.py`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json` (and 2 more)
+- **total_tool_calls**: `tool_evaluation/tool_evaluation.ipynb`
+- **total_uncached_input**: `observability/usage_cost_api.ipynb`
+- **total_value**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **total_vector_count**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/Pinecone/rag_using_pinecone.ipynb`
+- **total_web_searches**: `observability/usage_cost_api.ipynb`
+- **traceback**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **track_report**: `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`
+- **traditional_claims**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **traditional_methods**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **traditional_use**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **train_df**: `capabilities/classification/guide.ipynb`
+- **training_aids**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **transcribe_audio**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **transcribe_file**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **transcript_file**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **transcription_file**: `third_party/Deepgram/prerecorded_audio.ipynb`
+- **transcription_time**: `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **transformed_dataset**: `capabilities/contextual-embeddings/guide.ipynb`
+- **treatment_methods**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **tree_mut**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **tree_summarize**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **trend_analysis**: `skills/custom_skills/analyzing-financial-statements/interpret_ratios.py`
+- **true_positives**: `capabilities/retrieval_augmented_generation/guide.ipynb`, `capabilities/retrieval_augmented_generation/evaluation/eval_retrieval.py`
+- **true_summary**: `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **truncate_page_content**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **truncate_to_n_tokens**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **try_trigger_generation**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **ttft_improvement**: `misc/speculative_prompt_caching.ipynb`
+- **tuned_qa**: `.gitignore`
+- **two_way_sensitivity**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **type_code**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **type_traits**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **typer_slim**: `uv.lock`
+- **types_or**: `.pre-commit-config.yaml`
+- **typical_applications**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **typing_extensions**: `uv.lock`
+- **typing_inspection**: `uv.lock`
+- **uber_docs**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **uber_engine**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **uber_index**: `third_party/LlamaIndex/SubQuestion_Query_Engine.ipynb`, `third_party/LlamaIndex/ReAct_Agent.ipynb`
+- **uncached_input_tokens**: `observability/usage_cost_api.ipynb`
+- **undiscovered_species**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **unicode_width**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **unique_file_ids**: `skills/file_utils.py`
+- **units_sold**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`, `capabilities/retrieval_augmented_generation/data/anthropic_summary_indexed_docs.json`, `capabilities/retrieval_augmented_generation/data/anthropic_docs.json`
+- **unittest**: `tool_use/tests/test_memory_tool.py`
+- **unrealized_gain**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **unschedule_window**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **unusual_or_notable_clauses**: `capabilities/summarization/data/results.csv`
+- **unwrap_or**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **update_config**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **update_existing_params**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **update_func**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **update_function**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **updated_at**: `skills/skill_utils.py`, `skills/notebooks/03_skills_custom_development.ipynb`
+- **upload_file**: `finetuning/finetuning_on_bedrock.ipynb`
+- **uri_template**: `uv.lock`
+- **us_national**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **usage_data**: `observability/usage_cost_api.ipynb`
+- **usage_report**: `observability/usage_cost_api.ipynb`
+- **usage_response**: `observability/usage_cost_api.ipynb`
+- **use_async**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`
+- **use_available_internal_tools**: `patterns/agents/prompts/research_lead_agent.md`
+- **use_github**: `claude_agent_sdk/observability_agent/agent.py`
+- **use_interesting_fonts**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **use_parallel_tool_calls**: `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`
+- **use_stemmer**: `capabilities/summarization/evaluation/custom_evals/rouge_eval.py`
+- **user_comments**: `misc/building_moderation_filter.ipynb`
+- **user_content**: `misc/building_evals.ipynb`
+- **user_generated_content**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **user_id**: `tool_use/memory_demo/sample_code/sql_query_builder.py`
+- **user_input**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **user_message**: `tool_use/tool_choice.ipynb`, `tool_use/tool_use_with_pydantic.ipynb`, `tool_use/customer_service_agent.ipynb`, `tool_use/calculator_tool.ipynb`, `tool_use/memory_demo/code_review_demo.py` (and 2 more)
+- **user_msg**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **user_post**: `misc/building_moderation_filter.ipynb`
+- **user_prompt**: `coding/prompting_for_frontend_aesthetics.ipynb`
+- **user_query**: `tool_use/tool_choice.ipynb`, `third_party/MongoDB/rag_using_mongodb.ipynb`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/data/results.csv`, `capabilities/text_to_sql/evaluation/promptfooconfig.yaml` (and 3 more)
+- **user_question**: `misc/speculative_prompt_caching.ipynb`
+- **user_text**: `misc/building_moderation_filter.ipynb`
+- **user_turns_processed**: `misc/prompt_caching.ipynb`
+- **using_sub_agents**: `README.md`, `multimodal/using_sub_agents.ipynb`
+- **utm_campaign**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **utm_content**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **utm_medium**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **utm_source**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **utm_term**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **valid_models**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **validate**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **validate_all_notebooks**: `scripts/validate_all_notebooks.py`
+- **validate_brand**: `skills/custom_skills/applying-brand-guidelines/SKILL.md`
+- **validate_brand_name**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **validate_colors**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`, `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **validate_fonts**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **validate_notebook**: `scripts/validate_all_notebooks.py`, `scripts/validate_notebooks.py`, `.claude/skills/cookbook-audit/validate_notebook.py`, `.claude/skills/cookbook-audit/SKILL.md`
+- **validate_notebooks**: `.pre-commit-config.yaml`, `CONTRIBUTING.md`, `.github/workflows/notebook-quality.yml`
+- **validate_skill_directory**: `skills/skill_utils.py`
+- **validate_tone**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **validation_output**: `.github/workflows/notebook-quality.yml`
+- **valuation_results**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **value_per_share**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **value_type**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **values_size**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **var_info**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **var_match**: `misc/generate_test_cases.ipynb`
+- **var_name**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **variable_dict**: `misc/generate_test_cases.ipynb`
+- **variable_name**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **variable_string**: `misc/metaprompt.ipynb`
+- **variable_update**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **variable_updates**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **variable_values**: `misc/metaprompt.ipynb`
+- **varies_by_country**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **vector_count**: `third_party/Pinecone/claude_3_rag_agent.ipynb`
+- **vector_db**: `capabilities/classification/guide.ipynb`, `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/guide.ipynb`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/guide.ipynb` (and 2 more)
+- **vector_index**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`, `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **vector_query_engine**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **vector_search**: `third_party/MongoDB/rag_using_mongodb.ipynb`
+- **vector_tool**: `third_party/LlamaIndex/Router_Query_Engine.ipynb`, `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **vehicle_form**: `multimodal/how_to_transcribe_text.ipynb`
+- **velocity_increase**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **velocity_increase_percent**: `claude_agent_sdk/chief_of_staff_agent/scripts/hiring_impact.py`
+- **verbose_patterns**: `.claude/skills/cookbook-audit/validate_notebook.py`
+- **verify_output_result**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **version_info**: `skills/skill_utils.py`, `skills/notebooks/01_skills_introduction.ipynb`
+- **version_major**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`
+- **version_minor**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `third_party/LlamaIndex/Basic_RAG_With_LlamaIndex.ipynb`
+- **versions_response**: `skills/skill_utils.py`
+- **view_of_self**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **view_range**: `tool_use/memory_tool.py`, `tool_use/tests/test_memory_tool.py`
+- **violation_penalty**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **visible_len**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **visual_bell_rect**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **visualize_citations**: `misc/using_citations.ipynb`
+- **visualize_conversation**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `claude_agent_sdk/01_The_chief_of_staff_agent.ipynb`, `claude_agent_sdk/utils/agent_visualizer.py`
+- **visualize_raw_response**: `misc/using_citations.ipynb`
+- **voice_id**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`, `third_party/ElevenLabs/low_latency_stt_claude_tts.ipynb`
+- **voice_projection**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **voice_settings**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **voyage_api_key**: `third_party/Pinecone/claude_3_rag_agent.ipynb`, `capabilities/contextual-embeddings/guide.ipynb`
+- **voyage_client**: `capabilities/contextual-embeddings/guide.ipynb`
+- **voyageai**: `capabilities/classification/evaluation/vectordb.py`, `capabilities/text_to_sql/evaluation/vectordb.py`, `capabilities/retrieval_augmented_generation/evaluation/vectordb.py`
+- **wacc_components**: `skills/custom_skills/creating-financial-models/dcf_model.py`
+- **wait_until_done**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **warm_up**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **warm_up_queries**: `capabilities/contextual-embeddings/guide.ipynb`
+- **warning_amber**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **warning_issues**: `scripts/validate_all_notebooks.py`
+- **warning_penalty**: `skills/custom_skills/applying-brand-guidelines/validate_brand.py`
+- **warning_types**: `scripts/validate_all_notebooks.py`
+- **wasi_logging_func**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **water_management**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **wavfile**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **wchar_t**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **weak_ai**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **weather_data**: `extended_thinking/extended_thinking_with_tool_use.ipynb`
+- **weather_tool**: `tool_use/parallel_tools.ipynb`
+- **web_fetch**: `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`
+- **web_search**: `tool_use/tool_choice.ipynb`, `patterns/agents/prompts/research_lead_agent.md`, `patterns/agents/prompts/research_subagent.md`
+- **web_search_requests**: `observability/usage_cost_api.ipynb`
+- **web_search_tool**: `tool_use/tool_choice.ipynb`
+- **web_searches**: `observability/usage_cost_api.ipynb`
+- **websocket**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **websocket_client**: `uv.lock`
+- **weighted_output**: `skills/custom_skills/creating-financial-models/sensitivity_analysis.py`
+- **weighted_scores**: `claude_agent_sdk/chief_of_staff_agent/scripts/decision_matrix.py`
+- **what_to_avoid**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **when_to_consider**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **when_to_seek_medical_attention**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **widespread_use**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **wiki_summary**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **wiki_text**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **wiki_title**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **wiki_titles**: `third_party/LlamaIndex/Multi_Document_Agents.ipynb`
+- **wikipedia_prompt**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **wikipedia_search_tool**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **will_smith**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **wire_format**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`
+- **with_key**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **with_seed**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **wolfram_alpha**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **wolfram_alpha_query**: `third_party/WolframAlpha/using_llm_api.ipynb`
+- **word_count**: `claude_agent_sdk/chief_of_staff_agent/audit/report_history.json`, `claude_agent_sdk/chief_of_staff_agent/.claude/hooks/report-tracker.py`
+- **word_freq**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **word_priority**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **word_tokenize**: `capabilities/summarization/evaluation/custom_evals/bleu_eval.py`
+- **work_interval**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **workbook_config**: `skills/custom_skills/applying-brand-guidelines/apply_brand.py`
+- **worker_content**: `patterns/agents/orchestrator_workers.ipynb`
+- **worker_input**: `patterns/agents/orchestrator_workers.ipynb`
+- **worker_prompt**: `patterns/agents/orchestrator_workers.ipynb`
+- **worker_response**: `patterns/agents/orchestrator_workers.ipynb`
+- **worker_results**: `patterns/agents/orchestrator_workers.ipynb`
+- **workflow_dispatch**: `.github/workflows/claude-model-check.yml`, `.github/workflows/links.yml`, `.github/workflows/claude-notebook-review.yml`, `.github/workflows/claude-link-review.yml`
+- **workspace_id**: `observability/usage_cost_api.ipynb`
+- **worst_provider**: `capabilities/retrieval_augmented_generation/guide.ipynb`
+- **wrap_search_results**: `third_party/Wikipedia/wikipedia-search-cookbook.ipynb`
+- **wrapping_sub**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **write_function_argument**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **write_mem**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **write_output_to_s3**: `capabilities/contextual-embeddings/contextual-rag-lambda-function/s3_adapter.py`
+- **write_reg**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **write_return_address**: `capabilities/contextual-embeddings/data/evaluation_set.jsonl`, `capabilities/contextual-embeddings/data/codebase_chunks.json`
+- **write_text**: `tool_use/memory_tool.py`
+- **writing_guidelines**: `patterns/agents/prompts/research_lead_agent.md`
+- **ws_connected**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **ws_finished**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **ws_thread**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **ws_url**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **xi_api_key**: `third_party/ElevenLabs/stream_voice_assistant_websocket.py`
+- **y_pred**: `capabilities/classification/guide.ipynb`
+- **y_test**: `capabilities/classification/guide.ipynb`
+- **y_true**: `capabilities/classification/guide.ipynb`
+- **year_recorded**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **year_summary**: `skills/sample_data/quarterly_metrics.json`
+- **year_to_date_return**: `skills/sample_data/portfolio_holdings.json`, `skills/notebooks/02_skills_financial_applications.ipynb`
+- **years_ago**: `finetuning/datasets/json_mode_dataset.jsonl`
+- **years_experience**: `claude_agent_sdk/chief_of_staff_agent/scripts/talent_scorer.py`
+- **your_anthropic_api_key_here**: `third_party/ElevenLabs/.env.example`
+- **your_api_key**: `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **your_api_key_here**: `tool_use/.env.example`, `extended_thinking/extended_thinking_with_tool_use.ipynb`, `capabilities/retrieval_augmented_generation/data/end_to_end_results.json`
+- **your_elevenlabs_api_key_here**: `third_party/ElevenLabs/README.md`, `third_party/ElevenLabs/.env.example`
+- **your_key**: `.claude/skills/cookbook-audit/SKILL.md`
+- **your_key_here**: `claude_agent_sdk/00_The_one_liner_research_agent.ipynb`, `.claude/skills/cookbook-audit/style_guide.md`
+- **yoy_growth**: `skills/notebooks/02_skills_financial_applications.ipynb`
+- **zero_division**: `capabilities/classification/guide.ipynb`
+- **✅ Correct**: `skills/CLAUDE.md`
+- **✅ Correct (per-request)**: `skills/CLAUDE.md`
+- **❌ Wrong**: `skills/CLAUDE.md`
+- **❌ Wrong (affects all requests)**: `skills/CLAUDE.md`
+- **💼 [Notebook 2: Financial Applications](notebooks/02_skills_financial_applications.ipynb)**: `skills/README.md`
+- **📚 [Notebook 1: Introduction to Skills](notebooks/01_skills_introduction.ipynb)**: `skills/README.md`
+- **🔧 [Notebook 3: Custom Skills Development](notebooks/03_skills_custom_development.ipynb)**: `skills/README.md`
+
+---
+*Generated by Repo Book Generator v1.0.0*

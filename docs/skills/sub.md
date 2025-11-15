@@ -1,0 +1,208 @@
+# Keywords Summary: skills
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **1. SDK Version**: Found in CLAUDE.md
+- **2. Beta Namespace Required**: Found in CLAUDE.md
+- **3. Beta Headers Placement**: Found in CLAUDE.md
+- **4. File ID Extraction**: Found in CLAUDE.md
+- **5. Files API Response Objects**: Found in CLAUDE.md
+- **6. Jupyter Kernel Selection**: Found in CLAUDE.md
+- **7. Module Reload Required**: Found in CLAUDE.md
+- **8. Document Generation Times**: Found in CLAUDE.md
+- **ALL**: Found in CLAUDE.md
+- **ANTHROPIC_API_KEY**: Found in CLAUDE.md, README.md, .env.example
+- **ANTHROPIC_BASE_URL**: Found in CLAUDE.md
+- **ANTHROPIC_MODEL**: Found in .env.example
+- **API**: Found in CLAUDE.md, file_utils.py, README.md, skill_utils.py, .env.example
+- **API Configuration**: Found in README.md
+- **Acknowledgments**: Found in README.md
+- **Adding a New Notebook Section**: Found in CLAUDE.md
+- **Anthropic**: Found in file_utils.py, skill_utils.py
+- **Architecture Overview**: Found in CLAUDE.md
+- **Built-in Skills Reference**: Found in README.md
+- **CONTRIBUTING**: Found in README.md
+- **CSV**: Found in CLAUDE.md, README.md
+- **Check outputs directory for generated files**: Found in CLAUDE.md
+- **Claude Skills Cookbook 🚀**: Found in README.md
+- **Common Issues**: Found in README.md
+- **Common Tasks**: Found in CLAUDE.md
+- **Common Use Cases**: Found in README.md
+- **Community & Support**: Found in README.md
+- **Configure API key**: Found in CLAUDE.md
+- **Contributing**: Found in README.md
+- **Cookbook Structure**: Found in README.md
+- **Create and activate virtual environment**: Found in CLAUDE.md
+- **Creating Custom Skills**: Found in README.md
+- **Creating Sample Data**: Found in CLAUDE.md
+- **Data Analysis**: Found in README.md
+- **Debugging API Errors**: Found in CLAUDE.md
+- **Delete a file**: Found in README.md
+- **Development Gotchas**: Found in CLAUDE.md
+- **Directory Structure**: Found in CLAUDE.md
+- **Document Automation**: Found in README.md
+- **Documentation**: Found in README.md
+- **Download file content (binary)**: Found in README.md
+- **Edit .env and add your ANTHROPIC_API_KEY**: Found in CLAUDE.md, README.md
+- **Environment Setup**: Found in CLAUDE.md
+- **Environment Variables**: Found in CLAUDE.md
+- **Example: Creating and Downloading an Excel File**: Found in README.md
+- **FAQ**: Found in README.md
+- **FileMetadata**: Found in CLAUDE.md
+- **FileMetadata fields: id, filename, size_bytes (not size), mime_type, created_at, type, downloadable**: Found in CLAUDE.md
+- **Files API Methods**: Found in README.md
+- **Financial Reporting**: Found in README.md
+- **Get file metadata**: Found in README.md
+- **GitHub**: Found in README.md
+- **HTTP**: Found in requirements.txt
+- **How It Works**: Found in README.md
+- **IDE**: Found in .gitignore
+- **Install dependencies (MUST use local whl for Skills support)**: Found in CLAUDE.md
+- **Installation**: Found in README.md
+- **JSON**: Found in CLAUDE.md, file_utils.py
+- **JupyterLab**: Found in README.md
+- **Key Features**: Found in README.md
+- **Key Technical Details**: Found in CLAUDE.md
+- **LICENSE**: Found in README.md
+- **Launch Jupyter**: Found in CLAUDE.md
+- **License**: Found in README.md
+- **List all files**: Found in README.md
+- **MIT**: Found in README.md
+- **MUST**: Found in CLAUDE.md
+- **Make sure to select the venv kernel in VSCode: Cmd+Shift+P → "Python: Select Interpreter"**: Found in CLAUDE.md
+- **OUTPUT_PATH**: Found in .env.example
+- **Optional**: Found in file_utils.py, skill_utils.py
+- **Or use VSCode with Jupyter extension**: Found in CLAUDE.md
+- **PDF**: Found in CLAUDE.md, README.md
+- **Path**: Found in file_utils.py, skill_utils.py
+- **Performance Tips**: Found in README.md
+- **PowerPoint**: Found in CLAUDE.md, README.md
+- **Prerequisites**: Found in README.md
+- **Project Overview**: Found in CLAUDE.md
+- **Project Structure**: Found in README.md
+- **Project-Specific Notes**: Found in CLAUDE.md
+- **Quick Start**: Found in README.md
+- **Quick Start Commands**: Found in CLAUDE.md
+- **README**: Found in README.md
+- **REFERENCE**: Found in skill_utils.py
+- **REQUIRED**: Found in CLAUDE.md
+- **Resources**: Found in CLAUDE.md, README.md
+- **Restart Jupyter kernel after installation if upgrading!**: Found in CLAUDE.md
+- **Running Notebooks**: Found in CLAUDE.md
+- **SDK**: Found in CLAUDE.md, README.md, requirements.txt
+- **SKILL**: Found in README.md, skill_utils.py
+- **SKILLS_STORAGE_PATH**: Found in .env.example
+- **Sample Data**: Found in README.md
+- **Skills Cookbook - Claude Code Guide**: Found in CLAUDE.md
+- **Step 1: Use a skill to create a file**: Found in README.md
+- **Step 2: Extract file_id from the response**: Found in README.md
+- **Step 3: Download the file using Files API**: Found in README.md
+- **Support Articles**: Found in README.md
+- **Testing & Verification**: Found in CLAUDE.md
+- **Testing Checklist**: Found in CLAUDE.md
+- **Testing File Download**: Found in CLAUDE.md
+- **Troubleshooting**: Found in README.md
+- **Use file_utils.extract_file_ids() - handles beta response structure**: Found in CLAUDE.md
+- **ValueError**: Found in README.md, skill_utils.py
+- **Verify environment and SDK version**: Found in CLAUDE.md
+- **WIP**: Found in CLAUDE.md
+- **What are Skills?**: Found in README.md
+- **Working with Generated Files**: Found in README.md
+- **YAML**: Found in skill_utils.py
+- **anthropic_skill**: Found in skill_utils.py
+- **api_key**: Found in file_utils.py, README.md, skill_utils.py
+- **bash_code_execution_tool_result**: Found in CLAUDE.md, file_utils.py
+- **brand_guidelines**: Found in README.md
+- **budget_template**: Found in README.md
+- **code_execution**: Found in CLAUDE.md, README.md, skill_utils.py
+- **create_skill**: Found in skill_utils.py
+- **create_skill_version**: Found in skill_utils.py
+- **created_at**: Found in CLAUDE.md, file_utils.py, README.md, skill_utils.py
+- **custom_skills**: Found in CLAUDE.md, README.md, skill_utils.py, .env.example
+- **default_headers**: Found in CLAUDE.md, README.md, skill_utils.py
+- **delete_skill**: Found in skill_utils.py
+- **delete_versions**: Found in skill_utils.py
+- **directory_count**: Found in skill_utils.py
+- **display_title**: Found in skill_utils.py
+- **download_all_files**: Found in CLAUDE.md, file_utils.py
+- **download_file**: Found in file_utils.py
+- **end_idx**: Found in skill_utils.py
+- **exist_ok**: Found in file_utils.py
+- **extract_file_id**: Found in README.md
+- **extract_file_ids**: Found in CLAUDE.md, file_utils.py
+- **file_content**: Found in CLAUDE.md, file_utils.py, README.md
+- **file_count**: Found in skill_utils.py
+- **file_exists**: Found in file_utils.py
+- **file_id**: Found in CLAUDE.md, file_utils.py, README.md
+- **file_ids**: Found in CLAUDE.md, file_utils.py, README.md
+- **file_info**: Found in file_utils.py
+- **file_utils**: Found in CLAUDE.md
+- **files_from_dir**: Found in skill_utils.py
+- **financial_analyzer**: Found in README.md, skill_utils.py
+- **financial_statements**: Found in README.md
+- **get_file_info**: Found in file_utils.py
+- **get_skill_version**: Found in skill_utils.py
+- **has_reference**: Found in skill_utils.py
+- **has_scripts**: Found in skill_utils.py
+- **include_anthropic_skills**: Found in skill_utils.py
+- **ipynb_checkpoints**: Found in .gitignore
+- **is_dir**: Found in skill_utils.py
+- **is_file**: Found in skill_utils.py
+- **json**: Found in file_utils.py
+- **latest_version**: Found in skill_utils.py
+- **list_custom_skills**: Found in skill_utils.py
+- **list_skill_versions**: Found in skill_utils.py
+- **max_tokens**: Found in README.md, skill_utils.py
+- **mime_type**: Found in CLAUDE.md, file_utils.py
+- **my_skill**: Found in README.md
+- **os**: Found in file_utils.py
+- **output_dir**: Found in file_utils.py
+- **output_json**: Found in file_utils.py
+- **output_path**: Found in file_utils.py
+- **output_str**: Found in file_utils.py
+- **overwrite_notice**: Found in file_utils.py
+- **portfolio_holdings**: Found in README.md
+- **print_download_summary**: Found in file_utils.py
+- **print_skill_summary**: Found in skill_utils.py
+- **quarterly_metrics**: Found in README.md
+- **re**: Found in file_utils.py
+- **read_text**: Found in skill_utils.py
+- **report_generator**: Found in README.md
+- **retrieve_metadata**: Found in CLAUDE.md, file_utils.py, README.md
+- **sample_data**: Found in CLAUDE.md, README.md
+- **script_files**: Found in skill_utils.py
+- **size_bytes**: Found in CLAUDE.md, file_utils.py, README.md
+- **size_kb**: Found in file_utils.py
+- **skill_dir**: Found in skill_utils.py
+- **skill_id**: Found in CLAUDE.md, README.md, skill_utils.py
+- **skill_info**: Found in skill_utils.py
+- **skill_md**: Found in skill_utils.py
+- **skill_path**: Found in skill_utils.py
+- **skills_cookbook_plan**: Found in CLAUDE.md
+- **skills_response**: Found in skill_utils.py
+- **st_size**: Found in skill_utils.py
+- **stop_reason**: Found in CLAUDE.md
+- **success_count**: Found in file_utils.py
+- **test_prompt**: Found in skill_utils.py
+- **test_skill**: Found in skill_utils.py
+- **tool_result**: Found in file_utils.py, README.md
+- **total_mb**: Found in file_utils.py
+- **total_size**: Found in file_utils.py, skill_utils.py
+- **total_size_mb**: Found in skill_utils.py
+- **unique_file_ids**: Found in file_utils.py
+- **updated_at**: Found in skill_utils.py
+- **validate_skill_directory**: Found in skill_utils.py
+- **version_info**: Found in skill_utils.py
+- **versions_response**: Found in skill_utils.py
+- **✅ Correct**: Found in CLAUDE.md
+- **✅ Correct (per-request)**: Found in CLAUDE.md
+- **❌ Wrong**: Found in CLAUDE.md
+- **❌ Wrong (affects all requests)**: Found in CLAUDE.md
+- **💼 [Notebook 2: Financial Applications](notebooks/02_skills_financial_applications.ipynb)**: Found in README.md
+- **📚 [Notebook 1: Introduction to Skills](notebooks/01_skills_introduction.ipynb)**: Found in README.md
+- **🔧 [Notebook 3: Custom Skills Development](notebooks/03_skills_custom_development.ipynb)**: Found in README.md
+
+---
+*Generated by Repo Book Generator v1.0.0*

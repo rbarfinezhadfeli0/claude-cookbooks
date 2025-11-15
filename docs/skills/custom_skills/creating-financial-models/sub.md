@@ -1,0 +1,171 @@
+# Keywords Summary: skills/custom_skills/creating-financial-models
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **1. Discounted Cash Flow (DCF) Analysis**: Found in SKILL.md
+- **2. Sensitivity Analysis**: Found in SKILL.md
+- **3. Monte Carlo Simulation**: Found in SKILL.md
+- **4. Scenario Planning**: Found in SKILL.md
+- **Best Practices Applied**: Found in SKILL.md
+- **CAGR**: Found in dcf_model.py
+- **CAPM**: Found in dcf_model.py
+- **Core Capabilities**: Found in SKILL.md
+- **DCF**: Found in SKILL.md, dcf_model.py
+- **DCF Model Output**: Found in SKILL.md
+- **DCFModel**: Found in dcf_model.py
+- **DataFrame**: Found in sensitivity_analysis.py
+- **Dict**: Found in sensitivity_analysis.py, dcf_model.py
+- **EBIT**: Found in dcf_model.py
+- **EBITDA**: Found in dcf_model.py
+- **Example Usage**: Found in SKILL.md
+- **FCF**: Found in dcf_model.py
+- **Financial Modeling Suite**: Found in SKILL.md
+- **For DCF Analysis**: Found in SKILL.md
+- **For Monte Carlo Simulation**: Found in SKILL.md
+- **For Scenario Planning**: Found in SKILL.md
+- **For Sensitivity Analysis**: Found in SKILL.md
+- **IRR**: Found in SKILL.md
+- **Input Requirements**: Found in SKILL.md
+- **LBO**: Found in SKILL.md
+- **Limitations and Disclaimers**: Found in SKILL.md
+- **MOIC**: Found in SKILL.md
+- **Model Types Supported**: Found in SKILL.md
+- **Modeling Standards**: Found in SKILL.md
+- **Monte Carlo Output**: Found in SKILL.md
+- **NOPAT**: Found in dcf_model.py
+- **NWC**: Found in dcf_model.py
+- **Output Formats**: Found in SKILL.md
+- **Quality Checks**: Found in SKILL.md
+- **Risk Management**: Found in SKILL.md
+- **Scenario Planning Output**: Found in SKILL.md
+- **Scripts Included**: Found in SKILL.md
+- **Sensitivity Analysis Output**: Found in SKILL.md
+- **SensitivityAnalyzer**: Found in sensitivity_analysis.py
+- **SimpleModel**: Found in sensitivity_analysis.py
+- **TechCorp**: Found in dcf_model.py
+- **Updates and Maintenance**: Found in SKILL.md
+- **Valuation Principles**: Found in SKILL.md
+- **ValueError**: Found in dcf_model.py
+- **WACC**: Found in SKILL.md, dcf_model.py
+- **__init__**: Found in sensitivity_analysis.py, dcf_model.py
+- **avg_margin**: Found in dcf_model.py
+- **base_model**: Found in sensitivity_analysis.py
+- **base_output**: Found in sensitivity_analysis.py
+- **base_revenue**: Found in dcf_model.py
+- **base_value**: Found in sensitivity_analysis.py
+- **breakeven_analysis**: Found in sensitivity_analysis.py
+- **calculate_beta**: Found in dcf_model.py
+- **calculate_enterprise_value**: Found in dcf_model.py
+- **calculate_equity_value**: Found in dcf_model.py
+- **calculate_fcf_cagr**: Found in dcf_model.py
+- **calculate_terminal_value**: Found in dcf_model.py
+- **calculate_value**: Found in sensitivity_analysis.py
+- **calculate_wacc**: Found in dcf_model.py
+- **capex_percent**: Found in dcf_model.py
+- **col_name**: Found in sensitivity_analysis.py
+- **col_update**: Found in sensitivity_analysis.py
+- **col_val**: Found in sensitivity_analysis.py
+- **col_values**: Found in sensitivity_analysis.py
+- **col_variable**: Found in sensitivity_analysis.py
+- **company_name**: Found in dcf_model.py
+- **cost_of_debt**: Found in dcf_model.py
+- **cost_of_equity**: Found in dcf_model.py
+- **create_data_table**: Found in sensitivity_analysis.py
+- **dcf_model**: Found in SKILL.md
+- **debt_to_equity**: Found in dcf_model.py
+- **debt_weight**: Found in dcf_model.py
+- **discount_factor**: Found in dcf_model.py
+- **ebitda_margin**: Found in dcf_model.py
+- **enterprise_value**: Found in dcf_model.py
+- **equity_results**: Found in dcf_model.py
+- **equity_value**: Found in dcf_model.py
+- **equity_weight**: Found in dcf_model.py
+- **exit_multiple**: Found in dcf_model.py
+- **expected_value**: Found in sensitivity_analysis.py
+- **fcf_series**: Found in dcf_model.py
+- **final_ebitda**: Found in dcf_model.py
+- **final_fcf**: Found in dcf_model.py
+- **generate_summary**: Found in dcf_model.py
+- **high_delta**: Found in sensitivity_analysis.py
+- **high_output**: Found in sensitivity_analysis.py
+- **high_value**: Found in sensitivity_analysis.py
+- **historical_financials**: Found in dcf_model.py
+- **ignore_index**: Found in sensitivity_analysis.py
+- **impact_pct**: Found in sensitivity_analysis.py
+- **low_delta**: Found in sensitivity_analysis.py
+- **low_output**: Found in sensitivity_analysis.py
+- **low_value**: Found in sensitivity_analysis.py
+- **market_premium**: Found in dcf_model.py
+- **market_returns**: Found in dcf_model.py
+- **market_variance**: Found in dcf_model.py
+- **max_search**: Found in sensitivity_analysis.py
+- **max_val**: Found in sensitivity_analysis.py
+- **min_search**: Found in sensitivity_analysis.py
+- **min_val**: Found in sensitivity_analysis.py
+- **model_update_func**: Found in sensitivity_analysis.py
+- **net_debt**: Found in dcf_model.py
+- **numpy**: Found in sensitivity_analysis.py, dcf_model.py
+- **nwc_change**: Found in dcf_model.py
+- **nwc_percent**: Found in dcf_model.py
+- **one_way_sensitivity**: Found in sensitivity_analysis.py
+- **orig_growth**: Found in dcf_model.py
+- **orig_margin**: Found in dcf_model.py
+- **orig_wacc**: Found in dcf_model.py
+- **output_change**: Found in sensitivity_analysis.py
+- **output_func**: Found in sensitivity_analysis.py
+- **pandas**: Found in sensitivity_analysis.py
+- **pct_change**: Found in sensitivity_analysis.py
+- **prev_nwc**: Found in dcf_model.py
+- **prev_revenue**: Found in dcf_model.py
+- **probability_weights**: Found in sensitivity_analysis.py
+- **project_cash_flows**: Found in dcf_model.py
+- **projection_years**: Found in dcf_model.py
+- **pv_fcf**: Found in dcf_model.py
+- **pv_fcf_detail**: Found in dcf_model.py
+- **pv_terminal**: Found in dcf_model.py
+- **range_pct**: Found in sensitivity_analysis.py
+- **revenue_growth**: Found in dcf_model.py
+- **risk_free_rate**: Found in dcf_model.py
+- **row_name**: Found in sensitivity_analysis.py
+- **row_update**: Found in sensitivity_analysis.py
+- **row_val**: Found in sensitivity_analysis.py
+- **row_values**: Found in sensitivity_analysis.py
+- **row_variable**: Found in sensitivity_analysis.py
+- **scenario_analysis**: Found in sensitivity_analysis.py
+- **scenario_name**: Found in sensitivity_analysis.py
+- **sensitivity_analysis**: Found in SKILL.md, dcf_model.py
+- **sensitivity_results**: Found in sensitivity_analysis.py
+- **set_assumptions**: Found in dcf_model.py
+- **set_historical_financials**: Found in dcf_model.py
+- **shares_outstanding**: Found in dcf_model.py
+- **sort_values**: Found in sensitivity_analysis.py
+- **stock_returns**: Found in dcf_model.py
+- **target_value**: Found in sensitivity_analysis.py
+- **tax_rate**: Found in dcf_model.py
+- **terminal_discount**: Found in dcf_model.py
+- **terminal_fcf**: Found in dcf_model.py
+- **terminal_growth**: Found in dcf_model.py
+- **terminal_method**: Found in dcf_model.py
+- **terminal_percent**: Found in dcf_model.py
+- **terminal_value**: Found in dcf_model.py
+- **test_values**: Found in sensitivity_analysis.py
+- **tornado_analysis**: Found in sensitivity_analysis.py
+- **tornado_data**: Found in sensitivity_analysis.py
+- **total_pv_fcf**: Found in dcf_model.py
+- **two_way_sensitivity**: Found in sensitivity_analysis.py
+- **update_func**: Found in sensitivity_analysis.py
+- **update_function**: Found in sensitivity_analysis.py
+- **valuation_results**: Found in dcf_model.py
+- **value_per_share**: Found in dcf_model.py
+- **var_info**: Found in sensitivity_analysis.py
+- **var_name**: Found in sensitivity_analysis.py
+- **variable_name**: Found in sensitivity_analysis.py
+- **variable_update**: Found in sensitivity_analysis.py
+- **variable_updates**: Found in sensitivity_analysis.py
+- **wacc_components**: Found in dcf_model.py
+- **weighted_output**: Found in sensitivity_analysis.py
+
+---
+*Generated by Repo Book Generator v1.0.0*

@@ -1,0 +1,231 @@
+# Keywords Summary: skills/notebooks
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ACTUALLY**: Found in 03_skills_custom_development.ipynb
+- **ANTHROPIC_API_KEY**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **ANTHROPIC_MODEL**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **API**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **API_KEY**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **AUTOMATED**: Found in 02_skills_financial_applications.ipynb
+- **AUTOMATION**: Found in 02_skills_financial_applications.ipynb
+- **AVERAGE**: Found in 02_skills_financial_applications.ipynb
+- **BELOW**: Found in 03_skills_custom_development.ipynb
+- **BENCHMARKS**: Found in 03_skills_custom_development.ipynb
+- **BENEFITS**: Found in 02_skills_financial_applications.ipynb
+- **BadRequestError**: Found in 01_skills_introduction.ipynb
+- **CHANGELOG**: Found in 03_skills_custom_development.ipynb
+- **CLEANUP**: Found in 03_skills_custom_development.ipynb
+- **COMPLETE**: Found in 02_skills_financial_applications.ipynb
+- **COMPONENTS**: Found in 02_skills_financial_applications.ipynb
+- **CONFLICTING**: Found in 03_skills_custom_development.ipynb
+- **CSV**: Found in 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **CapEx**: Found in 03_skills_custom_development.ipynb
+- **DATA_DIR**: Found in 02_skills_financial_applications.ipynb
+- **DCF**: Found in 03_skills_custom_development.ipynb
+- **DELETE**: Found in 03_skills_custom_development.ipynb
+- **DELETION**: Found in 03_skills_custom_development.ipynb
+- **DRY**: Found in 03_skills_custom_development.ipynb
+- **DataFrame**: Found in 02_skills_financial_applications.ipynb
+- **EBITDA**: Found in 03_skills_custom_development.ipynb
+- **ETL**: Found in 03_skills_custom_development.ipynb
+- **EXAMPLES**: Found in 03_skills_custom_development.ipynb
+- **EXECUTIVE**: Found in 02_skills_financial_applications.ipynb
+- **IMPORTANT**: Found in 01_skills_introduction.ipynb
+- **INVENTORY**: Found in 03_skills_custom_development.ipynb
+- **JSON**: Found in 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **JavaScript**: Found in 03_skills_custom_development.ipynb
+- **KEY**: Found in 02_skills_financial_applications.ipynb
+- **KPI**: Found in 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **LINE**: Found in 03_skills_custom_development.ipynb
+- **LINES**: Found in 03_skills_custom_development.ipynb
+- **MAX**: Found in 02_skills_financial_applications.ipynb
+- **METRICS**: Found in 02_skills_financial_applications.ipynb
+- **MODE**: Found in 03_skills_custom_development.ipynb
+- **MODEL**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **MUST**: Found in 01_skills_introduction.ipynb
+- **MedTech**: Found in 03_skills_custom_development.ipynb
+- **NEXT**: Found in 02_skills_financial_applications.ipynb
+- **NOTEBOOK**: Found in 03_skills_custom_development.ipynb
+- **ONLY**: Found in 03_skills_custom_development.ipynb
+- **OPTIONS**: Found in 03_skills_custom_development.ipynb
+- **OUTPUT_DIR**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **PDF**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **PIPELINE**: Found in 02_skills_financial_applications.ipynb
+- **PowerPoint**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **RCT**: Found in 01_skills_introduction.ipynb
+- **RECEIPT**: Found in 01_skills_introduction.ipynb
+- **REFERENCE**: Found in 03_skills_custom_development.ipynb
+- **REPORT**: Found in 03_skills_custom_development.ipynb
+- **REPORTING**: Found in 02_skills_financial_applications.ipynb
+- **REQUIRED**: Found in 03_skills_custom_development.ipynb
+- **ROE**: Found in 03_skills_custom_development.ipynb
+- **RUN**: Found in 03_skills_custom_development.ipynb
+- **SDK**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **SKILL**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **SKILLS**: Found in 03_skills_custom_development.ipynb
+- **SKILLS_DIR**: Found in 03_skills_custom_development.ipynb
+- **STEPS**: Found in 02_skills_financial_applications.ipynb
+- **SUM**: Found in 02_skills_financial_applications.ipynb
+- **SUMMARY**: Found in 02_skills_financial_applications.ipynb
+- **THE**: Found in 03_skills_custom_development.ipynb
+- **TROUBLESHOOTING**: Found in 03_skills_custom_development.ipynb
+- **TechCorp**: Found in 03_skills_custom_development.ipynb
+- **TypeError**: Found in 01_skills_introduction.ipynb
+- **UNCOMMENT**: Found in 03_skills_custom_development.ipynb
+- **ValueError**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **WACC**: Found in 03_skills_custom_development.ipynb
+- **YAML**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **YTD**: Found in 02_skills_financial_applications.ipynb
+- **all_results**: Found in 02_skills_financial_applications.ipynb
+- **all_skills**: Found in 03_skills_custom_development.ipynb
+- **allocation_percent**: Found in 02_skills_financial_applications.ipynb
+- **api_key**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **balance_sheet**: Found in 02_skills_financial_applications.ipynb
+- **brand_guidelines**: Found in 03_skills_custom_development.ipynb
+- **brand_skill_id**: Found in 03_skills_custom_development.ipynb
+- **brand_skill_path**: Found in 03_skills_custom_development.ipynb
+- **cash_position**: Found in 02_skills_financial_applications.ipynb
+- **cell_type**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **churn_rate**: Found in 02_skills_financial_applications.ipynb
+- **cleanup_summary**: Found in 03_skills_custom_development.ipynb
+- **client_with_skills_beta**: Found in 01_skills_introduction.ipynb
+- **code_execution**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **codemirror_mode**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **conflicting_skills**: Found in 03_skills_custom_development.ipynb
+- **create_skill**: Found in 03_skills_custom_development.ipynb
+- **create_skill_version**: Found in 03_skills_custom_development.ipynb
+- **create_skills_message**: Found in 02_skills_financial_applications.ipynb
+- **created_at**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **current_price**: Found in 02_skills_financial_applications.ipynb
+- **current_ratio**: Found in 03_skills_custom_development.ipynb
+- **custom_skills**: Found in 03_skills_custom_development.ipynb
+- **customer_count**: Found in 02_skills_financial_applications.ipynb
+- **dcf_model**: Found in 03_skills_custom_development.ipynb
+- **dcf_test_prompt**: Found in 03_skills_custom_development.ipynb
+- **debt_to_equity**: Found in 03_skills_custom_development.ipynb
+- **default_headers**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **delete_skill**: Found in 03_skills_custom_development.ipynb
+- **display_name**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **display_title**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **download_all_files**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **download_results**: Found in 02_skills_financial_applications.ipynb
+- **dry_run**: Found in 03_skills_custom_development.ipynb
+- **excel_pipeline_prompt**: Found in 02_skills_financial_applications.ipynb
+- **excel_response**: Found in 01_skills_introduction.ipynb, 02_skills_financial_applications.ipynb
+- **excel_results**: Found in 02_skills_financial_applications.ipynb
+- **execution_count**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **executive_ppt_prompt**: Found in 02_skills_financial_applications.ipynb
+- **exist_ok**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **existing_skills**: Found in 03_skills_custom_development.ipynb
+- **extra_headers**: Found in 01_skills_introduction.ipynb
+- **extract_file_ids**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **file_extension**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **file_id**: Found in 01_skills_introduction.ipynb
+- **file_ids**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **file_path**: Found in 01_skills_introduction.ipynb
+- **file_size**: Found in 01_skills_introduction.ipynb
+- **file_utils**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **files_from_dir**: Found in 03_skills_custom_development.ipynb
+- **financial_analyzer**: Found in 03_skills_custom_development.ipynb
+- **financial_dashboard_prompt**: Found in 02_skills_financial_applications.ipynb
+- **financial_pnl**: Found in 02_skills_financial_applications.ipynb
+- **financial_skill_id**: Found in 03_skills_custom_development.ipynb
+- **financial_skill_path**: Found in 03_skills_custom_development.ipynb
+- **financial_statements**: Found in 02_skills_financial_applications.ipynb
+- **format_financial_value**: Found in 02_skills_financial_applications.ipynb
+- **fs_data**: Found in 02_skills_financial_applications.ipynb
+- **get_file_info**: Found in 01_skills_introduction.ipynb
+- **gross_margin**: Found in 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **healthcare_benchmarks**: Found in 03_skills_custom_development.ipynb
+- **healthcare_test_prompt**: Found in 03_skills_custom_development.ipynb
+- **input_tokens**: Found in 01_skills_introduction.ipynb, 02_skills_financial_applications.ipynb
+- **insert_pos**: Found in 03_skills_custom_development.ipynb
+- **interpret_file_path**: Found in 03_skills_custom_development.ipynb
+- **interpret_ratios**: Found in 03_skills_custom_development.ipynb
+- **investment_deck_prompt**: Found in 02_skills_financial_applications.ipynb
+- **investment_response**: Found in 02_skills_financial_applications.ipynb
+- **investment_results**: Found in 02_skills_financial_applications.ipynb
+- **is_currency**: Found in 02_skills_financial_applications.ipynb
+- **kpi_dashboard**: Found in 02_skills_financial_applications.ipynb
+- **language_info**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **latest_quarter**: Found in 02_skills_financial_applications.ipynb
+- **latest_version**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **list_custom_skills**: Found in 03_skills_custom_development.ipynb
+- **list_skills**: Found in 03_skills_custom_development.ipynb
+- **load_dotenv**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **market_value**: Found in 02_skills_financial_applications.ipynb
+- **max_tokens**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **modeling_skill_id**: Found in 03_skills_custom_development.ipynb
+- **modeling_skill_path**: Found in 03_skills_custom_development.ipynb
+- **my_skills**: Found in 03_skills_custom_development.ipynb
+- **nbconvert_exporter**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **nbformat_minor**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **ncustom_skills**: Found in 03_skills_custom_development.ipynb
+- **net_income_growth**: Found in 02_skills_financial_applications.ipynb
+- **new_content**: Found in 03_skills_custom_development.ipynb
+- **notebook_skill_ids**: Found in 03_skills_custom_development.ipynb
+- **notebook_skill_names**: Found in 03_skills_custom_development.ipynb
+- **notebook_skills**: Found in 03_skills_custom_development.ipynb
+- **nskill_name**: Found in 03_skills_custom_development.ipynb
+- **other_skills**: Found in 03_skills_custom_development.ipynb
+- **output_dir**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **output_path**: Found in 01_skills_introduction.ipynb, 02_skills_financial_applications.ipynb
+- **output_tokens**: Found in 01_skills_introduction.ipynb, 02_skills_financial_applications.ipynb
+- **pdf_pipeline_prompt**: Found in 02_skills_financial_applications.ipynb
+- **pdf_response**: Found in 01_skills_introduction.ipynb, 02_skills_financial_applications.ipynb
+- **pdf_results**: Found in 02_skills_financial_applications.ipynb
+- **pe_ratio**: Found in 03_skills_custom_development.ipynb
+- **performance_metrics**: Found in 02_skills_financial_applications.ipynb
+- **pipeline_tokens**: Found in 02_skills_financial_applications.ipynb
+- **portfolio_data**: Found in 02_skills_financial_applications.ipynb
+- **portfolio_df**: Found in 02_skills_financial_applications.ipynb
+- **portfolio_excel_prompt**: Found in 02_skills_financial_applications.ipynb
+- **portfolio_holdings**: Found in 02_skills_financial_applications.ipynb
+- **portfolio_name**: Found in 02_skills_financial_applications.ipynb
+- **portfolio_response**: Found in 02_skills_financial_applications.ipynb
+- **portfolio_results**: Found in 02_skills_financial_applications.ipynb
+- **ppt_pipeline_prompt**: Found in 02_skills_financial_applications.ipynb
+- **ppt_response**: Found in 02_skills_financial_applications.ipynb
+- **ppt_results**: Found in 02_skills_financial_applications.ipynb
+- **pptx_response**: Found in 01_skills_introduction.ipynb
+- **print_download_summary**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **pygments_lexer**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **quarterly_metrics**: Found in 02_skills_financial_applications.ipynb
+- **read_csv**: Found in 02_skills_financial_applications.ipynb
+- **revenue_by_quarter**: Found in 02_skills_financial_applications.ipynb
+- **review_and_cleanup_skills**: Found in 03_skills_custom_development.ipynb
+- **sample_data**: Found in 02_skills_financial_applications.ipynb
+- **sector_allocation**: Found in 02_skills_financial_applications.ipynb
+- **sensitivity_analysis**: Found in 03_skills_custom_development.ipynb
+- **sharpe_ratio**: Found in 02_skills_financial_applications.ipynb
+- **show_token_usage**: Found in 02_skills_financial_applications.ipynb
+- **skill_id**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb, 02_skills_financial_applications.ipynb
+- **skill_path**: Found in 03_skills_custom_development.ipynb
+- **skill_titles_to_create**: Found in 03_skills_custom_development.ipynb
+- **skill_utils**: Found in 03_skills_custom_development.ipynb
+- **skills_response**: Found in 01_skills_introduction.ipynb, 03_skills_custom_development.ipynb
+- **skills_to_cleanup**: Found in 03_skills_custom_development.ipynb
+- **standard_deviation**: Found in 02_skills_financial_applications.ipynb
+- **success_count**: Found in 03_skills_custom_development.ipynb
+- **test_prompt**: Found in 03_skills_custom_development.ipynb
+- **test_response**: Found in 01_skills_introduction.ipynb
+- **test_skill**: Found in 03_skills_custom_development.ipynb
+- **to_dict**: Found in 02_skills_financial_applications.ipynb
+- **to_string**: Found in 02_skills_financial_applications.ipynb
+- **tool_use**: Found in 01_skills_introduction.ipynb
+- **top_holdings**: Found in 02_skills_financial_applications.ipynb
+- **total_return**: Found in 02_skills_financial_applications.ipynb
+- **total_return_percent**: Found in 02_skills_financial_applications.ipynb
+- **total_skills**: Found in 03_skills_custom_development.ipynb
+- **total_value**: Found in 02_skills_financial_applications.ipynb
+- **unrealized_gain**: Found in 02_skills_financial_applications.ipynb
+- **updated_at**: Found in 03_skills_custom_development.ipynb
+- **version_info**: Found in 01_skills_introduction.ipynb
+- **year_to_date_return**: Found in 02_skills_financial_applications.ipynb
+- **yoy_growth**: Found in 02_skills_financial_applications.ipynb
+
+---
+*Generated by Repo Book Generator v1.0.0*

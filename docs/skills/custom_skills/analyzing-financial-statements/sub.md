@@ -1,0 +1,121 @@
+# Keywords Summary: skills/custom_skills/analyzing-financial-statements
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ANALYSIS**: Found in interpret_ratios.py
+- **BENCHMARKS**: Found in interpret_ratios.py
+- **Best Practices**: Found in SKILL.md
+- **CSV**: Found in SKILL.md
+- **Capabilities**: Found in SKILL.md
+- **Dict**: Found in interpret_ratios.py, calculate_ratios.py
+- **EBITDA**: Found in calculate_ratios.py, SKILL.md
+- **EPS**: Found in SKILL.md
+- **Example Usage**: Found in SKILL.md
+- **Financial Ratio Calculator Skill**: Found in SKILL.md
+- **FinancialRatioCalculator**: Found in calculate_ratios.py
+- **How to Use**: Found in SKILL.md
+- **Input Format**: Found in SKILL.md
+- **JSON**: Found in SKILL.md
+- **Limitations**: Found in SKILL.md
+- **Output Format**: Found in SKILL.md
+- **PEG**: Found in calculate_ratios.py, SKILL.md
+- **ROA**: Found in calculate_ratios.py, SKILL.md
+- **ROE**: Found in calculate_ratios.py, SKILL.md
+- **RatioInterpreter**: Found in interpret_ratios.py
+- **Scripts**: Found in SKILL.md
+- **__init__**: Found in interpret_ratios.py, calculate_ratios.py
+- **_assess_overall_health**: Found in interpret_ratios.py
+- **_generate_key_recommendations**: Found in interpret_ratios.py
+- **_get_general_benchmarks**: Found in interpret_ratios.py
+- **_get_recommendation**: Found in interpret_ratios.py
+- **accounts_receivable**: Found in calculate_ratios.py
+- **analyze_trend**: Found in interpret_ratios.py
+- **asset_turnover**: Found in calculate_ratios.py
+- **avg_score**: Found in interpret_ratios.py
+- **balance_sheet**: Found in calculate_ratios.py
+- **benchmark_comparison**: Found in interpret_ratios.py
+- **book_value**: Found in calculate_ratios.py
+- **book_value_per_share**: Found in calculate_ratios.py
+- **calculate_all_ratios**: Found in calculate_ratios.py
+- **calculate_efficiency_ratios**: Found in calculate_ratios.py
+- **calculate_leverage_ratios**: Found in calculate_ratios.py
+- **calculate_liquidity_ratios**: Found in calculate_ratios.py
+- **calculate_profitability_ratios**: Found in calculate_ratios.py
+- **calculate_ratios**: Found in SKILL.md
+- **calculate_ratios_from_data**: Found in calculate_ratios.py
+- **calculate_valuation_ratios**: Found in calculate_ratios.py
+- **cash_and_equivalents**: Found in calculate_ratios.py
+- **cash_flow**: Found in calculate_ratios.py
+- **cash_ratio**: Found in calculate_ratios.py
+- **category_analysis**: Found in interpret_ratios.py
+- **category_ratios**: Found in interpret_ratios.py, calculate_ratios.py
+- **cost_of_goods_sold**: Found in calculate_ratios.py
+- **current_analysis**: Found in interpret_ratios.py
+- **current_assets**: Found in calculate_ratios.py
+- **current_liabilities**: Found in calculate_ratios.py
+- **current_portion_long_term_debt**: Found in calculate_ratios.py
+- **current_ratio**: Found in interpret_ratios.py, calculate_ratios.py
+- **days_sales_outstanding**: Found in calculate_ratios.py
+- **debt_service_coverage**: Found in calculate_ratios.py
+- **debt_to_equity**: Found in interpret_ratios.py, calculate_ratios.py
+- **earnings_growth**: Found in calculate_ratios.py
+- **earnings_growth_rate**: Found in calculate_ratios.py
+- **enterprise_value**: Found in calculate_ratios.py
+- **ev_to_ebitda**: Found in calculate_ratios.py
+- **financial_data**: Found in calculate_ratios.py
+- **financing_cash_flow**: Found in calculate_ratios.py
+- **first_value**: Found in interpret_ratios.py
+- **format_ratio**: Found in calculate_ratios.py
+- **format_type**: Found in calculate_ratios.py
+- **generate_report**: Found in interpret_ratios.py
+- **generate_summary**: Found in calculate_ratios.py
+- **gross_margin**: Found in interpret_ratios.py, calculate_ratios.py
+- **gross_profit**: Found in calculate_ratios.py
+- **historical_data**: Found in interpret_ratios.py
+- **historical_values**: Found in interpret_ratios.py
+- **income_statement**: Found in calculate_ratios.py
+- **interest_coverage**: Found in calculate_ratios.py
+- **interest_expense**: Found in calculate_ratios.py
+- **interpret_ratio**: Found in interpret_ratios.py, calculate_ratios.py
+- **interpret_ratios**: Found in SKILL.md
+- **inventory_turnover**: Found in calculate_ratios.py
+- **investing_cash_flow**: Found in calculate_ratios.py
+- **json**: Found in calculate_ratios.py
+- **last_value**: Found in interpret_ratios.py
+- **market_cap**: Found in calculate_ratios.py
+- **market_data**: Found in calculate_ratios.py
+- **net_income**: Found in calculate_ratios.py
+- **net_margin**: Found in calculate_ratios.py
+- **net_operating_income**: Found in calculate_ratios.py
+- **operating_cash_flow**: Found in calculate_ratios.py
+- **operating_income**: Found in calculate_ratios.py
+- **operating_margin**: Found in calculate_ratios.py
+- **overall_health**: Found in interpret_ratios.py
+- **pb_ratio**: Found in calculate_ratios.py
+- **pct_change**: Found in interpret_ratios.py
+- **pe_ratio**: Found in interpret_ratios.py, calculate_ratios.py
+- **peg_ratio**: Found in calculate_ratios.py
+- **perform_comprehensive_analysis**: Found in interpret_ratios.py
+- **ps_ratio**: Found in calculate_ratios.py
+- **quick_assets**: Found in calculate_ratios.py
+- **quick_ratio**: Found in calculate_ratios.py
+- **ratio_analysis**: Found in interpret_ratios.py
+- **ratio_name**: Found in interpret_ratios.py, calculate_ratios.py
+- **receivables_turnover**: Found in calculate_ratios.py
+- **report_lines**: Found in interpret_ratios.py
+- **safe_divide**: Found in calculate_ratios.py
+- **sample_data**: Found in calculate_ratios.py
+- **score_map**: Found in interpret_ratios.py
+- **share_price**: Found in calculate_ratios.py
+- **shareholders_equity**: Found in calculate_ratios.py
+- **shares_outstanding**: Found in calculate_ratios.py
+- **summary_parts**: Found in calculate_ratios.py
+- **total_assets**: Found in calculate_ratios.py
+- **total_debt**: Found in calculate_ratios.py
+- **total_debt_service**: Found in calculate_ratios.py
+- **trend_analysis**: Found in interpret_ratios.py
+
+---
+*Generated by Repo Book Generator v1.0.0*

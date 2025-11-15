@@ -1,0 +1,100 @@
+# Keywords Summary: scripts
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ANTHROPIC_API_KEY**: Found in validate_all_notebooks.py
+- **API**: Found in validate_all_notebooks.py
+- **ArgumentParser**: Found in validate_all_notebooks.py
+- **ExecutePreprocessor**: Found in validate_all_notebooks.py
+- **FileNotFoundError**: Found in validate_all_notebooks.py
+- **GitHub**: Found in validate_all_notebooks.py
+- **NotebookValidator**: Found in validate_all_notebooks.py
+- **PATH**: Found in validate_all_notebooks.py
+- **Path**: Found in validate_all_notebooks.py, validate_notebooks.py
+- **RawDescriptionHelpFormatter**: Found in validate_all_notebooks.py
+- **TimeoutExpired**: Found in validate_all_notebooks.py
+- **__init__**: Found in validate_all_notebooks.py
+- **add_argument**: Found in validate_all_notebooks.py
+- **api_key**: Found in validate_all_notebooks.py
+- **api_key_not_env**: Found in validate_all_notebooks.py
+- **argparse**: Found in validate_all_notebooks.py
+- **auto_fix**: Found in validate_all_notebooks.py
+- **auto_fix_issues**: Found in validate_all_notebooks.py
+- **bar_len**: Found in validate_all_notebooks.py
+- **bar_length**: Found in validate_all_notebooks.py
+- **batch_failed**: Found in validate_all_notebooks.py
+- **batch_num**: Found in validate_all_notebooks.py
+- **batch_size**: Found in validate_all_notebooks.py
+- **batch_warned**: Found in validate_all_notebooks.py
+- **capture_output**: Found in validate_all_notebooks.py
+- **cell_type**: Found in validate_all_notebooks.py, validate_notebooks.py
+- **checkpoint_file**: Found in validate_all_notebooks.py
+- **critical_issues**: Found in validate_all_notebooks.py
+- **datetime**: Found in validate_all_notebooks.py
+- **deprecated_model**: Found in validate_all_notebooks.py
+- **deprecated_models**: Found in validate_all_notebooks.py
+- **empty_cell**: Found in validate_all_notebooks.py
+- **ensure_ascii**: Found in validate_all_notebooks.py
+- **error_dict**: Found in validate_all_notebooks.py
+- **error_issues**: Found in validate_all_notebooks.py
+- **error_lines**: Found in validate_all_notebooks.py
+- **error_msg**: Found in validate_all_notebooks.py
+- **error_output**: Found in validate_all_notebooks.py
+- **exec_result**: Found in validate_all_notebooks.py
+- **execute_notebook**: Found in validate_all_notebooks.py
+- **execution_failure**: Found in validate_all_notebooks.py
+- **export_github_issue**: Found in validate_all_notebooks.py
+- **fix_deprecated_models**: Found in validate_all_notebooks.py
+- **fixable_notebooks**: Found in validate_all_notebooks.py
+- **fixed_count**: Found in validate_all_notebooks.py
+- **formatter_class**: Found in validate_all_notebooks.py
+- **generate_dashboard**: Found in validate_all_notebooks.py
+- **hardcoded_api_key**: Found in validate_all_notebooks.py
+- **has_deprecated**: Found in validate_all_notebooks.py
+- **has_issues**: Found in validate_notebooks.py
+- **info_issues**: Found in validate_all_notebooks.py
+- **interactive_menu**: Found in validate_all_notebooks.py
+- **invalid_json**: Found in validate_all_notebooks.py
+- **ipynb_checkpoints**: Found in validate_all_notebooks.py
+- **is_absolute**: Found in validate_all_notebooks.py
+- **issue_type**: Found in validate_all_notebooks.py
+- **issues_by_type**: Found in validate_all_notebooks.py
+- **json**: Found in validate_all_notebooks.py, validate_notebooks.py
+- **last_full_run**: Found in validate_all_notebooks.py
+- **last_modified**: Found in validate_all_notebooks.py
+- **last_validated**: Found in validate_all_notebooks.py
+- **load_state**: Found in validate_all_notebooks.py
+- **main**: Found in validate_all_notebooks.py, validate_notebooks.py
+- **nb_mtime**: Found in validate_all_notebooks.py
+- **nb_stat**: Found in validate_all_notebooks.py
+- **new_line**: Found in validate_all_notebooks.py
+- **new_model**: Found in validate_all_notebooks.py
+- **new_source**: Found in validate_all_notebooks.py
+- **notebook_path**: Found in validate_all_notebooks.py
+- **notebook_validation_checkpoint**: Found in validate_all_notebooks.py
+- **notebook_validation_state**: Found in validate_all_notebooks.py
+- **old_model**: Found in validate_all_notebooks.py
+- **os**: Found in validate_all_notebooks.py
+- **output_type**: Found in validate_all_notebooks.py, validate_notebooks.py
+- **parse_args**: Found in validate_all_notebooks.py
+- **prev_pct**: Found in validate_all_notebooks.py
+- **rel_path**: Found in validate_all_notebooks.py
+- **relative_to**: Found in validate_all_notebooks.py
+- **run_progressive_validation**: Found in validate_all_notebooks.py
+- **run_validation**: Found in validate_all_notebooks.py
+- **save_state**: Found in validate_all_notebooks.py
+- **st_mtime**: Found in validate_all_notebooks.py
+- **state_file**: Found in validate_all_notebooks.py
+- **store_true**: Found in validate_all_notebooks.py
+- **subprocess**: Found in validate_all_notebooks.py
+- **sys**: Found in validate_notebooks.py
+- **total_batches**: Found in validate_all_notebooks.py
+- **validate_all_notebooks**: Found in validate_all_notebooks.py
+- **validate_notebook**: Found in validate_all_notebooks.py, validate_notebooks.py
+- **warning_issues**: Found in validate_all_notebooks.py
+- **warning_types**: Found in validate_all_notebooks.py
+
+---
+*Generated by Repo Book Generator v1.0.0*

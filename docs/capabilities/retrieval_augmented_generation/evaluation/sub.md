@@ -1,0 +1,154 @@
+# Keywords Summary: capabilities/retrieval_augmented_generation/evaluation
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ANTHROPIC_API_KEY**: Found in provider_retrieval.py, eval_end_to_end.py, docs_evaluation_dataset.json, README.md, prompts.py
+- **API**: Found in docs_evaluation_dataset.json, README.md
+- **ARN**: Found in docs_evaluation_dataset.json
+- **AWS**: Found in docs_evaluation_dataset.json
+- **AWS_ACCESS_KEY_ID**: Found in docs_evaluation_dataset.json
+- **AWS_SECRET_ACCESS_KEY**: Found in docs_evaluation_dataset.json
+- **Anthropic**: Found in provider_retrieval.py, eval_end_to_end.py, prompts.py
+- **CFO**: Found in docs_evaluation_dataset.json
+- **CLAUDE**: Found in docs_evaluation_dataset.json
+- **CLI**: Found in docs_evaluation_dataset.json
+- **DOTALL**: Found in eval_end_to_end.py
+- **Dict**: Found in eval_end_to_end.py, eval_retrieval.py
+- **End to End Evaluations**: Found in README.md
+- **Evaluations with Promptfoo**: Found in README.md
+- **GCP**: Found in docs_evaluation_dataset.json
+- **GIF**: Found in docs_evaluation_dataset.json
+- **Getting Started**: Found in README.md
+- **GitHub**: Found in docs_evaluation_dataset.json
+- **HTTP**: Found in docs_evaluation_dataset.json
+- **JPEG**: Found in docs_evaluation_dataset.json
+- **JSON**: Found in docs_evaluation_dataset.json
+- **JupyterLab**: Found in docs_evaluation_dataset.json
+- **LLM**: Found in docs_evaluation_dataset.json, README.md
+- **List**: Found in provider_retrieval.py, prompts.py
+- **METRICS**: Found in eval_retrieval.py
+- **MRR**: Found in eval_retrieval.py
+- **PDF**: Found in docs_evaluation_dataset.json
+- **PNG**: Found in docs_evaluation_dataset.json
+- **Pre-requisities **: Found in README.md
+- **RAG**: Found in docs_evaluation_dataset.json, README.md
+- **RLHF**: Found in docs_evaluation_dataset.json
+- **Retrieval Evaluations**: Found in README.md
+- **Run the eval**: Found in README.md
+- **SDK**: Found in docs_evaluation_dataset.json
+- **SageMaker**: Found in docs_evaluation_dataset.json
+- **SummaryIndexedVectorDB**: Found in vectordb.py
+- **TTFT**: Found in docs_evaluation_dataset.json
+- **TypeScript**: Found in docs_evaluation_dataset.json
+- **VOYAGE_API_KEY**: Found in README.md, vectordb.py
+- **ValueError**: Found in provider_retrieval.py, eval_end_to_end.py, vectordb.py, prompts.py
+- **VectorDB**: Found in provider_retrieval.py, vectordb.py, prompts.py
+- **XML**: Found in provider_retrieval.py, eval_end_to_end.py, docs_evaluation_dataset.json, prompts.py
+- **YOUR_API_KEY**: Found in README.md
+- **__init__**: Found in vectordb.py
+- **_embed_and_store**: Found in vectordb.py
+- **_rerank_results**: Found in provider_retrieval.py, prompts.py
+- **_retrieve_advanced**: Found in prompts.py
+- **_retrieve_base**: Found in prompts.py
+- **answer_query_advanced**: Found in prompts.py
+- **answer_query_base**: Found in promptfooconfig_end_to_end.yaml, prompts.py
+- **answer_query_level_three**: Found in promptfooconfig_end_to_end.yaml, prompts.py
+- **answer_query_level_two**: Found in promptfooconfig_end_to_end.yaml, prompts.py
+- **anthropic_docs**: Found in provider_retrieval.py, prompts.py
+- **anthropic_docs_rerank**: Found in prompts.py
+- **anthropic_docs_summaries**: Found in provider_retrieval.py, prompts.py
+- **anthropic_docs_summaries_rerank**: Found in provider_retrieval.py
+- **anthropic_summary_indexed_docs**: Found in provider_retrieval.py, prompts.py
+- **api_key**: Found in provider_retrieval.py, eval_end_to_end.py, docs_evaluation_dataset.json, vectordb.py, prompts.py
+- **ast**: Found in eval_retrieval.py
+- **aws_access_key**: Found in docs_evaluation_dataset.json
+- **aws_secret_key**: Found in docs_evaluation_dataset.json
+- **aws_session_token**: Found in docs_evaluation_dataset.json
+- **batch_size**: Found in vectordb.py
+- **calculate_mrr**: Found in eval_retrieval.py
+- **chunk_heading**: Found in provider_retrieval.py, vectordb.py, prompts.py
+- **chunk_link**: Found in provider_retrieval.py
+- **content_block_delta**: Found in docs_evaluation_dataset.json
+- **content_block_start**: Found in docs_evaluation_dataset.json
+- **content_block_stop**: Found in docs_evaluation_dataset.json
+- **correct_answer**: Found in eval_end_to_end.py, docs_evaluation_dataset.json
+- **correct_chunks**: Found in docs_evaluation_dataset.json, eval_retrieval.py
+- **correct_links**: Found in eval_retrieval.py
+- **db_path**: Found in vectordb.py
+- **db_rerank**: Found in provider_retrieval.py, prompts.py
+- **db_summary**: Found in provider_retrieval.py, prompts.py
+- **document_context**: Found in prompts.py
+- **encoding_format**: Found in docs_evaluation_dataset.json
+- **end_to_end_dataset**: Found in promptfooconfig_end_to_end.yaml, README.md
+- **end_to_end_results**: Found in README.md
+- **eval_end_to_end**: Found in README.md
+- **eval_retrieval**: Found in README.md
+- **evaluate_end_to_end**: Found in eval_end_to_end.py
+- **evaluate_retrieval**: Found in eval_retrieval.py
+- **exist_ok**: Found in vectordb.py
+- **explanation_match**: Found in eval_end_to_end.py
+- **generated_answer**: Found in eval_end_to_end.py
+- **get_assert**: Found in eval_end_to_end.py, eval_retrieval.py
+- **indices_str**: Found in provider_retrieval.py, prompts.py
+- **initial_k**: Found in prompts.py
+- **initial_results**: Found in provider_retrieval.py, prompts.py
+- **input_json_delta**: Found in docs_evaluation_dataset.json
+- **input_query**: Found in provider_retrieval.py, prompts.py
+- **input_type**: Found in docs_evaluation_dataset.json
+- **is_correct**: Found in eval_end_to_end.py
+- **is_correct_match**: Found in eval_end_to_end.py
+- **joined_summaries**: Found in provider_retrieval.py, prompts.py
+- **json**: Found in provider_retrieval.py, vectordb.py, prompts.py
+- **literal_eval**: Found in eval_retrieval.py
+- **load_data**: Found in provider_retrieval.py, vectordb.py, prompts.py
+- **load_db**: Found in vectordb.py
+- **max_tokens**: Found in provider_retrieval.py, eval_end_to_end.py, promptfooconfig_end_to_end.yaml, docs_evaluation_dataset.json, prompts.py
+- **message_delta**: Found in docs_evaluation_dataset.json
+- **message_start**: Found in docs_evaluation_dataset.json
+- **message_stop**: Found in docs_evaluation_dataset.json
+- **named_scores**: Found in eval_retrieval.py
+- **new_context**: Found in provider_retrieval.py, prompts.py
+- **numpy**: Found in vectordb.py
+- **os**: Found in provider_retrieval.py, eval_end_to_end.py, vectordb.py, prompts.py
+- **overall_score**: Found in eval_retrieval.py
+- **overloaded_error**: Found in docs_evaluation_dataset.json
+- **partial_json**: Found in docs_evaluation_dataset.json
+- **pickle**: Found in vectordb.py
+- **promptfoo_datasets**: Found in promptfooconfig_end_to_end.yaml, promptfooconfig_retrieval.yaml
+- **promptfooconfig_end_to_end**: Found in README.md
+- **promptfooconfig_retrieval**: Found in README.md
+- **provider_retrieval**: Found in promptfooconfig_retrieval.yaml
+- **query_cache**: Found in vectordb.py
+- **query_embedding**: Found in vectordb.py
+- **re**: Found in eval_end_to_end.py
+- **relevance_score**: Found in provider_retrieval.py, prompts.py
+- **relevant_indices**: Found in provider_retrieval.py, prompts.py
+- **reranked_results**: Found in provider_retrieval.py, prompts.py
+- **response_text**: Found in provider_retrieval.py, eval_end_to_end.py, prompts.py
+- **retrieval_dataset**: Found in promptfooconfig_retrieval.yaml, README.md
+- **retrieval_results**: Found in README.md
+- **retrieve_base**: Found in provider_retrieval.py, promptfooconfig_retrieval.yaml
+- **retrieve_level_three**: Found in provider_retrieval.py, promptfooconfig_retrieval.yaml
+- **retrieve_level_two**: Found in provider_retrieval.py, promptfooconfig_retrieval.yaml, prompts.py
+- **retrieved_links**: Found in eval_retrieval.py
+- **save_db**: Found in vectordb.py
+- **search**: Found in vectordb.py
+- **similarity_threshold**: Found in vectordb.py
+- **stop_reason**: Found in docs_evaluation_dataset.json
+- **stop_sequences**: Found in provider_retrieval.py, eval_end_to_end.py, prompts.py
+- **summary_indexed_vector_db**: Found in vectordb.py
+- **text_delta**: Found in docs_evaluation_dataset.json
+- **text_stream**: Found in docs_evaluation_dataset.json
+- **tool_choice**: Found in docs_evaluation_dataset.json
+- **tool_result**: Found in docs_evaluation_dataset.json
+- **tool_use**: Found in docs_evaluation_dataset.json
+- **top_examples**: Found in vectordb.py
+- **top_indices**: Found in vectordb.py
+- **true_positives**: Found in eval_retrieval.py
+- **vector_db**: Found in vectordb.py
+- **voyageai**: Found in vectordb.py
+
+---
+*Generated by Repo Book Generator v1.0.0*

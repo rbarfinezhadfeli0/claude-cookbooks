@@ -1,0 +1,328 @@
+# Keywords Summary: misc
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **AAPL**: Found in metaprompt.ipynb
+- **ACME**: Found in generate_test_cases.ipynb
+- **ALLOW**: Found in building_moderation_filter.ipynb
+- **AND**: Found in speculative_prompt_caching.ipynb
+- **ANTHROPIC_API_KEY**: Found in using_citations.ipynb, metaprompt.ipynb
+- **API**: Found in sampling_past_max_tokens.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **AWS**: Found in using_citations.ipynb
+- **AsyncAnthropic**: Found in speculative_prompt_caching.ipynb
+- **AsyncClient**: Found in speculative_prompt_caching.ipynb
+- **BEFORE**: Found in metaprompt.ipynb
+- **BEGIN**: Found in metaprompt.ipynb
+- **BLOCK**: Found in building_moderation_filter.ipynb
+- **BeautifulSoup**: Found in prompt_caching.ipynb
+- **BetaMessageBatch**: Found in batch_processing.ipynb
+- **BtShared**: Found in speculative_prompt_caching.ipynb
+- **CATEGORY**: Found in building_moderation_filter.ipynb
+- **CLIENT**: Found in generate_test_cases.ipynb, metaprompt.ipynb
+- **COMPANY_NAME**: Found in metaprompt.ipynb
+- **COMPARISON**: Found in speculative_prompt_caching.ipynb
+- **CONSTRUCT_VARIABLES_BLOCK**: Found in generate_test_cases.ipynb
+- **CONSTRUCT_VARIABLES_NAMES**: Found in generate_test_cases.ipynb
+- **CREATE**: Found in how_to_make_sql_queries.ipynb
+- **CUSTOMER_EMAIL**: Found in metaprompt.ipynb
+- **ConversationHistory**: Found in prompt_caching.ipynb
+- **DEFAULT_CLIENT_ARGS**: Found in speculative_prompt_caching.ipynb
+- **DIALOGUE**: Found in metaprompt.ipynb
+- **DNA**: Found in batch_processing.ipynb
+- **DOCUMENT**: Found in metaprompt.ipynb
+- **DOCUMENTS**: Found in generate_test_cases.ipynb
+- **DOTALL**: Found in building_evals.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, metaprompt.ipynb
+- **ELFX**: Found in pdf_upload_summarization.ipynb
+- **EMPLOYEES**: Found in how_to_make_sql_queries.ipynb
+- **EXAMPLES**: Found in generate_test_cases.ipynb
+- **EXISTS**: Found in how_to_make_sql_queries.ipynb
+- **FAQ**: Found in generate_test_cases.ipynb, metaprompt.ipynb
+- **FROM**: Found in how_to_make_sql_queries.ipynb
+- **FUNCTIONS**: Found in metaprompt.ipynb
+- **HERE**: Found in sampling_past_max_tokens.ipynb
+- **IMPROVEMENTS**: Found in speculative_prompt_caching.ipynb
+- **INSERT**: Found in how_to_make_sql_queries.ipynb
+- **INTEGER**: Found in how_to_make_sql_queries.ipynb
+- **INTO**: Found in how_to_make_sql_queries.ipynb
+- **JSON**: Found in how_to_enable_json_mode.ipynb
+- **KEY**: Found in sampling_past_max_tokens.ipynb, how_to_make_sql_queries.ipynb
+- **LLC**: Found in metaprompt.ipynb
+- **LLM**: Found in using_citations.ipynb
+- **LVIII**: Found in building_evals.ipynb
+- **LeBron**: Found in how_to_enable_json_mode.ipynb
+- **MATH**: Found in metaprompt.ipynb
+- **MENU**: Found in metaprompt.ipynb
+- **MODEL**: Found in speculative_prompt_caching.ipynb
+- **MODEL_NAME**: Found in building_evals.ipynb, batch_processing.ipynb, pdf_upload_summarization.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **NFL**: Found in building_evals.ipynb
+- **NOT**: Found in how_to_make_sql_queries.ipynb, metaprompt.ipynb
+- **PDF**: Found in using_citations.ipynb, pdf_upload_summarization.ipynb
+- **PERFORMANCE**: Found in speculative_prompt_caching.ipynb
+- **PRAGMA**: Found in how_to_make_sql_queries.ipynb
+- **PREFERENCES**: Found in metaprompt.ipynb
+- **PRIMARY**: Found in how_to_make_sql_queries.ipynb
+- **PROMPT_TEMPLATE**: Found in generate_test_cases.ipynb
+- **PayPal**: Found in generate_test_cases.ipynb
+- **PetWorld**: Found in using_citations.ipynb
+- **QSTZLOKP**: Found in metaprompt.ipynb
+- **QUESTION**: Found in using_citations.ipynb, generate_test_cases.ipynb, metaprompt.ipynb
+- **RLAIF**: Found in using_citations.ipynb
+- **RMC**: Found in building_moderation_filter.ipynb
+- **RequestCounts**: Found in batch_processing.ipynb
+- **SELECT**: Found in how_to_make_sql_queries.ipynb
+- **SQL**: Found in how_to_make_sql_queries.ipynb
+- **SQLITE_SOURCES**: Found in speculative_prompt_caching.ipynb
+- **TABLE**: Found in how_to_make_sql_queries.ipynb
+- **TASK**: Found in metaprompt.ipynb
+- **TEXT**: Found in how_to_make_sql_queries.ipynb
+- **THESE**: Found in metaprompt.ipynb
+- **TTFT**: Found in speculative_prompt_caching.ipynb
+- **TestCompany**: Found in metaprompt.ipynb
+- **TextBlock**: Found in sampling_past_max_tokens.ipynb, prompt_caching.ipynb
+- **TickerNotFound**: Found in metaprompt.ipynb
+- **TzInfo**: Found in batch_processing.ipynb
+- **URL**: Found in read_web_pages_with_haiku.ipynb
+- **USD**: Found in generate_test_cases.ipynb, metaprompt.ipynb
+- **USER_EXAMPLES**: Found in generate_test_cases.ipynb
+- **USER_TEXT**: Found in building_moderation_filter.ipynb
+- **UTC**: Found in batch_processing.ipynb
+- **VALUES**: Found in how_to_make_sql_queries.ipynb
+- **VARIABLES**: Found in metaprompt.ipynb
+- **ValueError**: Found in building_evals.ipynb, metaprompt.ipynb
+- **WARNING**: Found in using_citations.ipynb
+- **WHERE**: Found in how_to_make_sql_queries.ipynb
+- **XML**: Found in how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, metaprompt.ipynb
+- **YES**: Found in metaprompt.ipynb
+- **YOUR**: Found in sampling_past_max_tokens.ipynb
+- **YouTube**: Found in building_moderation_filter.ipynb
+- **add_highlight_annot**: Found in using_citations.ipynb
+- **add_turn_assistant**: Found in prompt_caching.ipynb
+- **add_turn_user**: Found in prompt_caching.ipynb
+- **animal_statement**: Found in building_evals.ipynb
+- **animal_statment**: Found in building_evals.ipynb
+- **api_key**: Found in sampling_past_max_tokens.ipynb, using_citations.ipynb, generate_test_cases.ipynb, metaprompt.ipynb
+- **articles_dir**: Found in using_citations.ipynb
+- **ask_claude**: Found in how_to_make_sql_queries.ipynb
+- **assistant_partial**: Found in metaprompt.ipynb
+- **assistant_reply**: Found in prompt_caching.ipynb
+- **athlete_name**: Found in how_to_enable_json_mode.ipynb
+- **athlete_name_dicts**: Found in how_to_enable_json_mode.ipynb
+- **athlete_sports**: Found in how_to_enable_json_mode.ipynb
+- **athlete_sports_dict**: Found in how_to_enable_json_mode.ipynb
+- **bad_example**: Found in metaprompt.ipynb
+- **base_uri**: Found in sampling_past_max_tokens.ipynb, pdf_upload_summarization.ipynb, metaprompt.ipynb
+- **batch_id**: Found in batch_processing.ipynb
+- **batch_requests**: Found in batch_processing.ipynb
+- **batch_result**: Found in batch_processing.ipynb
+- **batch_status**: Found in batch_processing.ipynb
+- **batch_update**: Found in batch_processing.ipynb
+- **batch_update_status**: Found in batch_processing.ipynb
+- **between_tags**: Found in metaprompt.ipynb
+- **binary_data**: Found in batch_processing.ipynb, pdf_upload_summarization.ipynb
+- **book_content**: Found in prompt_caching.ipynb
+- **book_url**: Found in prompt_caching.ipynb
+- **build_grader_prompt**: Found in building_evals.ipynb
+- **build_input_prompt**: Found in building_evals.ipynb
+- **cache_control**: Found in speculative_prompt_caching.ipynb, prompt_caching.ipynb
+- **cache_creation_input_tokens**: Found in speculative_prompt_caching.ipynb, prompt_caching.ipynb
+- **cache_read_input_tokens**: Found in speculative_prompt_caching.ipynb, prompt_caching.ipynb
+- **cache_task**: Found in speculative_prompt_caching.ipynb
+- **cached_message**: Found in speculative_prompt_caching.ipynb
+- **cached_response**: Found in prompt_caching.ipynb
+- **cached_time**: Found in prompt_caching.ipynb
+- **call_claude_with_template**: Found in generate_test_cases.ipynb
+- **cancel_initiated_at**: Found in batch_processing.ipynb
+- **cell_type**: Found in building_evals.ipynb, sampling_past_max_tokens.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **char_location**: Found in using_citations.ipynb
+- **citation_counter**: Found in using_citations.ipynb
+- **citation_dict**: Found in using_citations.ipynb
+- **citation_key**: Found in using_citations.ipynb
+- **citation_num**: Found in using_citations.ipynb
+- **citations_dict**: Found in using_citations.ipynb
+- **citations_list**: Found in using_citations.ipynb
+- **cited_text**: Found in using_citations.ipynb
+- **codemirror_mode**: Found in building_evals.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **company_name**: Found in metaprompt.ipynb
+- **complex_batch_id**: Found in batch_processing.ipynb
+- **construct_example_block**: Found in generate_test_cases.ipynb
+- **construct_examples**: Found in generate_test_cases.ipynb
+- **construct_variables_block**: Found in generate_test_cases.ipynb
+- **construct_variables_names**: Found in generate_test_cases.ipynb
+- **content_block_location**: Found in using_citations.ipynb
+- **context_response**: Found in using_citations.ipynb
+- **conversation_history**: Found in prompt_caching.ipynb
+- **cot_prompt**: Found in building_moderation_filter.ipynb
+- **create_complex_batch**: Found in batch_processing.ipynb
+- **create_initial_message**: Found in speculative_prompt_caching.ipynb
+- **create_task**: Found in speculative_prompt_caching.ipynb
+- **created_at**: Found in batch_processing.ipynb
+- **custom_content_response**: Found in using_citations.ipynb
+- **custom_id**: Found in batch_processing.ipynb
+- **custom_planning**: Found in generate_test_cases.ipynb
+- **customer_email**: Found in metaprompt.ipynb
+- **default_headers**: Found in pdf_upload_summarization.ipynb
+- **display_name**: Found in building_evals.ipynb, sampling_past_max_tokens.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **doc_title**: Found in using_citations.ipynb
+- **document_title**: Found in using_citations.ipynb
+- **download_file**: Found in speculative_prompt_caching.ipynb
+- **elapsed_time**: Found in prompt_caching.ipynb
+- **email_response**: Found in metaprompt.ipynb
+- **end_page**: Found in using_citations.ipynb
+- **end_page_number**: Found in using_citations.ipynb
+- **end_time**: Found in prompt_caching.ipynb
+- **ended_at**: Found in batch_processing.ipynb
+- **example_call**: Found in metaprompt.ipynb
+- **example_guidelines**: Found in building_moderation_filter.ipynb
+- **examples_block**: Found in generate_test_cases.ipynb
+- **examples_prompt**: Found in building_moderation_filter.ipynb
+- **execute_result**: Found in how_to_enable_json_mode.ipynb
+- **execution_count**: Found in building_evals.ipynb, sampling_past_max_tokens.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **expires_at**: Found in batch_processing.ipynb
+- **ext_list**: Found in how_to_enable_json_mode.ipynb, metaprompt.ipynb
+- **extract_between_tags**: Found in how_to_enable_json_mode.ipynb, metaprompt.ipynb
+- **extract_json**: Found in how_to_enable_json_mode.ipynb
+- **extract_prompt**: Found in metaprompt.ipynb
+- **extract_variables**: Found in generate_test_cases.ipynb, metaprompt.ipynb
+- **extracted_prompt_template**: Found in metaprompt.ipynb
+- **extracted_variables**: Found in generate_test_cases.ipynb
+- **fetch_article_content**: Found in prompt_caching.ipynb
+- **file_contents**: Found in prompt_caching.ipynb
+- **file_extension**: Found in building_evals.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **file_name**: Found in pdf_upload_summarization.ipynb
+- **filled_template**: Found in generate_test_cases.ipynb
+- **final_output**: Found in using_citations.ipynb
+- **first_token_time**: Found in speculative_prompt_caching.ipynb
+- **follow_redirects**: Found in speculative_prompt_caching.ipynb
+- **format_prompt_template_for_synth_evals**: Found in generate_test_cases.ipynb
+- **formatted_response**: Found in using_citations.ipynb
+- **formatted_text**: Found in using_citations.ipynb
+- **full_message**: Found in speculative_prompt_caching.ipynb
+- **function_call**: Found in metaprompt.ipynb
+- **function_description**: Found in metaprompt.ipynb
+- **function_name**: Found in metaprompt.ipynb
+- **function_result**: Found in metaprompt.ipynb
+- **get_completion**: Found in building_evals.ipynb, pdf_upload_summarization.ipynb
+- **get_current_stock_price**: Found in metaprompt.ipynb
+- **get_current_temp**: Found in metaprompt.ipynb
+- **get_final_message**: Found in speculative_prompt_caching.ipynb
+- **get_sort_key**: Found in using_citations.ipynb
+- **get_sqlite_sources**: Found in speculative_prompt_caching.ipynb
+- **get_test_data**: Found in generate_test_cases.ipynb
+- **get_text**: Found in prompt_caching.ipynb
+- **get_ticker_symbol**: Found in metaprompt.ipynb
+- **get_turns**: Found in prompt_caching.ipynb
+- **golden_answer**: Found in building_evals.ipynb
+- **good_example**: Found in metaprompt.ipynb
+- **grade_completion**: Found in building_evals.ipynb
+- **help_center_articles**: Found in using_citations.ipynb
+- **homer_results**: Found in pdf_upload_summarization.ipynb
+- **image_file**: Found in batch_processing.ipynb
+- **image_path**: Found in batch_processing.ipynb
+- **in_progress**: Found in batch_processing.ipynb
+- **initial_message**: Found in speculative_prompt_caching.ipynb
+- **input_tokens**: Found in speculative_prompt_caching.ipynb, prompt_caching.ipynb
+- **input_tokens_cache_create**: Found in prompt_caching.ipynb
+- **input_tokens_cache_read**: Found in prompt_caching.ipynb
+- **json_end**: Found in how_to_enable_json_mode.ipynb
+- **json_start**: Found in how_to_enable_json_mode.ipynb
+- **kindergarten_abstract**: Found in pdf_upload_summarization.ipynb
+- **language_info**: Found in building_evals.ipynb, sampling_past_max_tokens.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **make_cached_api_call**: Found in prompt_caching.ipynb
+- **make_non_cached_api_call**: Found in prompt_caching.ipynb
+- **max_tokens**: Found in building_evals.ipynb, sampling_past_max_tokens.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **media_type**: Found in batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb
+- **message_batch**: Found in batch_processing.ipynb
+- **metaprompt_response**: Found in metaprompt.ipynb
+- **moderate_text**: Found in building_moderation_filter.ipynb
+- **monitor_batch**: Found in batch_processing.ipynb
+- **moosewood_methods**: Found in pdf_upload_summarization.ipynb
+- **nbconvert_exporter**: Found in building_evals.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **nbformat_minor**: Found in building_evals.ipynb, sampling_past_max_tokens.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **non_cached_response**: Found in prompt_caching.ipynb
+- **non_cached_time**: Found in prompt_caching.ipynb
+- **orig_nbformat**: Found in pdf_upload_summarization.ipynb
+- **output_json**: Found in how_to_enable_json_mode.ipynb
+- **output_pdf_path**: Found in using_citations.ipynb
+- **output_tokens**: Found in speculative_prompt_caching.ipynb, prompt_caching.ipynb
+- **output_type**: Found in building_evals.ipynb, sampling_past_max_tokens.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **page_content**: Found in read_web_pages_with_haiku.ipynb
+- **page_location**: Found in using_citations.ipynb
+- **page_num**: Found in using_citations.ipynb
+- **pdf_citations**: Found in using_citations.ipynb
+- **pdf_data**: Found in using_citations.ipynb
+- **pdf_file**: Found in pdf_upload_summarization.ipynb
+- **pdf_path**: Found in using_citations.ipynb
+- **pdf_response**: Found in using_citations.ipynb
+- **percentage_cached**: Found in prompt_caching.ipynb
+- **planning_match**: Found in generate_test_cases.ipynb
+- **planning_text**: Found in generate_test_cases.ipynb
+- **polling_interval**: Found in batch_processing.ipynb
+- **post_titles**: Found in building_moderation_filter.ipynb
+- **pretty_print**: Found in metaprompt.ipynb
+- **print_query_statistics**: Found in speculative_prompt_caching.ipynb
+- **process_results**: Found in batch_processing.ipynb
+- **processing_status**: Found in batch_processing.ipynb
+- **prompt_template**: Found in building_moderation_filter.ipynb, generate_test_cases.ipynb
+- **prompt_with_variables**: Found in metaprompt.ipynb
+- **pygments_lexer**: Found in building_evals.ipynb, batch_processing.ipynb, using_citations.ipynb, pdf_upload_summarization.ipynb, speculative_prompt_caching.ipynb, building_moderation_filter.ipynb, prompt_caching.ipynb, how_to_enable_json_mode.ipynb, generate_test_cases.ipynb, how_to_make_sql_queries.ipynb, read_web_pages_with_haiku.ipynb, metaprompt.ipynb
+- **query_type**: Found in speculative_prompt_caching.ipynb
+- **raise_for_status**: Found in speculative_prompt_caching.ipynb
+- **raw_response**: Found in using_citations.ipynb
+- **remove_empty_tags**: Found in metaprompt.ipynb
+- **request_counts**: Found in batch_processing.ipynb
+- **required_argument**: Found in metaprompt.ipynb
+- **results_url**: Found in batch_processing.ipynb
+- **rollercoaster_guidelines**: Found in building_moderation_filter.ipynb
+- **sample_data**: Found in how_to_make_sql_queries.ipynb
+- **sample_one_token**: Found in speculative_prompt_caching.ipynb
+- **schema_str**: Found in how_to_make_sql_queries.ipynb
+- **search_for**: Found in using_citations.ipynb
+- **set_colors**: Found in using_citations.ipynb
+- **simulate_conversation**: Found in prompt_caching.ipynb
+- **sorted_citations**: Found in using_citations.ipynb
+- **source_files**: Found in speculative_prompt_caching.ipynb
+- **speculative_prompt_caching_demo**: Found in speculative_prompt_caching.ipynb
+- **speculative_total**: Found in speculative_prompt_caching.ipynb
+- **speculative_ttft**: Found in speculative_prompt_caching.ipynb
+- **sql_query**: Found in how_to_make_sql_queries.ipynb
+- **standard_prompt_caching_demo**: Found in speculative_prompt_caching.ipynb
+- **standard_total**: Found in speculative_prompt_caching.ipynb
+- **standard_ttft**: Found in speculative_prompt_caching.ipynb
+- **start_block_index**: Found in using_citations.ipynb
+- **start_char_index**: Found in using_citations.ipynb
+- **start_page**: Found in using_citations.ipynb
+- **start_page_number**: Found in using_citations.ipynb
+- **start_time**: Found in speculative_prompt_caching.ipynb, prompt_caching.ipynb
+- **status_code**: Found in read_web_pages_with_haiku.ipynb
+- **stop_reason**: Found in sampling_past_max_tokens.ipynb
+- **synth_eval_prompt_ready**: Found in generate_test_cases.ipynb
+- **synth_test_data_prompt_template_with_example**: Found in generate_test_cases.ipynb
+- **synth_test_data_prompt_template_without_example**: Found in generate_test_cases.ipynb
+- **system_message**: Found in prompt_caching.ipynb
+- **table_info**: Found in how_to_make_sql_queries.ipynb
+- **test_db**: Found in how_to_make_sql_queries.ipynb
+- **text_instances**: Found in using_citations.ipynb
+- **text_stream**: Found in speculative_prompt_caching.ipynb
+- **text_to_find**: Found in using_citations.ipynb
+- **title_line**: Found in using_citations.ipynb
+- **total_improvement**: Found in speculative_prompt_caching.ipynb
+- **total_input_tokens**: Found in prompt_caching.ipynb
+- **total_time**: Found in speculative_prompt_caching.ipynb
+- **ttft_improvement**: Found in speculative_prompt_caching.ipynb
+- **user_comments**: Found in building_moderation_filter.ipynb
+- **user_content**: Found in building_evals.ipynb
+- **user_post**: Found in building_moderation_filter.ipynb
+- **user_question**: Found in speculative_prompt_caching.ipynb
+- **user_text**: Found in building_moderation_filter.ipynb
+- **user_turns_processed**: Found in prompt_caching.ipynb
+- **var_match**: Found in generate_test_cases.ipynb
+- **variable_dict**: Found in generate_test_cases.ipynb
+- **variable_string**: Found in metaprompt.ipynb
+- **variable_values**: Found in metaprompt.ipynb
+- **visualize_citations**: Found in using_citations.ipynb
+- **visualize_raw_response**: Found in using_citations.ipynb
+
+---
+*Generated by Repo Book Generator v1.0.0*

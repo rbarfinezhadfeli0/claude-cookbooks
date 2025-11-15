@@ -1,0 +1,797 @@
+# Keywords Summary: capabilities/summarization/data
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ABA**: Found in sample-lease1.txt
+- **ABOVE**: Found in results.csv, sample-lease6.txt
+- **ACCEPTANCE**: Found in sample-lease4.txt, sample-lease7.txt
+- **ACCEPTS**: Found in results.csv, sample-lease5.txt
+- **ACCESS**: Found in results.csv, sample-lease7.txt
+- **ACCORD**: Found in results.csv, sample-lease3.txt
+- **ACCORDING**: Found in sample-lease3.txt
+- **ACH**: Found in results.csv, sample-lease6.txt
+- **ACKNOWLEDGE**: Found in sample-lease5.txt
+- **ACKNOWLEDGEMENT**: Found in sample-lease5.txt
+- **ACKNOWLEDGES**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **ACKNOWLEDGMENT**: Found in sample-lease5.txt
+- **ACT**: Found in results.csv, sample-lease6.txt
+- **ACTING**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **ACTION**: Found in results.csv, sample-lease1.txt, multiple_subleases.py, sample-lease6.txt
+- **ACTIONS**: Found in results.csv, sample-lease1.txt
+- **ADA**: Found in sample-lease1.txt
+- **ADDITION**: Found in results.csv, sample-lease5.txt
+- **ADDITIONAL**: Found in results.csv, sample-lease1.txt, sample-lease7.txt
+- **ADDRESS**: Found in results.csv, sample-lease7.txt
+- **ADHERENCE**: Found in sample-lease1.txt
+- **ADJUSTMENT**: Found in sample-lease3.txt
+- **ADVERTISING**: Found in sample-lease7.txt
+- **AFTER**: Found in sample-lease1.txt, sample-lease6.txt
+- **AGAINST**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **AGENT**: Found in sample-lease5.txt, sample-lease6.txt
+- **AGREE**: Found in results.csv, sample-lease5.txt
+- **AGREEING**: Found in results.csv, sample-lease1.txt
+- **AGREEMENT**: Found in sample-lease8.txt, results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt, sample-lease7.txt
+- **AGREEMENTS**: Found in results.csv, sample-lease4.txt, sample-lease2.txt
+- **AGREES**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **ALC**: Found in results.csv, sample-lease2.txt
+- **ALL**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **ALLEGED**: Found in results.csv, sample-lease5.txt
+- **ALONG**: Found in sample-lease3.txt
+- **ALSO**: Found in sample-lease1.txt, sample-lease3.txt
+- **ALTERATIONS**: Found in results.csv, sample-lease1.txt, multiple_subleases.py, sample-lease3.txt, sample-lease7.txt
+- **AMOUNT**: Found in sample-lease9-summary.txt
+- **AMTRAK**: Found in results.csv, sample-lease1.txt
+- **AND**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt, sample-lease7.txt
+- **ANNUAL**: Found in results.csv, sample-lease1.txt
+- **ANSI**: Found in results.csv, sample-lease5.txt, sample-lease6.txt
+- **ANY**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6.txt
+- **ANYONE**: Found in results.csv, sample-lease5.txt
+- **ANYTHING**: Found in results.csv, sample-lease5.txt
+- **API**: Found in results.csv
+- **APPLICABLE**: Found in results.csv, sample-lease5.txt
+- **ARE**: Found in results.csv, sample-lease5.txt
+- **AREAS**: Found in results.csv, sample-lease1.txt, sample-lease7.txt
+- **ARISING**: Found in results.csv, sample-lease5.txt
+- **ARTICLE**: Found in results.csv, sample-lease5.txt, sample-lease4.txt, sample-lease2.txt, sample-lease3.txt
+- **ASPECTS**: Found in results.csv, sample-lease5.txt
+- **ASSIGNMENT**: Found in results.csv, sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **ATTEST**: Found in sample-lease1.txt
+- **ATTN**: Found in results.csv, sample-lease5.txt
+- **ATTORNEY**: Found in results.csv, sample-lease1.txt, sample-lease6.txt, sample-lease7.txt
+- **ATTORNEYS**: Found in results.csv, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt
+- **ATTORNMENT**: Found in sample-lease7.txt
+- **AURORA**: Found in results.csv, sample-lease3.txt
+- **AUTHORITY**: Found in sample-lease1.txt
+- **AVENUE**: Found in sample-lease3.txt
+- **AWARD**: Found in sample-lease5.txt
+- **BANKRUPTCY**: Found in sample-lease3.txt
+- **BASE**: Found in sample-lease7.txt
+- **BASED**: Found in results.csv, sample-lease1.txt, multiple_subleases.py
+- **BASIC**: Found in results.csv, sample-lease3.txt, sample-lease7.txt
+- **BEARS**: Found in results.csv, sample-lease3.txt
+- **BEEN**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease9.txt
+- **BEFORE**: Found in results.csv, sample-lease5.txt
+- **BEGINNING**: Found in sample-lease3.txt
+- **BEHALF**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **BEING**: Found in results.csv, sample-lease5.txt, sample-lease3.txt
+- **BELOW**: Found in sample-lease5.txt
+- **BERNARD**: Found in sample-lease5.txt
+- **BLOCK**: Found in results.csv, sample-lease3.txt
+- **BLUE**: Found in results.csv, sample-lease4.txt
+- **BOMA**: Found in sample-lease5.txt, sample-lease6.txt
+- **BOUNDARY**: Found in results.csv, sample-lease3.txt
+- **BRANCH**: Found in results.csv, sample-lease3.txt
+- **BRANDYWINE**: Found in results.csv, sample-lease1.txt
+- **BREACH**: Found in sample-lease7.txt
+- **BRING**: Found in results.csv, sample-lease1.txt
+- **BROKEN**: Found in results.csv, sample-lease1.txt
+- **BROKER**: Found in results.csv, sample-lease1.txt, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt, sample-lease7.txt
+- **BROKERS**: Found in sample-lease1.txt
+- **BROTHERS**: Found in results.csv, sample-lease1.txt
+- **BSL**: Found in multiple_subleases.py
+- **BUCK**: Found in results.csv, sample-lease3.txt
+- **BUILDING**: Found in results.csv, sample-lease5.txt, sample-lease3.txt
+- **BUILDINGS**: Found in results.csv, sample-lease5.txt
+- **BURLINGTON**: Found in results.csv, sample-lease3.txt
+- **BUSINESS**: Found in results.csv, sample-lease6.txt, sample-lease7.txt
+- **BUT**: Found in results.csv, sample-lease5.txt
+- **BioGen**: Found in multiple_subleases.py
+- **CACHEFLOW**: Found in results.csv, sample-lease4.txt
+- **CALIFORNIA**: Found in results.csv, sample-lease5.txt
+- **CANADA**: Found in results.csv, sample-lease7.txt
+- **CANAL**: Found in sample-lease3.txt
+- **CAPACITY**: Found in results.csv, sample-lease5.txt
+- **CAPITAL**: Found in results.csv, sample-lease1.txt
+- **CARE**: Found in results.csv, sample-lease7.txt
+- **CASUALTY**: Found in results.csv, sample-lease7.txt
+- **CAUSE**: Found in results.csv, sample-lease3.txt
+- **CDROM**: Found in results.csv, sample-lease4.txt
+- **CENTER**: Found in results.csv, sample-lease3.txt
+- **CENTRE**: Found in results.csv, sample-lease1.txt
+- **CEO**: Found in results.csv, sample-lease2.txt, sample-lease6.txt, sample-lease3.txt
+- **CERCLA**: Found in results.csv, sample-lease1.txt, sample-lease6.txt
+- **CERTAIN**: Found in sample-lease1.txt
+- **CERTIFICATE**: Found in sample-lease1.txt
+- **CERTIFICATES**: Found in results.csv, sample-lease3.txt, sample-lease7.txt
+- **CFO**: Found in results.csv, sample-lease5.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt
+- **CFR**: Found in sample-lease1.txt
+- **CHARGE**: Found in sample-lease7.txt
+- **CHARGES**: Found in results.csv, sample-lease1.txt
+- **CHIANG**: Found in sample-lease7.txt
+- **CHINA**: Found in results.csv, sample-lease7.txt
+- **CIRA**: Found in sample-lease1.txt
+- **CITY**: Found in results.csv, sample-lease3.txt
+- **CLAIM**: Found in results.csv, sample-lease1.txt
+- **CLAIMED**: Found in results.csv, sample-lease6.txt
+- **CLAIMING**: Found in sample-lease1.txt, sample-lease6.txt
+- **CLAIMS**: Found in results.csv, sample-lease3.txt
+- **CLEANING**: Found in results.csv, sample-lease1.txt
+- **COAT**: Found in sample-lease4.txt
+- **CODE**: Found in results.csv, sample-lease6.txt
+- **COHEN**: Found in sample-lease1.txt
+- **COMMENCED**: Found in sample-lease1.txt
+- **COMMENCEMENT**: Found in results.csv, sample-lease7.txt
+- **COMMENCING**: Found in results.csv, sample-lease3.txt
+- **COMMERCE**: Found in results.csv, sample-lease6.txt
+- **COMMERCIAL**: Found in sample-lease4.txt, multiple_subleases.py
+- **COMMISSION**: Found in results.csv, sample-lease9.txt, sample-lease7.txt
+- **COMMISSIONER**: Found in results.csv, sample-lease3.txt
+- **COMMISSIONS**: Found in results.csv, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt
+- **COMMON**: Found in results.csv, sample-lease1.txt, sample-lease7.txt
+- **COMMUNICATIONS**: Found in results.csv, sample-lease9.txt
+- **COMPANY**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease9.txt
+- **COMPENSATION**: Found in results.csv, sample-lease6.txt
+- **COMPETENT**: Found in results.csv, sample-lease1.txt
+- **COMPLEX**: Found in results.csv, sample-lease3.txt
+- **COMPLIANCE**: Found in sample-lease3.txt
+- **COMPUGEN**: Found in results.csv, sample-lease2.txt
+- **CONCERNING**: Found in sample-lease5.txt
+- **CONDEMNATION**: Found in sample-lease1.txt, multiple_subleases.py, sample-lease3.txt, sample-lease7.txt
+- **CONDEMNED**: Found in results.csv, sample-lease3.txt
+- **CONDITION**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, sample-lease2.txt
+- **CONDITIONS**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **CONFESS**: Found in results.csv, sample-lease1.txt
+- **CONFESSED**: Found in results.csv, sample-lease1.txt
+- **CONFESSION**: Found in sample-lease1.txt
+- **CONFIDENTIAL**: Found in results.csv, sample-lease9-summary.txt, sample-lease9.txt
+- **CONFIRMATION**: Found in sample-lease1.txt
+- **CONGRESS**: Found in sample-lease6.txt
+- **CONNECTION**: Found in results.csv, sample-lease5.txt
+- **CONOCO**: Found in results.csv, sample-lease5.txt
+- **CONOCOPHILLIPS**: Found in results.csv, sample-lease5.txt
+- **CONSENT**: Found in sample-lease8.txt, results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, sample-lease2.txt, sample-lease3.txt
+- **CONSENTS**: Found in results.csv, sample-lease6.txt
+- **CONSIDERATION**: Found in results.csv, sample-lease1.txt, sample-lease7.txt
+- **CONSPICUOUS**: Found in results.csv, sample-lease5.txt
+- **CONSTITUTIONAL**: Found in results.csv, sample-lease1.txt
+- **CONSTRUCTION**: Found in results.csv, sample-lease1.txt
+- **CONSULTATION**: Found in results.csv, sample-lease6.txt
+- **CONSUMER**: Found in sample-lease6.txt
+- **CONSUMERS**: Found in results.csv, sample-lease6.txt
+- **CONTAINED**: Found in results.csv, sample-lease5.txt
+- **CONTENTS**: Found in results.csv, sample-lease1.txt, sample-lease6.txt
+- **CONTINGENCY**: Found in results.csv, sample-lease1.txt
+- **CONTRARY**: Found in results.csv, sample-lease5.txt
+- **COPY**: Found in results.csv, sample-lease6.txt
+- **CORNER**: Found in sample-lease3.txt
+- **CORPORATION**: Found in sample-lease8.txt, sample-lease7.txt
+- **COST**: Found in sample-lease7.txt
+- **COSTS**: Found in sample-lease4.txt, sample-lease2.txt, sample-lease6.txt, sample-lease3.txt
+- **COUNSEL**: Found in sample-lease1.txt
+- **COUNTERPARTS**: Found in results.csv, sample-lease1.txt
+- **COUNTY**: Found in results.csv, sample-lease5.txt, sample-lease3.txt, sample-lease7.txt
+- **COURT**: Found in results.csv, sample-lease1.txt, sample-lease3.txt
+- **COUSINS**: Found in results.csv, sample-lease6.txt
+- **COVENANT**: Found in sample-lease1.txt
+- **COVENANTS**: Found in sample-lease7.txt
+- **COVER**: Found in sample-lease6.txt
+- **CPA**: Found in results.csv, sample-lease3.txt
+- **CPI**: Found in results.csv, sample-lease6.txt
+- **CPS**: Found in sample-lease4.txt
+- **CREATED**: Found in results.csv, sample-lease1.txt
+- **CREDIT**: Found in results.csv, sample-lease1.txt
+- **CROWN**: Found in results.csv, sample-lease7.txt
+- **CURE**: Found in results.csv, sample-lease5.txt
+- **CUTTER**: Found in results.csv, sample-lease3.txt
+- **CacheFlow**: Found in results.csv, sample-lease4.txt, sample-lease4-summary.txt
+- **ChildProcess**: Found in results.csv
+- **ConocoPhillips**: Found in sample-lease5.txt, sample-lease5-summary.txt
+- **DAMAGE**: Found in results.csv, sample-lease1.txt, multiple_subleases.py
+- **DAMAGES**: Found in results.csv, sample-lease5.txt, sample-lease6.txt
+- **DATE**: Found in results.csv, sample-lease7.txt
+- **DATED**: Found in results.csv, sample-lease3.txt
+- **DCED**: Found in results.csv, sample-lease1.txt
+- **DECEPTIVE**: Found in results.csv, sample-lease6.txt
+- **DEFAULT**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **DEFAULTS**: Found in results.csv, sample-lease1.txt
+- **DEFICIENCY**: Found in sample-lease5.txt
+- **DEFINED**: Found in sample-lease1.txt, sample-lease5.txt
+- **DEFINITIONS**: Found in sample-lease3.txt
+- **DEMISE**: Found in results.csv, sample-lease7.txt
+- **DEMISED**: Found in results.csv, sample-lease1.txt
+- **DENNY**: Found in sample-lease3.txt
+- **DEPORT**: Found in sample-lease7.txt
+- **DEPOSIT**: Found in sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **DESCRIBED**: Found in results.csv, sample-lease3.txt
+- **DESCRIPTION**: Found in sample-lease8.txt, results.csv, sample-lease5.txt, sample-lease3.txt
+- **DESIRES**: Found in results.csv, sample-lease1.txt
+- **DESTRUCTION**: Found in results.csv, multiple_subleases.py, sample-lease3.txt
+- **DETERMINED**: Found in sample-lease1.txt
+- **DISCLAIMERS**: Found in sample-lease5.txt
+- **DISCLAIMS**: Found in results.csv, sample-lease5.txt
+- **DISCUSS**: Found in sample-lease1.txt
+- **DOES**: Found in results.csv, sample-lease5.txt
+- **DONALD**: Found in results.csv, sample-lease5.txt
+- **DTPA**: Found in sample-lease6.txt
+- **DUE**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **DURING**: Found in results.csv, sample-lease1.txt
+- **DeVuono**: Found in results.csv, sample-lease1.txt
+- **DocuSign**: Found in results.csv, sample-lease6.txt
+- **EACH**: Found in results.csv, sample-lease6.txt
+- **EAST**: Found in results.csv, sample-lease3.txt
+- **EASTLAKE**: Found in results.csv, sample-lease5.txt
+- **EDGAR**: Found in sample-lease8.txt
+- **EFFECT**: Found in sample-lease1.txt
+- **EITHER**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **EJECTMENT**: Found in sample-lease1.txt
+- **ELECTRICITY**: Found in results.csv, sample-lease1.txt
+- **EMPLOYEES**: Found in results.csv, sample-lease7.txt
+- **ENCUMBRANCE**: Found in sample-lease4.txt, sample-lease2.txt
+- **ENCUMBRANCES**: Found in results.csv, sample-lease7.txt
+- **ENERGY**: Found in sample-lease3.txt
+- **ENJOYMENT**: Found in results.csv, sample-lease1.txt
+- **ENTERING**: Found in results.csv, sample-lease1.txt
+- **ENTIRE**: Found in results.csv, sample-lease1.txt
+- **ENTITY**: Found in results.csv, sample-lease5.txt
+- **ENTRY**: Found in sample-lease1.txt, sample-lease3.txt
+- **ENUMERATION**: Found in results.csv, sample-lease7.txt
+- **ENVIORNMENT**: Found in results.csv, sample-lease7.txt
+- **ENVIRONMENT**: Found in results.csv, sample-lease7.txt
+- **ENVIRONMENTAL**: Found in results.csv, sample-lease1.txt
+- **EPA**: Found in results.csv, sample-lease6.txt, sample-lease3.txt
+- **EQUINIX**: Found in results.csv, sample-lease9.txt
+- **EQUIPMENT**: Found in results.csv, sample-lease3.txt
+- **ESSENCE**: Found in results.csv, sample-lease1.txt
+- **ESTATE**: Found in results.csv, sample-lease3.txt
+- **ESTOPPEL**: Found in results.csv, sample-lease1.txt, sample-lease3.txt, sample-lease7.txt
+- **EVENT**: Found in results.csv, sample-lease1.txt
+- **EVIDENCE**: Found in sample-lease1.txt
+- **EVP**: Found in results.csv, sample-lease9.txt
+- **EXCHANGE**: Found in results.csv, sample-lease9.txt
+- **EXECUTED**: Found in results.csv, sample-lease1.txt
+- **EXECUTES**: Found in results.csv, sample-lease5.txt
+- **EXECUTING**: Found in results.csv, sample-lease1.txt
+- **EXECUTION**: Found in results.csv, sample-lease1.txt
+- **EXECUTIVE**: Found in sample-lease7.txt
+- **EXHIBIT**: Found in sample-lease8.txt, sample-lease1.txt, multiple_subleases.py, sample-lease3.txt
+- **EXHIBITS**: Found in sample-lease1.txt, sample-lease4.txt, sample-lease2.txt, sample-lease7.txt
+- **EXPANSION**: Found in results.csv, sample-lease1.txt
+- **EXPENSES**: Found in results.csv, sample-lease6.txt, sample-lease3.txt
+- **EXPIRED**: Found in results.csv, sample-lease1.txt
+- **EXPRESS**: Found in sample-lease5.txt
+- **EXPRESSLY**: Found in results.csv, sample-lease5.txt
+- **EXTENSION**: Found in sample-lease1.txt
+- **EXTENT**: Found in multiple_subleases.py
+- **FACT**: Found in results.csv, sample-lease1.txt
+- **FAULTS**: Found in results.csv, sample-lease5.txt
+- **FDIC**: Found in sample-lease4.txt
+- **FEBRUARY**: Found in results.csv, sample-lease7.txt
+- **FEES**: Found in results.csv, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt, sample-lease7.txt
+- **FEET**: Found in sample-lease3.txt
+- **FFE**: Found in sample-lease6.txt
+- **FILE**: Found in results.csv, sample-lease1.txt, sample-lease3.txt
+- **FILED**: Found in results.csv, sample-lease9.txt
+- **FILING**: Found in results.csv, sample-lease5.txt
+- **FINANCE**: Found in sample-lease1.txt
+- **FINANCIAL**: Found in results.csv, sample-lease1.txt
+- **FIRE**: Found in results.csv, sample-lease1.txt
+- **FITNESS**: Found in sample-lease5.txt
+- **FIVE**: Found in results.csv, sample-lease7.txt
+- **FIXED**: Found in results.csv, sample-lease1.txt
+- **FLOOR**: Found in results.csv, sample-lease3.txt
+- **FOLLOWS**: Found in results.csv, sample-lease3.txt
+- **FOR**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease6.txt, sample-lease3.txt, sample-lease7.txt
+- **FOREGOING**: Found in sample-lease1.txt
+- **FORM**: Found in sample-lease1.txt, sample-lease7.txt
+- **FORMER**: Found in results.csv, sample-lease3.txt
+- **FORTH**: Found in sample-lease1.txt
+- **FORTHWITH**: Found in sample-lease1.txt
+- **FOURTH**: Found in sample-lease7.txt
+- **FREE**: Found in results.csv, sample-lease1.txt
+- **FREMONT**: Found in sample-lease3.txt
+- **FROM**: Found in sample-lease6.txt, sample-lease3.txt
+- **FULL**: Found in results.csv, sample-lease1.txt
+- **FULLEST**: Found in multiple_subleases.py
+- **FURTHER**: Found in results.csv, sample-lease1.txt
+- **FURTHERMORE**: Found in sample-lease1.txt
+- **FUTURE**: Found in results.csv, sample-lease7.txt
+- **FedEx**: Found in results.csv, sample-lease3.txt
+- **GENERAL**: Found in results.csv, sample-lease7.txt
+- **GIVE**: Found in results.csv, sample-lease5.txt
+- **GIVEN**: Found in sample-lease5.txt
+- **GIVES**: Found in sample-lease6.txt
+- **GMBH**: Found in sample-lease3.txt
+- **GOVERNING**: Found in sample-lease1.txt
+- **GOVERNMENTAL**: Found in results.csv, sample-lease1.txt
+- **GROUP**: Found in sample-lease3.txt
+- **GUARANTEE**: Found in results.csv, sample-lease7.txt
+- **GUARANTOR**: Found in results.csv, sample-lease3.txt, sample-lease7.txt
+- **GUARANTY**: Found in sample-lease3.txt
+- **HAD**: Found in results.csv, sample-lease1.txt
+- **HAS**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease9.txt
+- **HAVE**: Found in sample-lease1.txt
+- **HAZARDOUS**: Found in results.csv, sample-lease2.txt
+- **HEADINGS**: Found in sample-lease1.txt
+- **HEARING**: Found in results.csv, sample-lease1.txt
+- **HEREBY**: Found in sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6.txt
+- **HEREIN**: Found in sample-lease1.txt
+- **HEREINBEFORE**: Found in sample-lease1.txt
+- **HEREUNDER**: Found in results.csv, sample-lease5.txt, sample-lease6.txt
+- **HIRING**: Found in results.csv, sample-lease7.txt
+- **HOLD**: Found in results.csv, sample-lease5.txt
+- **HOLDOVER**: Found in results.csv, sample-lease1.txt, multiple_subleases.py, sample-lease7.txt
+- **HOYT**: Found in sample-lease3.txt
+- **HPI**: Found in sample-lease6.txt
+- **HVAC**: Found in sample-lease8.txt, results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt
+- **IDENTIFICATION**: Found in results.csv, sample-lease7.txt
+- **IDENTIFIED**: Found in sample-lease6.txt
+- **IDF**: Found in sample-lease3.txt
+- **IFRS**: Found in results.csv, sample-lease3.txt
+- **III**: Found in sample-lease1.txt
+- **IMPLIED**: Found in sample-lease5.txt
+- **IMPLIEDLY**: Found in results.csv, sample-lease5.txt
+- **IMPROVEMENTS**: Found in results.csv, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **IMUX**: Found in sample-lease4.txt
+- **INC**: Found in sample-lease5.txt, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt, sample-lease7.txt
+- **INCLUDING**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **INCLUSIVE**: Found in results.csv, sample-lease3.txt
+- **INDEMNIFICATION**: Found in results.csv, sample-lease1.txt, multiple_subleases.py, sample-lease3.txt, sample-lease7.txt
+- **INDEMNIFY**: Found in results.csv, sample-lease6.txt
+- **INDEMNIFYING**: Found in sample-lease6.txt
+- **INDEPENDENT**: Found in sample-lease1.txt
+- **INDUCE**: Found in results.csv, sample-lease1.txt
+- **INFOBLOX**: Found in results.csv, sample-lease4.txt
+- **INFORMATION**: Found in results.csv, sample-lease1.txt
+- **INITIAL**: Found in results.csv, sample-lease1.txt
+- **INSPECTION**: Found in results.csv, sample-lease5.txt
+- **INSTALLMENTS**: Found in results.csv, sample-lease1.txt
+- **INSURANCE**: Found in results.csv, sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **INTELLIGENTLY**: Found in sample-lease1.txt
+- **INTENTIONALLY**: Found in sample-lease8.txt, results.csv, sample-lease1.txt
+- **INTEREST**: Found in results.csv, sample-lease5.txt
+- **INTERSECTION**: Found in results.csv, sample-lease3.txt
+- **INVESTMENT**: Found in sample-lease3.txt
+- **INVOLVED**: Found in sample-lease7.txt
+- **ISDN**: Found in results.csv, sample-lease4.txt
+- **ISO**: Found in sample-lease5.txt
+- **ISSUE**: Found in results.csv, sample-lease1.txt
+- **ITS**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease6.txt, sample-lease3.txt
+- **InnovateTech**: Found in multiple_subleases.py
+- **JESSICA**: Found in sample-lease7.txt
+- **JSH**: Found in sample-lease5.txt
+- **JUDGMENT**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **JURISDICTION**: Found in results.csv, sample-lease1.txt
+- **JURY**: Found in results.csv, sample-lease1.txt, multiple_subleases.py
+- **KALOBIOS**: Found in sample-lease2.txt
+- **KAPLAN**: Found in results.csv, sample-lease5.txt
+- **KAREN**: Found in results.csv, sample-lease5.txt
+- **KIND**: Found in results.csv, sample-lease5.txt
+- **KING**: Found in results.csv, sample-lease5.txt, sample-lease3.txt
+- **KNOWINGLY**: Found in results.csv, sample-lease1.txt
+- **KNOWN**: Found in results.csv, sample-lease3.txt
+- **KOIZ**: Found in results.csv, sample-lease1.txt
+- **KSOPHF**: Found in results.csv, sample-lease9-summary.txt, sample-lease9.txt
+- **KSOPHN**: Found in sample-lease9.txt
+- **KaloBios**: Found in results.csv, sample-lease2-summary.txt
+- **LAKE**: Found in results.csv, sample-lease3.txt
+- **LAND**: Found in results.csv, sample-lease3.txt
+- **LANDLORD**: Found in sample-lease8.txt, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt, sample-lease3.txt
+- **LANDS**: Found in sample-lease3.txt
+- **LAW**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6.txt
+- **LAWFUL**: Found in results.csv, sample-lease1.txt
+- **LAWS**: Found in sample-lease3.txt
+- **LEASE**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt, sample-lease3.txt, sample-lease7.txt
+- **LEASED**: Found in sample-lease1.txt
+- **LEED**: Found in sample-lease3.txt
+- **LEGAL**: Found in results.csv, sample-lease1.txt, sample-lease3.txt
+- **LENDER**: Found in results.csv, sample-lease3.txt
+- **LESSOR**: Found in results.csv, sample-lease5.txt, sample-lease4.txt
+- **LETTER**: Found in sample-lease1.txt, sample-lease3.txt
+- **LIABILITIES**: Found in results.csv, sample-lease5.txt
+- **LIABILITY**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **LIABLE**: Found in results.csv, sample-lease5.txt, sample-lease6.txt
+- **LIANG**: Found in sample-lease7.txt
+- **LIEN**: Found in results.csv, sample-lease1.txt
+- **LIENS**: Found in sample-lease1.txt, sample-lease6.txt, sample-lease7.txt
+- **LIMITATION**: Found in results.csv, sample-lease5.txt, sample-lease6.txt
+- **LIMITED**: Found in sample-lease5.txt
+- **LINE**: Found in results.csv, sample-lease3.txt
+- **LLC**: Found in sample-lease1-summary.txt, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6-summary.txt, sample-lease6.txt, sample-lease9-summary.txt, sample-lease5-summary.txt, sample-lease9.txt, sample-lease3.txt, sample-lease3-summary.txt
+- **LLP**: Found in results.csv, sample-lease1.txt, multiple_subleases.py
+- **LOCATED**: Found in results.csv, sample-lease5.txt
+- **LOGO**: Found in sample-lease3.txt
+- **LOOK**: Found in results.csv, sample-lease5.txt
+- **LOP**: Found in results.csv, sample-lease9.txt
+- **LOSSES**: Found in results.csv, sample-lease5.txt
+- **LOT**: Found in results.csv, sample-lease3.txt
+- **LOTS**: Found in sample-lease3.txt
+- **LUIS**: Found in sample-lease5.txt
+- **LaSalle**: Found in sample-lease6.txt
+- **MADE**: Found in sample-lease1.txt, sample-lease5.txt
+- **MAI**: Found in sample-lease1.txt
+- **MAINTENANCE**: Found in results.csv, sample-lease1.txt, multiple_subleases.py, sample-lease3.txt
+- **MAKING**: Found in sample-lease1.txt
+- **MANAGEMENT**: Found in sample-lease1.txt
+- **MANAGING**: Found in results.csv, sample-lease5.txt
+- **MAPS**: Found in results.csv, sample-lease3.txt
+- **MARCH**: Found in results.csv, sample-lease7.txt
+- **MARGIN**: Found in sample-lease3.txt
+- **MASTER**: Found in results.csv, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt
+- **MATERIALS**: Found in results.csv, sample-lease2.txt
+- **MATTER**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py
+- **MATTERS**: Found in sample-lease1.txt
+- **MAY**: Found in sample-lease1.txt
+- **MEANING**: Found in sample-lease1.txt
+- **MERCHANTABILITY**: Found in results.csv, sample-lease5.txt
+- **MICHAEL**: Found in sample-lease7.txt
+- **MISCELLANEOUS**: Found in sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **MISCONDUCT**: Found in sample-lease5.txt
+- **MITIGATION**: Found in results.csv, sample-lease1.txt
+- **MLS**: Found in results.csv, sample-lease7.txt
+- **MODIFICATION**: Found in results.csv, sample-lease1.txt
+- **MODIFY**: Found in sample-lease1.txt
+- **MONEY**: Found in sample-lease1.txt
+- **MONTHLY**: Found in results.csv, sample-lease1.txt
+- **MOORMAN**: Found in results.csv, sample-lease7.txt
+- **MORE**: Found in results.csv, sample-lease1.txt
+- **MORTGAGEE**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **MORTGAGES**: Found in sample-lease5.txt
+- **MOST**: Found in results.csv, sample-lease3.txt
+- **MSA**: Found in results.csv, sample-lease9.txt
+- **MULTIPLE**: Found in results.csv, sample-lease1.txt
+- **McEntee**: Found in sample-lease1.txt
+- **NAI**: Found in sample-lease1.txt
+- **NEGATES**: Found in results.csv, sample-lease5.txt
+- **NEGATIVED**: Found in results.csv, sample-lease5.txt
+- **NEGLIGENCE**: Found in sample-lease5.txt
+- **NEGLIGENT**: Found in sample-lease6.txt
+- **NEITHER**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **NEW**: Found in results.csv, sample-lease3.txt
+- **NIA**: Found in sample-lease6.txt
+- **NON**: Found in sample-lease7.txt
+- **NOR**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **NORTH**: Found in results.csv, sample-lease3.txt
+- **NORTHEASTERLY**: Found in results.csv, sample-lease3.txt
+- **NORTHERLY**: Found in results.csv, sample-lease3.txt
+- **NORTHERN**: Found in results.csv, sample-lease3.txt
+- **NOT**: Found in results.csv, sample-lease5.txt, sample-lease6.txt
+- **NOTARY**: Found in sample-lease3.txt, sample-lease7.txt
+- **NOTICE**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **NOTICES**: Found in results.csv, sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **NOTIFIED**: Found in results.csv, sample-lease5.txt
+- **NOTWITHSTANDING**: Found in results.csv, sample-lease5.txt
+- **NOVEMBER**: Found in results.csv, sample-lease3.txt
+- **NOW**: Found in sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt
+- **NULLIFY**: Found in sample-lease1.txt
+- **NanoSphere**: Found in multiple_subleases.py
+- **OBISPO**: Found in sample-lease5.txt
+- **OBLIGATION**: Found in results.csv, sample-lease1.txt
+- **OBLIGATIONS**: Found in results.csv, sample-lease5.txt, sample-lease6.txt
+- **OBTAINING**: Found in sample-lease1.txt
+- **OFAC**: Found in multiple_subleases.py
+- **OFFER**: Found in results.csv, sample-lease1.txt
+- **OFFICE**: Found in results.csv, sample-lease5.txt, sample-lease3.txt, sample-lease7.txt
+- **OFFICIAL**: Found in results.csv, sample-lease3.txt
+- **OLYMPIA**: Found in results.csv, sample-lease3.txt
+- **OMISSION**: Found in sample-lease6.txt
+- **OMITTED**: Found in sample-lease8.txt, results.csv
+- **ONE**: Found in results.csv, sample-lease1.txt, sample-lease6.txt, sample-lease7.txt
+- **OPERATING**: Found in results.csv, sample-lease9.txt
+- **OPPORTUNITY**: Found in results.csv, sample-lease1.txt
+- **ORDER**: Found in sample-lease5.txt
+- **ORGANIZATION**: Found in results.csv, sample-lease7.txt
+- **OTHER**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, sample-lease2.txt, sample-lease6.txt
+- **OUT**: Found in results.csv, sample-lease5.txt
+- **OWN**: Found in sample-lease1.txt, sample-lease6.txt
+- **PAGE**: Found in results.csv, sample-lease5.txt, sample-lease6.txt, sample-lease3.txt
+- **PAID**: Found in sample-lease7.txt
+- **PARAGRAPHS**: Found in sample-lease1.txt
+- **PARCEL**: Found in sample-lease3.txt
+- **PARKING**: Found in results.csv, sample-lease4.txt, sample-lease2.txt, sample-lease3.txt
+- **PARTICIPATION**: Found in results.csv, sample-lease1.txt
+- **PARTICULAR**: Found in results.csv, sample-lease5.txt
+- **PARTIES**: Found in sample-lease5.txt, sample-lease6.txt, sample-lease7.txt
+- **PARTY**: Found in sample-lease5.txt, sample-lease6.txt
+- **PASS**: Found in results.csv
+- **PAYMENTS**: Found in sample-lease4.txt, sample-lease2.txt
+- **PER**: Found in results.csv, sample-lease1.txt
+- **PERFORMED**: Found in results.csv, sample-lease1.txt
+- **PERMITTED**: Found in multiple_subleases.py
+- **PERSON**: Found in sample-lease1.txt, sample-lease7.txt
+- **PERSONAL**: Found in sample-lease5.txt
+- **PERSONALLY**: Found in results.csv, sample-lease5.txt
+- **PERSONS**: Found in results.csv, sample-lease1.txt
+- **PHARMACEUTICALS**: Found in sample-lease2.txt
+- **PHILLIPS**: Found in results.csv, sample-lease5.txt
+- **PHYSICAL**: Found in results.csv, sample-lease5.txt
+- **PLAN**: Found in sample-lease1.txt, sample-lease3.txt
+- **PLAT**: Found in results.csv, sample-lease3.txt
+- **PLATS**: Found in results.csv, sample-lease3.txt
+- **PLAZA**: Found in results.csv, sample-lease6.txt, sample-lease7.txt
+- **POINT**: Found in results.csv, sample-lease3.txt
+- **POLICY**: Found in sample-lease3.txt
+- **PORTION**: Found in results.csv, sample-lease9.txt
+- **PORTIONS**: Found in sample-lease3.txt
+- **POSSESSION**: Found in results.csv, sample-lease1.txt, sample-lease3.txt
+- **PRACTICES**: Found in sample-lease6.txt
+- **PREJUDGMENT**: Found in results.csv, sample-lease1.txt
+- **PREMISES**: Found in sample-lease8.txt, results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **PRESENT**: Found in sample-lease5.txt
+- **PRESIDENT**: Found in results.csv, sample-lease7.txt
+- **PRIME**: Found in results.csv, sample-lease5.txt
+- **PRIOR**: Found in sample-lease1.txt
+- **PROCEEDING**: Found in results.csv, sample-lease1.txt, multiple_subleases.py
+- **PROCEEDINGS**: Found in results.csv, sample-lease1.txt
+- **PROCEEDS**: Found in sample-lease5.txt
+- **PROCESS**: Found in results.csv, sample-lease1.txt
+- **PROLONGATION**: Found in results.csv, sample-lease3.txt
+- **PROMISE**: Found in results.csv, sample-lease5.txt
+- **PROPERTY**: Found in results.csv, sample-lease5.txt, sample-lease3.txt, sample-lease7.txt
+- **PRORATED**: Found in sample-lease7.txt
+- **PROTECTION**: Found in sample-lease6.txt, sample-lease3.txt
+- **PROTECTIONS**: Found in results.csv, sample-lease6.txt
+- **PROVIDE**: Found in sample-lease1.txt
+- **PROVIDED**: Found in results.csv, sample-lease1.txt
+- **PROVISION**: Found in results.csv, sample-lease1.txt
+- **PROVISIONS**: Found in results.csv, sample-lease1.txt, sample-lease3.txt
+- **PUBLIC**: Found in sample-lease3.txt, sample-lease7.txt
+- **PURPOSE**: Found in results.csv, sample-lease5.txt, sample-lease7.txt
+- **PURPOSES**: Found in results.csv, sample-lease5.txt
+- **PURSUANT**: Found in sample-lease1.txt
+- **PURSUE**: Found in results.csv, sample-lease1.txt
+- **QLUCOA**: Found in results.csv, sample-lease3.txt
+- **QUALITY**: Found in sample-lease5.txt
+- **QUIET**: Found in results.csv, sample-lease1.txt
+- **RAMIFICATIONS**: Found in results.csv, sample-lease1.txt
+- **RANGE**: Found in results.csv, sample-lease3.txt
+- **RCW**: Found in results.csv, sample-lease5.txt, sample-lease3.txt
+- **READ**: Found in sample-lease1.txt
+- **REAL**: Found in results.csv, sample-lease3.txt
+- **REALTY**: Found in results.csv, sample-lease1.txt
+- **REASON**: Found in results.csv, sample-lease1.txt
+- **REASONABLE**: Found in results.csv, sample-lease5.txt
+- **RECEIVES**: Found in results.csv, sample-lease1.txt
+- **RECITALS**: Found in sample-lease8.txt, results.csv, sample-lease5.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt, sample-lease7.txt
+- **RECORDED**: Found in results.csv, sample-lease3.txt
+- **RECORDING**: Found in results.csv, sample-lease3.txt
+- **RECOVER**: Found in results.csv, sample-lease1.txt
+- **RECOVERY**: Found in sample-lease5.txt
+- **REGARDING**: Found in sample-lease1.txt
+- **REGULATIONS**: Found in sample-lease1.txt, sample-lease3.txt
+- **RELATE**: Found in results.csv, sample-lease6.txt
+- **RELATED**: Found in sample-lease1.txt, sample-lease5.txt, multiple_subleases.py
+- **RELEASE**: Found in results.csv, sample-lease6.txt
+- **RELIED**: Found in sample-lease5.txt
+- **RELOCATION**: Found in sample-lease1.txt
+- **REMAIN**: Found in results.csv, sample-lease1.txt
+- **REMEDIES**: Found in sample-lease1.txt, sample-lease3.txt
+- **REMOVAL**: Found in sample-lease7.txt
+- **RENEWAL**: Found in results.csv, sample-lease1.txt
+- **RENT**: Found in sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **REPAIR**: Found in sample-lease5.txt
+- **REPAIRS**: Found in results.csv, sample-lease1.txt, multiple_subleases.py, sample-lease3.txt
+- **REPRESENTATION**: Found in results.csv, sample-lease5.txt
+- **REPRESENTATIONS**: Found in results.csv, sample-lease1.txt
+- **REPRESENTED**: Found in sample-lease1.txt
+- **REQUESTED**: Found in results.csv, sample-lease9.txt
+- **REQUIREMENTS**: Found in sample-lease3.txt
+- **RESERVED**: Found in results.csv, sample-lease1.txt
+- **RESPECT**: Found in sample-lease5.txt
+- **RESPECTIVE**: Found in multiple_subleases.py
+- **RESPECTS**: Found in results.csv, sample-lease5.txt
+- **RESTORED**: Found in sample-lease1.txt
+- **RESULTING**: Found in results.csv, sample-lease6.txt
+- **RFO**: Found in sample-lease3.txt
+- **RIDERS**: Found in results.csv, sample-lease7.txt
+- **RIGHT**: Found in results.csv, sample-lease1.txt, multiple_subleases.py, sample-lease3.txt
+- **RIGHTS**: Found in results.csv, sample-lease1.txt, sample-lease6.txt
+- **RIGUP**: Found in results.csv, sample-lease6.txt
+- **ROFO**: Found in results.csv, sample-lease3.txt
+- **ROFR**: Found in results.csv, sample-lease6.txt
+- **RSF**: Found in results.csv, sample-lease6.txt, sample-lease3.txt
+- **RULE**: Found in results.csv, sample-lease5.txt
+- **RULES**: Found in results.csv, sample-lease1.txt, sample-lease3.txt
+- **RigUp**: Found in sample-lease6.txt
+- **SAFETY**: Found in results.csv, sample-lease5.txt
+- **SAID**: Found in sample-lease1.txt, sample-lease3.txt
+- **SAME**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **SAN**: Found in results.csv, sample-lease5.txt
+- **SANDILAND**: Found in sample-lease7.txt
+- **SATISFACTION**: Found in sample-lease3.txt
+- **SATISFIED**: Found in results.csv, sample-lease5.txt
+- **SCVWDID**: Found in results.csv, sample-lease9.txt
+- **SEAL**: Found in results.csv, sample-lease7.txt
+- **SEATTLE**: Found in results.csv, sample-lease3.txt
+- **SECTION**: Found in sample-lease5.txt, sample-lease6.txt, sample-lease3.txt
+- **SECURITIES**: Found in results.csv, sample-lease9.txt
+- **SECURITY**: Found in results.csv, sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **SELECTED**: Found in results.csv, sample-lease1.txt
+- **SELECTION**: Found in results.csv, sample-lease6.txt
+- **SEPARATELY**: Found in results.csv, sample-lease9.txt
+- **SEPTEMBER**: Found in results.csv, sample-lease5.txt
+- **SEQ**: Found in sample-lease6.txt
+- **SERVICE**: Found in results.csv, sample-lease3.txt
+- **SERVICES**: Found in results.csv, sample-lease1.txt, sample-lease7.txt
+- **SET**: Found in sample-lease1.txt
+- **SHALL**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **SHIP**: Found in sample-lease3.txt
+- **SHORELANDS**: Found in sample-lease3.txt
+- **SIGNING**: Found in sample-lease1.txt
+- **SIGNS**: Found in sample-lease1.txt, sample-lease3.txt, sample-lease7.txt
+- **SNDA**: Found in results.csv, sample-lease1.txt, sample-lease6.txt
+- **SOFTWARE**: Found in results.csv, sample-lease3.txt
+- **SOLELY**: Found in sample-lease5.txt
+- **SOON**: Found in sample-lease1.txt
+- **SOUTH**: Found in results.csv, sample-lease3.txt
+- **SOUTHEASTERLY**: Found in results.csv, sample-lease3.txt
+- **SOUTHERLY**: Found in results.csv, sample-lease3.txt
+- **SOUTHWESTERLY**: Found in results.csv, sample-lease3.txt
+- **SPACE**: Found in results.csv, sample-lease1.txt, sample-lease7.txt
+- **SPECIAL**: Found in results.csv, sample-lease6.txt
+- **SPECIFICALLY**: Found in results.csv, sample-lease1.txt, sample-lease6.txt
+- **SPECIFICATIONS**: Found in sample-lease1.txt
+- **SPRINT**: Found in sample-lease9.txt
+- **STAFF**: Found in results.csv, sample-lease7.txt
+- **STALLS**: Found in sample-lease3.txt
+- **STAR**: Found in sample-lease3.txt
+- **STATE**: Found in results.csv, sample-lease5.txt, sample-lease3.txt, sample-lease7.txt
+- **STATEMENT**: Found in results.csv, sample-lease5.txt
+- **STATUTORY**: Found in results.csv, sample-lease5.txt
+- **SUB**: Found in sample-lease5.txt
+- **SUBJECT**: Found in sample-lease1.txt, multiple_subleases.py
+- **SUBLANDLORD**: Found in sample-lease8.txt, sample-lease2.txt, sample-lease9.txt, sample-lease3.txt
+- **SUBLEASE**: Found in sample-lease8.txt, results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt, sample-lease7.txt
+- **SUBLEASED**: Found in results.csv, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt
+- **SUBLESSEE**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease6.txt, sample-lease3.txt, sample-lease7.txt
+- **SUBLESSOR**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease6.txt, sample-lease7.txt
+- **SUBLETTING**: Found in results.csv, sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **SUBORDINATION**: Found in results.csv, sample-lease1.txt, sample-lease3.txt, sample-lease7.txt
+- **SUBROGATION**: Found in results.csv, sample-lease1.txt, sample-lease3.txt, sample-lease7.txt
+- **SUBSEQUENT**: Found in results.csv, sample-lease1.txt
+- **SUBTENANT**: Found in sample-lease8.txt, results.csv, sample-lease5.txt, sample-lease4.txt, sample-lease2.txt, sample-lease9.txt, sample-lease3.txt
+- **SUCCESSOR**: Found in sample-lease5.txt
+- **SUCCESSORS**: Found in results.csv, sample-lease7.txt
+- **SUCH**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **SUIT**: Found in results.csv, sample-lease5.txt
+- **SUITE**: Found in sample-lease7.txt
+- **SUITEOFFICE**: Found in results.csv, sample-lease7.txt
+- **SUITES**: Found in sample-lease7.txt
+- **SUMAS**: Found in sample-lease3.txt
+- **SUMMARY**: Found in sample-lease1.txt
+- **SUNNYVALE**: Found in sample-lease4.txt
+- **SUPERIOR**: Found in results.csv, sample-lease3.txt
+- **SUPPLEMENTAL**: Found in results.csv, sample-lease3.txt
+- **SURRENDER**: Found in results.csv, sample-lease1.txt, multiple_subleases.py, sample-lease3.txt, sample-lease7.txt
+- **SYSTEMS**: Found in results.csv, sample-lease4.txt
+- **SkyScrapers**: Found in multiple_subleases.py
+- **SubSublessee**: Found in results.csv, sample-lease4.txt
+- **SubSubtenant**: Found in results.csv, sample-lease2.txt
+- **SureBeam**: Found in sample-lease8.txt, sample-lease8-summary.txt
+- **TABERNA**: Found in sample-lease1.txt
+- **TABLE**: Found in results.csv, sample-lease1.txt, sample-lease6.txt
+- **TABLEAU**: Found in results.csv, sample-lease3.txt
+- **TAXES**: Found in results.csv, sample-lease3.txt, sample-lease7.txt
+- **TELEPHONE**: Found in sample-lease7.txt
+- **TENANT**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, sample-lease6.txt, sample-lease3.txt
+- **TERM**: Found in results.csv, sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **TERMINATED**: Found in results.csv, sample-lease1.txt
+- **TERMINATION**: Found in sample-lease1.txt, sample-lease7.txt
+- **TERMS**: Found in results.csv, sample-lease1.txt, sample-lease3.txt, sample-lease7.txt
+- **TEXAS**: Found in sample-lease6.txt
+- **THAN**: Found in results.csv, sample-lease6.txt
+- **THAT**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **THE**: Found in sample-lease8.txt, results.csv, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt
+- **THEIR**: Found in multiple_subleases.py
+- **THENCE**: Found in results.csv, sample-lease3.txt
+- **THEREFORE**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt
+- **THEREOF**: Found in sample-lease1.txt, sample-lease5.txt
+- **THEREON**: Found in results.csv, sample-lease5.txt
+- **THERETO**: Found in results.csv, sample-lease5.txt
+- **THIS**: Found in sample-lease8.txt, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6.txt, sample-lease9.txt, sample-lease7.txt
+- **THOSE**: Found in results.csv, sample-lease3.txt
+- **THROUGH**: Found in sample-lease6.txt, sample-lease3.txt
+- **TIME**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **TITAN**: Found in sample-lease8.txt
+- **TOWNSHIP**: Found in results.csv, sample-lease3.txt
+- **TRADE**: Found in results.csv, sample-lease6.txt
+- **TREATMENT**: Found in results.csv, sample-lease9.txt
+- **TRIAL**: Found in sample-lease1.txt, multiple_subleases.py
+- **TRUE**: Found in results.csv, sample-lease3.txt
+- **TRUST**: Found in sample-lease1.txt, sample-lease4.txt
+- **TWELVE**: Found in results.csv, sample-lease7.txt
+- **TYPE**: Found in results.csv, sample-lease5.txt, sample-lease7.txt
+- **TechHub**: Found in multiple_subleases.py
+- **UCP**: Found in sample-lease4.txt
+- **UNDER**: Found in sample-lease1.txt, sample-lease6.txt, sample-lease3.txt
+- **UNDERSTANDS**: Found in sample-lease1.txt
+- **UNION**: Found in results.csv, sample-lease3.txt
+- **UNLAWFUL**: Found in sample-lease7.txt
+- **UNLESS**: Found in sample-lease5.txt
+- **UPON**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease3.txt
+- **UPS**: Found in results.csv, sample-lease3.txt
+- **USA**: Found in results.csv, sample-lease3.txt
+- **USE**: Found in sample-lease1.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease3.txt, sample-lease7.txt
+- **UTILITIES**: Found in results.csv, sample-lease7.txt
+- **VALUE**: Found in results.csv, sample-lease5.txt
+- **VICTORIA**: Found in results.csv, sample-lease7.txt
+- **VII**: Found in results.csv, sample-lease3.txt
+- **VIII**: Found in results.csv, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease6.txt, sample-lease4-summary.txt
+- **VIOLATION**: Found in results.csv, sample-lease1.txt
+- **VOLUME**: Found in sample-lease3.txt
+- **VOLUNTARILY**: Found in sample-lease1.txt, sample-lease6.txt
+- **ViewStation**: Found in results.csv, sample-lease4.txt
+- **WAIVE**: Found in results.csv, sample-lease1.txt, multiple_subleases.py
+- **WAIVED**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **WAIVER**: Found in results.csv, sample-lease1.txt, sample-lease6.txt, sample-lease3.txt, sample-lease7.txt
+- **WAIVES**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease6.txt
+- **WARRANT**: Found in results.csv, sample-lease5.txt
+- **WARRANTIES**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **WARRANTY**: Found in sample-lease5.txt
+- **WASHINGTON**: Found in results.csv, sample-lease5.txt, sample-lease3.txt, sample-lease7.txt
+- **WASTE**: Found in results.csv, sample-lease7.txt
+- **WAVE**: Found in sample-lease3.txt
+- **WAY**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease3.txt
+- **WEST**: Found in results.csv, sample-lease3.txt
+- **WHATCOM**: Found in results.csv, sample-lease7.txt
+- **WHATSOEVER**: Found in results.csv, sample-lease1.txt, sample-lease5.txt
+- **WHEN**: Found in results.csv, sample-lease1.txt
+- **WHERAS**: Found in results.csv, sample-lease1.txt
+- **WHERE**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease6.txt, sample-lease9.txt
+- **WHEREAS**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, multiple_subleases.py, sample-lease6.txt
+- **WHEREOF**: Found in sample-lease8.txt, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt, sample-lease7.txt
+- **WHEREUPON**: Found in sample-lease1.txt
+- **WHETHER**: Found in sample-lease5.txt
+- **WHICH**: Found in results.csv, sample-lease1.txt, sample-lease5.txt, sample-lease3.txt
+- **WHOLE**: Found in sample-lease3.txt
+- **WHOM**: Found in sample-lease5.txt
+- **WILL**: Found in results.csv, sample-lease1.txt
+- **WILLFUL**: Found in sample-lease5.txt
+- **WITH**: Found in sample-lease1.txt, sample-lease5.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt
+- **WITHOUT**: Found in results.csv, sample-lease1.txt, sample-lease6.txt
+- **WITNESS**: Found in sample-lease8.txt, sample-lease1.txt, sample-lease5.txt, sample-lease4.txt, multiple_subleases.py, sample-lease2.txt, sample-lease6.txt, sample-lease9.txt, sample-lease3.txt, sample-lease7.txt
+- **WITNESSETH**: Found in sample-lease1.txt, multiple_subleases.py, sample-lease6.txt, sample-lease7.txt
+- **WORK**: Found in results.csv, sample-lease1.txt, sample-lease3.txt
+- **WRIT**: Found in sample-lease1.txt
+- **YEAR**: Found in results.csv, sample-lease1.txt, sample-lease7.txt
+- **ZYMOGENETICS**: Found in sample-lease5.txt
+- **ZymoGenetics**: Found in sample-lease5.txt, sample-lease5-summary.txt
+- **__TBD_**: Found in sample-lease1.txt
+- **__TDB_**: Found in results.csv, sample-lease1.txt
+- **___**: Found in results.csv, sample-lease1.txt
+- **________**: Found in sample-lease8.txt, results.csv
+- **___________**: Found in results.csv, sample-lease1.txt
+- **_______________________**: Found in multiple_subleases.py
+- **________________________**: Found in multiple_subleases.py
+- **_________________________**: Found in multiple_subleases.py
+- **_______________________________________**: Found in sample-lease8.txt
+- **child_process**: Found in results.csv
+- **consent_and_notices**: Found in results.csv, sample-lease6-summary.txt, sample-lease9-summary.txt, sample-lease5-summary.txt, sample-lease4-summary.txt, sample-lease7-summary.txt, sample-lease8-summary.txt
+- **get_assert**: Found in results.csv
+- **ground_truth**: Found in results.csv
+- **important_dates**: Found in results.csv
+- **important_dates_or_deadlines**: Found in results.csv
+- **method_name**: Found in results.csv
+- **method_to_call**: Found in results.csv
+- **parties_involved**: Found in sample-lease6-summary.txt, sample-lease9-summary.txt, sample-lease5-summary.txt, sample-lease4-summary.txt, sample-lease7-summary.txt, sample-lease8-summary.txt
+- **property_details**: Found in results.csv, sample-lease6-summary.txt, sample-lease9-summary.txt, sample-lease5-summary.txt, sample-lease4-summary.txt, sample-lease7-summary.txt, sample-lease8-summary.txt
+- **rate_limit_error**: Found in results.csv
+- **special_provisions**: Found in results.csv, sample-lease6-summary.txt, sample-lease9-summary.txt, sample-lease5-summary.txt, sample-lease4-summary.txt, sample-lease7-summary.txt, sample-lease8-summary.txt
+- **stream_cls**: Found in results.csv
+- **summarize_long_document**: Found in results.csv
+- **term_and_rent**: Found in results.csv, sample-lease6-summary.txt, sample-lease9-summary.txt, sample-lease5-summary.txt, sample-lease4-summary.txt, sample-lease7-summary.txt, sample-lease8-summary.txt
+- **unusual_or_notable_clauses**: Found in results.csv
+
+---
+*Generated by Repo Book Generator v1.0.0*

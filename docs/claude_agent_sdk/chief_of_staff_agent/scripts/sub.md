@@ -1,0 +1,129 @@
+# Keywords Summary: claude_agent_sdk/chief_of_staff_agent/scripts
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ACCEPTABLE**: Found in decision_matrix.py
+- **ANALYSIS**: Found in financial_forecast.py
+- **ARR**: Found in financial_forecast.py
+- **ArgumentParser**: Found in decision_matrix.py, talent_scorer.py, financial_forecast.py
+- **BASE**: Found in financial_forecast.py
+- **CANDIDATE**: Found in talent_scorer.py
+- **CASE**: Found in financial_forecast.py
+- **CASH_IN_BANK**: Found in hiring_impact.py
+- **CLAUDE**: Found in hiring_impact.py
+- **CURRENT_BURN_MONTHLY**: Found in hiring_impact.py
+- **CURRENT_RUNWAY_MONTHS**: Found in hiring_impact.py
+- **DECISION**: Found in decision_matrix.py
+- **EVALUATED**: Found in decision_matrix.py
+- **EVALUATION**: Found in talent_scorer.py
+- **FINANCIAL**: Found in financial_forecast.py
+- **FORECAST**: Found in financial_forecast.py
+- **HIGH**: Found in hiring_impact.py
+- **HIRE**: Found in talent_scorer.py
+- **HIRING**: Found in hiring_impact.py
+- **IMPACT**: Found in hiring_impact.py
+- **JSON**: Found in decision_matrix.py, hiring_impact.py, talent_scorer.py
+- **KEY**: Found in financial_forecast.py
+- **LOW**: Found in hiring_impact.py
+- **MATRIX**: Found in decision_matrix.py
+- **MAYBE**: Found in talent_scorer.py
+- **METRICS**: Found in financial_forecast.py
+- **MODERATE**: Found in hiring_impact.py
+- **NOT**: Found in decision_matrix.py
+- **PROJECTION**: Found in financial_forecast.py
+- **RANKING**: Found in talent_scorer.py
+- **RECOMMENDATION**: Found in decision_matrix.py
+- **RECOMMENDED**: Found in decision_matrix.py
+- **RISK**: Found in hiring_impact.py
+- **SCENARIO**: Found in financial_forecast.py
+- **STRATEGIC**: Found in decision_matrix.py
+- **STRONG**: Found in talent_scorer.py
+- **STRONGLY**: Found in decision_matrix.py
+- **SUMMARY**: Found in hiring_impact.py, talent_scorer.py
+- **TechStart**: Found in hiring_impact.py
+- **ValueError**: Found in simple_calculation.py
+- **WEAK**: Found in talent_scorer.py
+- **add_argument**: Found in decision_matrix.py, talent_scorer.py, financial_forecast.py
+- **annual_loaded_cost_per_engineer**: Found in hiring_impact.py
+- **argparse**: Found in decision_matrix.py, talent_scorer.py, financial_forecast.py
+- **base_case**: Found in financial_forecast.py
+- **break_even_arr**: Found in financial_forecast.py
+- **burn_rate**: Found in financial_forecast.py
+- **burn_rate_daily**: Found in simple_calculation.py
+- **calculate_cash_needed**: Found in financial_forecast.py
+- **calculate_hiring_impact**: Found in hiring_impact.py
+- **calculate_metrics**: Found in simple_calculation.py
+- **calculate_profitability_date**: Found in financial_forecast.py
+- **cash_required**: Found in financial_forecast.py
+- **clear_winner**: Found in decision_matrix.py
+- **create_decision_matrix**: Found in decision_matrix.py
+- **crit_name**: Found in decision_matrix.py
+- **culture_fit**: Found in talent_scorer.py
+- **culture_score**: Found in talent_scorer.py
+- **current_arr**: Found in financial_forecast.py
+- **current_burn_monthly**: Found in hiring_impact.py
+- **current_burn_multiple**: Found in financial_forecast.py
+- **current_runway_months**: Found in hiring_impact.py
+- **diff_pct**: Found in talent_scorer.py
+- **edu_scores**: Found in talent_scorer.py
+- **experience_years**: Found in talent_scorer.py
+- **forecast_financials**: Found in financial_forecast.py
+- **generate_analysis**: Found in decision_matrix.py
+- **get_recommendation**: Found in talent_scorer.py
+- **growth_rate**: Found in financial_forecast.py
+- **has_startup_exp**: Found in talent_scorer.py
+- **high_school**: Found in talent_scorer.py
+- **hiring_impact**: Found in hiring_impact.py
+- **identify_risks**: Found in talent_scorer.py
+- **json**: Found in decision_matrix.py, hiring_impact.py, talent_scorer.py, simple_calculation.py, financial_forecast.py
+- **key_differentiators**: Found in decision_matrix.py
+- **last_base**: Found in financial_forecast.py
+- **last_opt**: Found in financial_forecast.py
+- **last_pess**: Found in financial_forecast.py
+- **main**: Found in decision_matrix.py, hiring_impact.py, talent_scorer.py, financial_forecast.py
+- **monthly_burn**: Found in simple_calculation.py
+- **monthly_cost_per_engineer**: Found in hiring_impact.py
+- **monthly_revenue**: Found in financial_forecast.py
+- **months_to_profitability**: Found in financial_forecast.py
+- **net_burn**: Found in financial_forecast.py
+- **new_burn_monthly**: Found in hiring_impact.py
+- **new_runway_months**: Found in hiring_impact.py
+- **notice_period_days**: Found in talent_scorer.py
+- **num_engineers**: Found in hiring_impact.py
+- **option_scores**: Found in decision_matrix.py
+- **parse_args**: Found in decision_matrix.py, talent_scorer.py, financial_forecast.py
+- **quarterly_burn**: Found in simple_calculation.py
+- **rank_candidates**: Found in talent_scorer.py
+- **risk_factors**: Found in talent_scorer.py
+- **runway_impact**: Found in decision_matrix.py
+- **runway_months**: Found in simple_calculation.py, financial_forecast.py
+- **runway_reduction_months**: Found in hiring_impact.py
+- **salary_expectation**: Found in talent_scorer.py
+- **salary_fit**: Found in talent_scorer.py
+- **salary_per_engineer**: Found in hiring_impact.py
+- **score_candidate**: Found in talent_scorer.py
+- **simple_calculation**: Found in simple_calculation.py
+- **startup_experience**: Found in talent_scorer.py
+- **store_true**: Found in talent_scorer.py
+- **sys**: Found in hiring_impact.py, simple_calculation.py
+- **target_salary**: Found in talent_scorer.py
+- **team_growth**: Found in decision_matrix.py
+- **tech_match**: Found in talent_scorer.py
+- **tech_skills_match**: Found in talent_scorer.py
+- **technical_skills**: Found in talent_scorer.py
+- **time_to_impact**: Found in decision_matrix.py
+- **time_to_market**: Found in decision_matrix.py
+- **total_burn**: Found in financial_forecast.py
+- **total_monthly_increase**: Found in hiring_impact.py
+- **total_runway**: Found in simple_calculation.py
+- **total_runway_dollars**: Found in simple_calculation.py
+- **total_score**: Found in talent_scorer.py
+- **velocity_increase**: Found in hiring_impact.py
+- **velocity_increase_percent**: Found in hiring_impact.py
+- **weighted_scores**: Found in decision_matrix.py
+- **years_experience**: Found in talent_scorer.py
+
+---
+*Generated by Repo Book Generator v1.0.0*

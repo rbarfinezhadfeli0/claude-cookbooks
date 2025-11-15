@@ -1,0 +1,143 @@
+# Keywords Summary: .claude/skills/cookbook-audit
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **1. Introduction**: Found in style_guide.md
+- **1. Introduction (Required)**: Found in SKILL.md
+- **1. Narrative Quality: X/5**: Found in SKILL.md
+- **2. Code Quality: X/5**: Found in SKILL.md
+- **2. Prerequisites & Setup**: Found in style_guide.md
+- **2. Prerequisites & Setup (Required)**: Found in SKILL.md
+- **3. Core Cookbook Sections**: Found in style_guide.md
+- **3. Main Content (Required)**: Found in SKILL.md
+- **3. Technical Accuracy: X/5**: Found in SKILL.md
+- **4. Actionability & Understanding: X/5**: Found in SKILL.md
+- **4. Conclusion (Recommended)**: Found in SKILL.md
+- **ANTHROPIC_API_KEY**: Found in style_guide.md
+- **API**: Found in style_guide.md, validate_notebook.py, SKILL.md
+- **API_KEY**: Found in SKILL.md
+- **Audit Report Format**: Found in SKILL.md
+- **CRITICAL**: Found in validate_notebook.py
+- **Code Presentation**: Found in SKILL.md
+- **Code Presentation Anti-Patterns**: Found in SKILL.md
+- **Common Anti-Patterns to Flag**: Found in SKILL.md
+- **Conclusion Anti-Patterns**: Found in SKILL.md
+- **Content Philosophy: Action + Understanding**: Found in SKILL.md
+- **Cookbook Audit**: Found in SKILL.md
+- **DETECT**: Found in validate_notebook.py
+- **Detailed Scoring**: Found in SKILL.md
+- **Examples & Suggestions**: Found in SKILL.md
+- **Executive Summary**: Found in SKILL.md
+- **FileNotFoundError**: Found in validate_notebook.py
+- **GitHub**: Found in style_guide.md
+- **IGNORECASE**: Found in validate_notebook.py
+- **IMPORTANT**: Found in SKILL.md
+- **ISSUES**: Found in validate_notebook.py
+- **Instructions**: Found in SKILL.md
+- **Introduction**: Found in style_guide.md
+- **Introduction Anti-Patterns**: Found in SKILL.md
+- **JSON**: Found in style_guide.md, validate_notebook.py
+- **MCP**: Found in style_guide.md
+- **MODEL**: Found in style_guide.md, validate_notebook.py, SKILL.md
+- **MODEL_NAME**: Found in validate_notebook.py
+- **NOT**: Found in SKILL.md
+- **NotebookValidator**: Found in validate_notebook.py
+- **OUTPUT**: Found in validate_notebook.py
+- **Optional Sections**: Found in SKILL.md
+- **Output Handling**: Found in SKILL.md
+- **Path**: Found in validate_notebook.py
+- **Prerequisites**: Found in style_guide.md
+- **Quick Reference Checklist**: Found in SKILL.md
+- **RAG**: Found in style_guide.md
+- **Recap of what we did in this guide**: Found in style_guide.md
+- **SDK**: Found in style_guide.md, SKILL.md
+- **SECRETS**: Found in validate_notebook.py
+- **Setup**: Found in style_guide.md
+- **Setup Anti-Patterns**: Found in SKILL.md
+- **Specific Recommendations**: Found in SKILL.md
+- **Structural Requirements**: Found in SKILL.md
+- **Structure**: Found in style_guide.md
+- **Style Guidelines**: Found in SKILL.md
+- **Teaches bad habits**: Found in style_guide.md
+- **Teaches good habits**: Found in style_guide.md
+- **Template**: Found in style_guide.md
+- **TemplateExporter**: Found in validate_notebook.py
+- **Voice & Tone**: Found in SKILL.md
+- **WARNINGS**: Found in validate_notebook.py
+- **WebSearch**: Found in style_guide.md
+- **What Cookbooks Are NOT**: Found in SKILL.md
+- **What Makes a Good Cookbook**: Found in SKILL.md
+- **Workflow**: Found in SKILL.md
+- **Writing Quality**: Found in SKILL.md
+- **YOUR_ANTHROPIC_API_KEY**: Found in style_guide.md
+- **__init__**: Found in validate_notebook.py
+- **_check_hardcoded_secrets_fallback**: Found in validate_notebook.py
+- **api_key**: Found in style_guide.md
+- **baseline_path**: Found in validate_notebook.py
+- **baseline_paths**: Found in validate_notebook.py
+- **capture_output**: Found in validate_notebook.py
+- **cell_type**: Found in validate_notebook.py
+- **check_code_explanations**: Found in validate_notebook.py
+- **check_conclusion**: Found in validate_notebook.py
+- **check_deprecated_patterns**: Found in validate_notebook.py
+- **check_hardcoded_secrets**: Found in validate_notebook.py
+- **check_introduction**: Found in validate_notebook.py
+- **check_model_constant**: Found in validate_notebook.py
+- **check_pip_install_output**: Found in validate_notebook.py
+- **check_variable_names**: Found in validate_notebook.py
+- **check_verbose_output**: Found in validate_notebook.py
+- **code_cells_checked**: Found in validate_notebook.py
+- **constant model name is easier to change **: Found in style_guide.md
+- **convert_to_markdown**: Found in validate_notebook.py
+- **deprecated_patterns**: Found in validate_notebook.py
+- **exclude_output**: Found in validate_notebook.py
+- **exist_ok**: Found in validate_notebook.py
+- **first_cell**: Found in validate_notebook.py
+- **found_constant**: Found in validate_notebook.py
+- **full_model**: Found in validate_notebook.py
+- **get_cell_source**: Found in validate_notebook.py
+- **get_exit_code**: Found in validate_notebook.py
+- **has_capture**: Found in validate_notebook.py
+- **has_model_refs**: Found in validate_notebook.py
+- **has_pip_install**: Found in validate_notebook.py
+- **has_prerequisites**: Found in validate_notebook.py
+- **intro_text**: Found in validate_notebook.py
+- **json**: Found in validate_notebook.py
+- **last_markdown**: Found in validate_notebook.py
+- **load_dotenv**: Found in style_guide.md, SKILL.md
+- **main**: Found in validate_notebook.py
+- **markdown_output**: Found in validate_notebook.py
+- **model_constant_pattern**: Found in validate_notebook.py
+- **model_matches**: Found in validate_notebook.py
+- **model_name**: Found in validate_notebook.py
+- **model_pattern**: Found in validate_notebook.py
+- **notebook_abs**: Found in validate_notebook.py
+- **notebook_path**: Found in validate_notebook.py
+- **output_file**: Found in validate_notebook.py
+- **plugins_path**: Found in validate_notebook.py
+- **poor_names**: Found in validate_notebook.py
+- **prev_cell_type**: Found in validate_notebook.py
+- **print_exc**: Found in validate_notebook.py
+- **print_report**: Found in validate_notebook.py
+- **project_root**: Found in validate_notebook.py
+- **re**: Found in validate_notebook.py
+- **redundant**: Found in style_guide.md
+- **run_all_checks**: Found in validate_notebook.py
+- **secret_lines**: Found in validate_notebook.py
+- **secret_type**: Found in validate_notebook.py
+- **skill_dir**: Found in validate_notebook.py
+- **style_guide**: Found in SKILL.md
+- **subprocess**: Found in validate_notebook.py
+- **sys**: Found in validate_notebook.py
+- **temp_dir**: Found in validate_notebook.py
+- **traceback**: Found in validate_notebook.py
+- **valid_models**: Found in validate_notebook.py
+- **validate_notebook**: Found in validate_notebook.py, SKILL.md
+- **verbose_patterns**: Found in validate_notebook.py
+- **your_key**: Found in SKILL.md
+- **your_key_here**: Found in style_guide.md
+
+---
+*Generated by Repo Book Generator v1.0.0*

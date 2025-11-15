@@ -1,0 +1,143 @@
+# Keywords Summary: patterns/agents
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ANALYSIS**: Found in orchestrator_workers.ipynb, basic_workflows.ipynb
+- **AND**: Found in orchestrator_workers.ipynb
+- **ANSI**: Found in orchestrator_workers.ipynb
+- **ANTHROPIC_API_KEY**: Found in util.py, orchestrator_workers.ipynb
+- **API**: Found in orchestrator_workers.ipynb
+- **APPROACHES**: Found in orchestrator_workers.ipynb
+- **ASTM**: Found in orchestrator_workers.ipynb
+- **Anthropic**: Found in util.py
+- **BENEFIT**: Found in orchestrator_workers.ipynb
+- **BPA**: Found in orchestrator_workers.ipynb
+- **BPS**: Found in orchestrator_workers.ipynb
+- **Building Effective Agents Cookbook**: Found in README.md
+- **CFR**: Found in orchestrator_workers.ipynb
+- **CONSIDERATIONS**: Found in basic_workflows.ipynb
+- **CONTENT**: Found in orchestrator_workers.ipynb
+- **CUSTOMERS**: Found in basic_workflows.ipynb
+- **DOTALL**: Found in util.py
+- **EMOTIONAL**: Found in orchestrator_workers.ipynb
+- **EMPLOYEES**: Found in basic_workflows.ipynb
+- **END**: Found in evaluator_optimizer.ipynb
+- **EVALUATION**: Found in evaluator_optimizer.ipynb
+- **EcoFlow**: Found in orchestrator_workers.ipynb
+- **FACTORS**: Found in basic_workflows.ipynb
+- **FAIL**: Found in evaluator_optimizer.ipynb
+- **FDA**: Found in orchestrator_workers.ipynb
+- **FOR**: Found in basic_workflows.ipynb
+- **FlexibleOrchestrator**: Found in orchestrator_workers.ipynb
+- **GENERATING**: Found in orchestrator_workers.ipynb
+- **GENERATION**: Found in evaluator_optimizer.ipynb
+- **Getting Started**: Found in README.md
+- **HIGH**: Found in basic_workflows.ipynb
+- **IDENTIFIED**: Found in orchestrator_workers.ipynb
+- **IMPACT**: Found in basic_workflows.ipynb
+- **IMPACTS**: Found in basic_workflows.ipynb
+- **INS**: Found in orchestrator_workers.ipynb
+- **INVESTORS**: Found in basic_workflows.ipynb
+- **ISO**: Found in orchestrator_workers.ipynb
+- **IndexError**: Found in evaluator_optimizer.ipynb
+- **JSON**: Found in orchestrator_workers.ipynb
+- **KeyError**: Found in orchestrator_workers.ipynb
+- **LFGB**: Found in orchestrator_workers.ipynb
+- **LIFESTYLE**: Found in orchestrator_workers.ipynb
+- **LLM**: Found in README.md, orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **LONG**: Found in basic_workflows.ipynb
+- **MARKET**: Found in basic_workflows.ipynb
+- **MEDIUM**: Found in basic_workflows.ipynb
+- **METRICS**: Found in basic_workflows.ipynb
+- **MODEL**: Found in orchestrator_workers.ipynb
+- **MONITORING**: Found in basic_workflows.ipynb
+- **MinStack**: Found in evaluator_optimizer.ipynb
+- **NEEDS_IMPROVEMENT**: Found in evaluator_optimizer.ipynb
+- **NOT**: Found in orchestrator_workers.ipynb
+- **NSF**: Found in orchestrator_workers.ipynb
+- **ORCHESTRATOR**: Found in orchestrator_workers.ipynb
+- **ORCHESTRATOR_PROMPT**: Found in orchestrator_workers.ipynb
+- **PASS**: Found in evaluator_optimizer.ipynb
+- **PRACTICAL**: Found in orchestrator_workers.ipynb
+- **PRIORITIES**: Found in basic_workflows.ipynb
+- **PRIORITY**: Found in basic_workflows.ipynb
+- **PSI**: Found in orchestrator_workers.ipynb
+- **RAM**: Found in basic_workflows.ipynb
+- **REACH**: Found in orchestrator_workers.ipynb
+- **RECOMMENDATIONS**: Found in basic_workflows.ipynb
+- **RESULTS**: Found in orchestrator_workers.ipynb
+- **RISK**: Found in basic_workflows.ipynb
+- **ROI**: Found in basic_workflows.ipynb
+- **SPECIFICATIONS**: Found in orchestrator_workers.ipynb
+- **START**: Found in evaluator_optimizer.ipynb
+- **STRATEGIC**: Found in basic_workflows.ipynb
+- **SUPPLIERS**: Found in basic_workflows.ipynb
+- **TECHNICAL**: Found in orchestrator_workers.ipynb
+- **TERM**: Found in basic_workflows.ipynb
+- **TIMELINE**: Found in basic_workflows.ipynb
+- **ThreadPoolExecutor**: Found in basic_workflows.ipynb
+- **TypeError**: Found in evaluator_optimizer.ipynb
+- **URL**: Found in basic_workflows.ipynb
+- **VOC**: Found in orchestrator_workers.ipynb
+- **ValueError**: Found in orchestrator_workers.ipynb
+- **WARNING**: Found in basic_workflows.ipynb
+- **WORKER_PROMPT**: Found in orchestrator_workers.ipynb
+- **XML**: Found in util.py, orchestrator_workers.ipynb, basic_workflows.ipynb
+- **XXX**: Found in basic_workflows.ipynb
+- **XXXX**: Found in basic_workflows.ipynb
+- **api_key**: Found in util.py
+- **basic_workflows**: Found in README.md
+- **cell_type**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **chain_of_thought**: Found in evaluator_optimizer.ipynb
+- **codemirror_mode**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **current_task**: Found in orchestrator_workers.ipynb
+- **data_processing_steps**: Found in basic_workflows.ipynb
+- **display_name**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **evaluator_optimizer**: Found in README.md
+- **evaluator_prompt**: Found in evaluator_optimizer.ipynb
+- **execution_count**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **extract_xml**: Found in util.py, orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **file_extension**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **formatted_result**: Found in basic_workflows.ipynb
+- **full_prompt**: Found in evaluator_optimizer.ipynb
+- **generator_prompt**: Found in evaluator_optimizer.ipynb
+- **impact_results**: Found in basic_workflows.ipynb
+- **key_features**: Found in orchestrator_workers.ipynb
+- **language_info**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **llm_call**: Found in util.py, orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **max_tokens**: Found in util.py
+- **max_workers**: Found in basic_workflows.ipynb
+- **n_workers**: Found in basic_workflows.ipynb
+- **nbconvert_exporter**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **nbformat_minor**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **orchestrator_input**: Found in orchestrator_workers.ipynb
+- **orchestrator_prompt**: Found in orchestrator_workers.ipynb
+- **orchestrator_response**: Found in orchestrator_workers.ipynb
+- **orchestrator_workers**: Found in README.md
+- **original_task**: Found in orchestrator_workers.ipynb
+- **os**: Found in util.py
+- **output_type**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **parse_tasks**: Found in orchestrator_workers.ipynb
+- **pygments_lexer**: Found in orchestrator_workers.ipynb, evaluator_optimizer.ipynb, basic_workflows.ipynb
+- **re**: Found in util.py
+- **route_key**: Found in basic_workflows.ipynb
+- **route_response**: Found in basic_workflows.ipynb
+- **selected_prompt**: Found in basic_workflows.ipynb
+- **selector_prompt**: Found in basic_workflows.ipynb
+- **support_routes**: Found in basic_workflows.ipynb
+- **system_prompt**: Found in util.py, orchestrator_workers.ipynb
+- **target_audience**: Found in orchestrator_workers.ipynb
+- **task_description**: Found in orchestrator_workers.ipynb
+- **task_info**: Found in orchestrator_workers.ipynb
+- **task_type**: Found in orchestrator_workers.ipynb
+- **tasks_xml**: Found in orchestrator_workers.ipynb
+- **worker_content**: Found in orchestrator_workers.ipynb
+- **worker_input**: Found in orchestrator_workers.ipynb
+- **worker_prompt**: Found in orchestrator_workers.ipynb
+- **worker_response**: Found in orchestrator_workers.ipynb
+- **worker_results**: Found in orchestrator_workers.ipynb
+
+---
+*Generated by Repo Book Generator v1.0.0*

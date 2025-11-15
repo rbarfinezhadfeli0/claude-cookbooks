@@ -1,0 +1,174 @@
+# Keywords Summary: third_party/ElevenLabs
+
+## Aggregated Keywords
+
+This file contains keywords from all files in this directory.
+
+- **ANTHROPIC_API_KEY**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb, README.md, .env.example
+- **API**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb, README.md, .env.example
+- **API Key Issues**: Found in README.md
+- **AssertionError**: Found in README.md
+- **Audio Popping or Crackling**: Found in README.md
+- **AudioQueue**: Found in stream_voice_assistant_websocket.py
+- **AudioSegment**: Found in stream_voice_assistant_websocket.py
+- **BUFFER_CLEANUP_THRESHOLD**: Found in stream_voice_assistant_websocket.py
+- **CHANNELS**: Found in stream_voice_assistant_websocket.py
+- **CYAAM**: Found in low_latency_stt_claude_tts.ipynb
+- **Dependency Issues**: Found in README.md
+- **ELEVENLABS_API_KEY**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb, README.md, .env.example
+- **ERROR**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **EbDoz**: Found in low_latency_stt_claude_tts.ipynb
+- **ElevenLabs**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb, README.md, .env.example
+- **ElevenLabs <> Claude Cookbooks**: Found in README.md
+- **EoljKajejqg**: Found in low_latency_stt_claude_tts.ipynb
+- **FJFSS**: Found in low_latency_stt_claude_tts.ipynb
+- **GcAo**: Found in low_latency_stt_claude_tts.ipynb
+- **GuRd**: Found in low_latency_stt_claude_tts.ipynb
+- **HXE**: Found in low_latency_stt_claude_tts.ipynb
+- **How to Use This Cookbook**: Found in README.md
+- **IDE**: Found in README.md
+- **ImportError**: Found in README.md
+- **InputStream**: Found in stream_voice_assistant_websocket.py
+- **KeyboardInterrupt**: Found in stream_voice_assistant_websocket.py
+- **LKCI**: Found in low_latency_stt_claude_tts.ipynb
+- **MTPL**: Found in low_latency_stt_claude_tts.ipynb
+- **Microphone Permissions**: Found in README.md
+- **More About ElevenLabs**: Found in README.md
+- **OmZh**: Found in low_latency_stt_claude_tts.ipynb
+- **OutputStream**: Found in stream_voice_assistant_websocket.py
+- **PATH**: Found in README.md
+- **PCM**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb, README.md
+- **PRE_BUFFER_SIZE**: Found in stream_voice_assistant_websocket.py
+- **PortAudio**: Found in README.md
+- **Project Ideas**: Found in README.md
+- **REMAINING_BYTES_THRESHOLD**: Found in stream_voice_assistant_websocket.py
+- **RLPT**: Found in low_latency_stt_claude_tts.ipynb
+- **SAMPLE_RATE**: Found in stream_voice_assistant_websocket.py
+- **SDK**: Found in README.md
+- **SjFy**: Found in low_latency_stt_claude_tts.ipynb
+- **Step 1: Set Up Your Environment**: Found in README.md
+- **Step 2: Work Through the Notebook**: Found in README.md
+- **Step 3: Try the Production Script**: Found in README.md
+- **TTS**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **TTS_MODEL_ID**: Found in stream_voice_assistant_websocket.py
+- **TTS_OUTPUT_FORMAT**: Found in stream_voice_assistant_websocket.py
+- **Troubleshooting**: Found in README.md
+- **USER**: Found in README.md
+- **VOICE_ID**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **VPN**: Found in README.md
+- **WAV**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **WCQ**: Found in low_latency_stt_claude_tts.ipynb
+- **WebSocket**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb, README.md
+- **WebSocket Connection Failures**: Found in README.md
+- **WebSocketApp**: Found in stream_voice_assistant_websocket.py
+- **What's Included**: Found in README.md
+- **YKFY**: Found in low_latency_stt_claude_tts.ipynb
+- **__init__**: Found in stream_voice_assistant_websocket.py
+- **add**: Found in stream_voice_assistant_websocket.py
+- **anthropic**: Found in stream_voice_assistant_websocket.py
+- **anthropic_client**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **api_key**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **audio_array**: Found in stream_voice_assistant_websocket.py
+- **audio_buffer**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **audio_bytes**: Found in stream_voice_assistant_websocket.py
+- **audio_chunks**: Found in low_latency_stt_claude_tts.ipynb
+- **audio_data**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **audio_gen**: Found in low_latency_stt_claude_tts.ipynb
+- **audio_generator**: Found in low_latency_stt_claude_tts.ipynb
+- **audio_queue**: Found in stream_voice_assistant_websocket.py
+- **audio_segment**: Found in stream_voice_assistant_websocket.py
+- **base64**: Found in stream_voice_assistant_websocket.py
+- **base_url**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **buffer_lock**: Found in stream_voice_assistant_websocket.py
+- **bytes_available**: Found in stream_voice_assistant_websocket.py
+- **bytes_needed**: Found in stream_voice_assistant_websocket.py
+- **bytes_to_read**: Found in stream_voice_assistant_websocket.py
+- **callback**: Found in stream_voice_assistant_websocket.py
+- **cell_type**: Found in low_latency_stt_claude_tts.ipynb
+- **claude_full_response**: Found in low_latency_stt_claude_tts.ipynb
+- **close_msg**: Found in stream_voice_assistant_websocket.py
+- **close_status_code**: Found in stream_voice_assistant_websocket.py
+- **codemirror_mode**: Found in low_latency_stt_claude_tts.ipynb
+- **combined_pcm**: Found in low_latency_stt_claude_tts.ipynb
+- **complete_sentence**: Found in low_latency_stt_claude_tts.ipynb
+- **conversation_history**: Found in stream_voice_assistant_websocket.py
+- **display_name**: Found in low_latency_stt_claude_tts.ipynb
+- **elevenlabs**: Found in stream_voice_assistant_websocket.py
+- **elevenlabs_client**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **end_time**: Found in low_latency_stt_claude_tts.ipynb
+- **enter_pressed_time**: Found in stream_voice_assistant_websocket.py
+- **execute_result**: Found in low_latency_stt_claude_tts.ipynb
+- **execution_count**: Found in low_latency_stt_claude_tts.ipynb
+- **file_extension**: Found in low_latency_stt_claude_tts.ipynb
+- **first_audio_chunk_time**: Found in low_latency_stt_claude_tts.ipynb
+- **first_audio_played**: Found in stream_voice_assistant_websocket.py
+- **first_audio_time**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **first_token_time**: Found in low_latency_stt_claude_tts.ipynb
+- **frame_rate**: Found in stream_voice_assistant_websocket.py
+- **get_array_of_samples**: Found in stream_voice_assistant_websocket.py
+- **initial_message**: Found in stream_voice_assistant_websocket.py
+- **io**: Found in stream_voice_assistant_websocket.py
+- **json**: Found in stream_voice_assistant_websocket.py
+- **language_info**: Found in low_latency_stt_claude_tts.ipynb
+- **load_dotenv**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **low_latency_stt_claude_tts**: Found in README.md
+- **main**: Found in stream_voice_assistant_websocket.py
+- **max_tokens**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **model_id**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **nbconvert_exporter**: Found in low_latency_stt_claude_tts.ipynb
+- **nbformat_minor**: Found in low_latency_stt_claude_tts.ipynb
+- **non_streaming_response_time**: Found in low_latency_stt_claude_tts.ipynb
+- **numpy**: Found in stream_voice_assistant_websocket.py
+- **on_close**: Found in stream_voice_assistant_websocket.py
+- **on_error**: Found in stream_voice_assistant_websocket.py
+- **on_message**: Found in stream_voice_assistant_websocket.py
+- **on_open**: Found in stream_voice_assistant_websocket.py
+- **os**: Found in stream_voice_assistant_websocket.py
+- **output_format**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **output_type**: Found in low_latency_stt_claude_tts.ipynb
+- **pygments_lexer**: Found in low_latency_stt_claude_tts.ipynb
+- **query_devices**: Found in README.md
+- **read_position**: Found in stream_voice_assistant_websocket.py
+- **record_audio**: Found in stream_voice_assistant_websocket.py
+- **response_text**: Found in stream_voice_assistant_websocket.py
+- **run_forever**: Found in stream_voice_assistant_websocket.py
+- **sample_rate**: Found in stream_voice_assistant_websocket.py
+- **samples_to_write**: Found in stream_voice_assistant_websocket.py
+- **selected_voice**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **sentence_audio**: Found in low_latency_stt_claude_tts.ipynb
+- **sentence_buffer**: Found in low_latency_stt_claude_tts.ipynb
+- **sentence_pattern**: Found in low_latency_stt_claude_tts.ipynb
+- **sentence_streaming_time_to_first_audio**: Found in low_latency_stt_claude_tts.ipynb
+- **similarity_boost**: Found in stream_voice_assistant_websocket.py
+- **sounddevice**: Found in stream_voice_assistant_websocket.py
+- **speech_to_text**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **start_playback**: Found in stream_voice_assistant_websocket.py
+- **start_time**: Found in low_latency_stt_claude_tts.ipynb
+- **stream_claude_and_synthesize_ws**: Found in stream_voice_assistant_websocket.py
+- **stream_voice_assistant_websocket**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb, README.md
+- **streaming_time_to_first_token**: Found in low_latency_stt_claude_tts.ipynb
+- **streaming_tts_time_to_first_chunk**: Found in low_latency_stt_claude_tts.ipynb
+- **text_stream**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **text_to_speech**: Found in low_latency_stt_claude_tts.ipynb
+- **third_party**: Found in README.md
+- **threading**: Found in stream_voice_assistant_websocket.py
+- **time**: Found in stream_voice_assistant_websocket.py
+- **time_to_first_audio**: Found in stream_voice_assistant_websocket.py
+- **transcribe_audio**: Found in stream_voice_assistant_websocket.py
+- **transcription_time**: Found in low_latency_stt_claude_tts.ipynb
+- **try_trigger_generation**: Found in stream_voice_assistant_websocket.py
+- **voice_id**: Found in stream_voice_assistant_websocket.py, low_latency_stt_claude_tts.ipynb
+- **voice_settings**: Found in stream_voice_assistant_websocket.py
+- **wait_until_done**: Found in stream_voice_assistant_websocket.py
+- **wavfile**: Found in stream_voice_assistant_websocket.py
+- **websocket**: Found in stream_voice_assistant_websocket.py
+- **ws_connected**: Found in stream_voice_assistant_websocket.py
+- **ws_finished**: Found in stream_voice_assistant_websocket.py
+- **ws_thread**: Found in stream_voice_assistant_websocket.py
+- **ws_url**: Found in stream_voice_assistant_websocket.py
+- **xi_api_key**: Found in stream_voice_assistant_websocket.py
+- **your_anthropic_api_key_here**: Found in .env.example
+- **your_elevenlabs_api_key_here**: Found in README.md, .env.example
+
+---
+*Generated by Repo Book Generator v1.0.0*
